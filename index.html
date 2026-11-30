@@ -96,10 +96,24 @@
         </div>
       </div>
       <div style="flex:1;"></div>
-      <nav style="display:flex; gap:2px; background:var(--surface-muted); border-radius:999px; padding:3px;">
-        <button onClick="{{ goSearch }}" style="{{ tabGuest }}">Find a stay</button>
-        <button onClick="{{ goHost }}" style="{{ tabHost }}">Host dashboard</button>
-      </nav>
+      <div style="position:relative;">
+        <button onClick="{{ toggleMenu }}" aria-label="Menu and settings" aria-haspopup="true" style="width:44px; height:44px; border-radius:50%; border:1px solid var(--border); background:var(--surface); color:var(--text); display:flex; align-items:center; justify-content:center; padding:0;" style-hover="background:var(--surface-muted)">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+        </button>
+        <sc-if value="{{ menuOpen }}">
+        <div onClick="{{ closeMenu }}" style="position:fixed; top:0; left:0; right:0; bottom:0; z-index:45; background:rgba(0,0,0,0.12);"></div>
+        <div role="menu" style="position:absolute; right:0; top:54px; z-index:50; width:min(320px, calc(100vw - 32px)); background:var(--surface); border:1px solid var(--border); border-radius:18px; box-shadow:0 12px 32px rgba(0,0,0,0.16); padding:18px;">
+          <div style="font-size:12px; font-weight:700; color:var(--text-soft); letter-spacing:0.04em; text-transform:uppercase; margin-bottom:10px;">Use The veedu as</div>
+          <div style="display:flex; gap:4px; background:var(--surface-muted); border-radius:14px; padding:4px;">
+            <button onClick="{{ goSearch }}" style="{{ modeGuestStyle }}">Guest</button>
+            <button onClick="{{ goHost }}" style="{{ modeHostStyle }}">Host</button>
+          </div>
+          <p style="margin:10px 2px 0; font-size:13px; line-height:1.5; color:var(--text-soft);">{{ modeHint }}</p>
+          <hr style="border:0; border-top:1px solid var(--border-light); margin:16px 0 6px;">
+          <a href="{{ helpLink }}" target="_blank" rel="noopener" onClick="{{ closeMenu }}" style="display:flex; align-items:center; min-height:44px; color:var(--text); font-weight:600; font-size:14px;">Help and support</a>
+        </div>
+        </sc-if>
+      </div>
     </div>
   </header>
 
@@ -249,7 +263,7 @@
   <!-- ══════════ PROPERTY DETAIL ══════════ -->
   <sc-if value="{{ isProperty }}">
   <main style="flex:1; max-width:1160px; margin:0 auto; padding:24px 24px 80px; width:100%;">
-    <button onClick="{{ goSearchBack }}" style="background:none; border:none; padding:4px 0; margin-bottom:16px; color:var(--text); font-weight:600; font-size:14px; display:flex; align-items:center; gap:6px;" style-hover="color:var(--accent)">
+    <button onClick="{{ goSearchBack }}" style="background:none; border:none; padding:12px 0; min-height:44px; margin-bottom:8px; color:var(--text); font-weight:600; font-size:14px; display:flex; align-items:center; gap:6px;" style-hover="color:var(--accent)">
       <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
       Back to results
     </button>
@@ -315,6 +329,9 @@
             </div>
           </sc-for>
         </div>
+        <sc-if value="{{ canShowMorePlaces }}">
+        <button onClick="{{ toggleMorePlaces }}" style="margin-top:12px; min-height:44px; padding:10px 18px; border:1px solid var(--border); border-radius:999px; background:transparent; color:var(--text); font-weight:600; font-size:14px;" style-hover="background:var(--surface-muted)">{{ morePlacesLabel }}</button>
+        </sc-if>
 
         <hr style="border:0; border-top:1px solid var(--border-light); margin:32px 0;">
         <h3 style="font-size:20px; margin-bottom:18px;">Amenities</h3>
@@ -361,6 +378,7 @@
           </sc-if>
         </div>
 
+        <sc-if value="{{ showNearbyBlock }}">
         <div>
           <div style="font-size:14px; font-weight:600; margin-bottom:10px;">Nearby hotels — a backup option if this stay is full</div>
           <sc-if value="{{ nearbyLoading }}">
@@ -383,6 +401,7 @@
           <p style="margin:0; font-size:13px; color:var(--text-soft);">No listed hotels within 3 km on OpenStreetMap.</p>
           </sc-if>
         </div>
+        </sc-if>
 
         <hr style="border:0; border-top:1px solid var(--border-light); margin:32px 0;">
         <h3 style="font-size:20px; margin-bottom:6px;">Reviews</h3>
@@ -857,8 +876,8 @@
     <div style="max-width:1240px; margin:0 auto; padding:22px 24px; display:flex; gap:20px; flex-wrap:wrap; align-items:center;">
       <span style="font-size:13px; color:var(--text-soft);">The veedu · Safe, peaceful stays · Kochi, Kerala</span>
       <div style="flex:1;"></div>
-      <a href="#" style="color:var(--text-soft); font-size:13px;">Help and support</a>
-      <a href="#" style="color:var(--text-soft); font-size:13px;">List your property</a>
+      <a href="{{ helpLink }}" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; min-height:44px; color:var(--text-soft); font-size:14px;">Help and support</a>
+      <a href="#" onClick="{{ goHost }}" style="display:inline-flex; align-items:center; min-height:44px; color:var(--text-soft); font-size:14px;">List your property</a>
     </div>
   </footer>
 </div>
@@ -883,7 +902,7 @@ const haversineKm = (lat1, lng1, lat2, lng2) => {
   const a = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
   return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 };
-const kmText = km => km < 1 ? Math.round(km * 1000) + " m" : km.toFixed(1) + " km";
+const kmText = km => km < 0.2 ? "<200 m" : km < 1 ? Math.round(km * 1000) + " m" : km.toFixed(1) + " km";
 const timeAgo = iso => {
   if (!iso) return "";
   const mins = Math.floor((Date.now() - new Date(iso).getTime()) / 60000);
@@ -930,6 +949,8 @@ const saveMyEnquiry = (propertyId, enquiry) => {
 class Component extends DCLogic {
   state = {
     view: "welcome",
+    menuOpen: false,
+    showAllPlaces: false,
     selId: null,
     hospital: "all",
     checkIn: DEFAULT_CHECK_IN,
@@ -1685,6 +1706,12 @@ class Component extends DCLogic {
     } else if (this._hmap) { this._hmap.remove(); this._hmap = null; this._hmapEl = null; this._hmarker = null; }
   }
 
+  modeStyle(active) {
+    return active
+      ? "flex:1; min-height:44px; padding:10px 14px; border:none; border-radius:11px; background:#fff; color:#222222; font-weight:700; font-size:14px; box-shadow:0 1px 3px rgba(0,0,0,0.14);"
+      : "flex:1; min-height:44px; padding:10px 14px; border:none; border-radius:11px; background:transparent; color:#717171; font-weight:600; font-size:14px;";
+  }
+
   tabStyle(active) {
     return active
       ? "min-height:36px; padding:8px 18px; border:none; border-radius:999px; background:#fff; color:#222222; font-weight:600; font-size:14px; box-shadow:0 1px 3px rgba(0,0,0,0.12);"
@@ -1741,13 +1768,14 @@ class Component extends DCLogic {
       mapNote: "Exact address shared on WhatsApp. The dashed line shows the route distance to " + (primary ? primary.name : hospitalName) + ".",
       description: p.description,
       hospitalName,
-      hospitalDistances: hospitalDistances.map(h => ({ name: h.name, kmText: kmText(h.km), isNearest: h.name === (nearest && nearest.name) })),
+      hospitalDistancesTotal: hospitalDistances.length,
+      hospitalDistances: hospitalDistances.slice(0, this.state.showAllPlaces ? 99 : 4).map(h => ({ name: h.name, kmText: kmText(h.km), isNearest: h.name === (nearest && nearest.name) })),
       facts: [
         { label:"Sleeps", value: bedsText },
         { label: primary ? "Distance to " + primary.name : "Nearest landmark", value: primary ? kmText(primary.km) : hospitalName },
-        { label:"Accessibility", value: p.accessible ? "Step-free · wheelchair friendly" : "Stairs or lift required" },
+        { label:"Accessibility", value: p.accessible ? "Step-free · wheelchair friendly" : "Stairs may be needed" },
         { label:"Minimum stay", value: "3 nights" },
-        { label:"House rules", value: "No smoking · attendants welcome" }
+        { label:"House rules", value: "No smoking · families welcome" }
       ]
     };
   };
@@ -1793,9 +1821,19 @@ class Component extends DCLogic {
     return {
       isWelcome: s.view === "welcome", isSearch: s.view === "search", isProperty: s.view === "property", isHost: s.view === "host",
       tabGuest: this.tabStyle(s.view === "search" || s.view === "property"), tabHost: this.tabStyle(s.view === "host"),
-      goSearch: () => { this.track("nav_find_a_stay_tab"); this.setState({ view:"search" }); },
-      goHost: () => { this.track("nav_host_dashboard_tab"); this.setState({ view:"host" }); },
-      goSearchLogo: () => { this.track("nav_logo_click"); this.setState({ view:"search" }); },
+      goSearch: () => { this.track("nav_find_a_stay_tab"); this.setState({ view:"search", menuOpen:false }); },
+      goHost: () => { this.track("nav_host_dashboard_tab"); this.setState({ view:"host", menuOpen:false }); },
+      goSearchLogo: () => { this.track("nav_logo_click"); this.setState({ view:"search", menuOpen:false }); },
+      menuOpen: s.menuOpen,
+      toggleMenu: () => { this.track("nav_menu_toggle"); this.setState({ menuOpen: !this.state.menuOpen }); },
+      closeMenu: () => this.setState({ menuOpen:false }),
+      modeGuestStyle: this.modeStyle(s.view !== "host"), modeHostStyle: this.modeStyle(s.view === "host"),
+      modeHint: s.view === "host" ? "You're managing your properties and enquiries." : "You're browsing stays. Switch to Host to list your property.",
+      helpLink: "https://wa.me/918527667621?text=" + encodeURIComponent("Hello, I need help with The veedu."),
+      canShowMorePlaces: !!(sel && sel.hospitalDistancesTotal > 4),
+      morePlacesLabel: s.showAllPlaces ? "Show fewer places" : "Show all places",
+      toggleMorePlaces: () => this.setState({ showAllPlaces: !this.state.showAllPlaces }),
+      showNearbyBlock: !s.nearbyError,
       goSearchBack: () => { this.track("property_back_to_results"); this.setState({ view:"search" }); },
       goBookStay: () => { this.track("welcome_book_stay_click"); this.setState({ view:"search" }); },
       showAmenities,
