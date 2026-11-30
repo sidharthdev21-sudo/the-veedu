@@ -1,0 +1,50 @@
+[
+ {"scene": "intro", "title": "Intro", "lines": [
+  ["a1", "This is how Aalayam went from selling on Instagram and WhatsApp to running its own Shopify store, and why it chose Shopify."]
+ ]},
+ {"scene": "instagram", "title": "Instagram", "lines": [
+  ["b1", "Aalayam didn't start with a website. It started where its customers already were: on Instagram."],
+  ["b2", "It was the cheapest, fastest way to test demand."],
+  ["b3", "Every post became a product page: a co-ord set, its colour, its fabric and its price. And every direct message became a checkout counter."]
+ ]},
+ {"scene": "whatsapp", "title": "WhatsApp", "lines": [
+  ["c1", "WhatsApp became the shop counter. Customers saw the catalogue, asked about sizes, and confirmed their orders, with a real person on the other side."],
+  ["c2", "One idea from here lasted: send us your measurements, and we'll tell you honestly which size to buy."]
+ ]},
+ {"scene": "test", "title": "Test", "lines": [
+  ["d1", "Before spending more, Aalayam ran one Instagram test campaign, and promoted a pop-up event in Kakkanad, Kochi."],
+  ["d2", "The result was recorded simply as good results. Enough to commit to a bigger plan."]
+ ]},
+ {"scene": "breaks", "title": "Where chat breaks", "lines": [
+  ["e1", "People were interested. But selling through chat started to strain."],
+  ["e2", "Every order was manual. Stock by size was hard to track. Payments came as screenshots. The same questions came again and again. There were no policy pages to build trust, and no way to see which post brought which sale."],
+  ["e3", "Chat sells. But chat doesn't scale."]
+ ]},
+ {"scene": "insight", "title": "The insight", "lines": [
+  ["f1", "The answer wasn't to leave Instagram or WhatsApp. It was to connect them to a home: a website that could take the order."]
+ ]},
+ {"scene": "options", "title": "The options", "lines": [
+  ["g1", "Three platforms made the shortlist."],
+  ["g2", "Shopify: a hosted store with a full checkout and a large app store. Dukaan: an Indian platform built for small sellers, quick and low cost. And WooCommerce: free and flexible, but it needs hosting, updates and technical upkeep."]
+ ]},
+ {"scene": "score", "title": "The scorecard", "lines": [
+  ["h1", "We scored them on seven factors, weighted by what a small team really needs: checkout, ease, apps, data, cost, room to grow, and design."],
+  ["h2", "Dukaan won on cost and ease. WooCommerce won on control. Shopify won on checkout, apps and growth, and came out on top overall."]
+ ]},
+ {"scene": "why", "title": "Why Shopify", "lines": [
+  ["j1", "In the owner's own words, three reasons decided it: checkout, apps, and room to grow."],
+  ["j2", "A real checkout replaced payment screenshots. Apps connected reviews, WhatsApp and Instagram. And the store could grow without being rebuilt. As a bonus, all the sales data would finally be in one place."]
+ ]},
+ {"scene": "build", "title": "Building the store", "lines": [
+  ["k1", "Then the Instagram posts became product pages."],
+  ["k2", "Thirteen products went live: nine co-ord sets, an Anarkali set, an Onam saree, a set mundu, and an Ajrakh skirt, priced from eight hundred and fifty to two thousand rupees."],
+  ["k3", "Every product got a code for its type, colour and size, so stock could be tracked size by size."]
+ ]},
+ {"scene": "trust", "title": "WhatsApp inside, trust pages", "lines": [
+  ["m1", "WhatsApp didn't disappear. It moved inside the store, as a size check and a chat button."],
+  ["m2", "And trust pages did what a chat never could: delivery in five to seven days, thirty-day returns, and order tracking."]
+ ]},
+ {"scene": "loop", "title": "Three channels, one system", "lines": [
+  ["n1", "Today, the three work as one system. Instagram finds her. WhatsApp helps her choose. And Shopify takes the order, and keeps the data."]
+ ]}
+]

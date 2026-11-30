@@ -1,0 +1,95 @@
+1
+00:00:00,500 --> 00:00:08,091
+This is how Aalayam went from selling on Instagram and WhatsApp to running its own Shopify store, and why it chose Shopify.
+
+2
+00:00:08,672 --> 00:00:14,282
+Aalayam didn't start with a website. It started where its customers already were: on Instagram.
+
+3
+00:00:14,202 --> 00:00:16,980
+It was the cheapest, fastest way to test demand.
+
+4
+00:00:16,900 --> 00:00:25,802
+Every post became a product page: a co-ord set, its colour, its fabric and its price. And every direct message became a checkout counter.
+
+5
+00:00:26,382 --> 00:00:35,086
+WhatsApp became the shop counter. Customers saw the catalogue, asked about sizes, and confirmed their orders, with a real person on the other side.
+
+6
+00:00:35,006 --> 00:00:40,774
+One idea from here lasted: send us your measurements, and we'll tell you honestly which size to buy.
+
+7
+00:00:41,354 --> 00:00:48,541
+Before spending more, Aalayam ran one Instagram test campaign, and promoted a pop-up event in Kakkanad, Kochi.
+
+8
+00:00:48,461 --> 00:00:53,372
+The result was recorded simply as good results. Enough to commit to a bigger plan.
+
+9
+00:00:53,952 --> 00:00:57,628
+People were interested. But selling through chat started to strain.
+
+10
+00:00:57,548 --> 00:01:11,043
+Every order was manual. Stock by size was hard to track. Payments came as screenshots. The same questions came again and again. There were no policy pages to build trust, and no way to see which post brought which sale.
+
+11
+00:01:10,963 --> 00:01:13,207
+Chat sells. But chat doesn't scale.
+
+12
+00:01:13,787 --> 00:01:20,608
+The answer wasn't to leave Instagram or WhatsApp. It was to connect them to a home: a website that could take the order.
+
+13
+00:01:21,188 --> 00:01:23,216
+Three platforms made the shortlist.
+
+14
+00:01:23,136 --> 00:01:37,593
+Shopify: a hosted store with a full checkout and a large app store. Dukaan: an Indian platform built for small sellers, quick and low cost. And WooCommerce: free and flexible, but it needs hosting, updates and technical upkeep.
+
+15
+00:01:38,173 --> 00:01:46,717
+We scored them on seven factors, weighted by what a small team really needs: checkout, ease, apps, data, cost, room to grow, and design.
+
+16
+00:01:46,637 --> 00:01:55,164
+Dukaan won on cost and ease. WooCommerce won on control. Shopify won on checkout, apps and growth, and came out on top overall.
+
+17
+00:01:55,744 --> 00:02:00,920
+In the owner's own words, three reasons decided it: checkout, apps, and room to grow.
+
+18
+00:02:00,840 --> 00:02:13,296
+A real checkout replaced payment screenshots. Apps connected reviews, WhatsApp and Instagram. And the store could grow without being rebuilt. As a bonus, all the sales data would finally be in one place.
+
+19
+00:02:13,876 --> 00:02:16,881
+Then the Instagram posts became product pages.
+
+20
+00:02:16,801 --> 00:02:27,827
+Thirteen products went live: nine co-ord sets, an Anarkali set, an Onam saree, a set mundu, and an Ajrakh skirt, priced from eight hundred and fifty to two thousand rupees.
+
+21
+00:02:27,747 --> 00:02:33,601
+Every product got a code for its type, colour and size, so stock could be tracked size by size.
+
+22
+00:02:34,181 --> 00:02:39,389
+WhatsApp didn't disappear. It moved inside the store, as a size check and a chat button.
+
+23
+00:02:39,309 --> 00:02:46,304
+And trust pages did what a chat never could: delivery in five to seven days, thirty-day returns, and order tracking.
+
+24
+00:02:46,884 --> 00:02:55,139
+Today, the three work as one system. Instagram finds her. WhatsApp helps her choose. And Shopify takes the order, and keeps the data.

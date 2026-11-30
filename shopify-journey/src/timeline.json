@@ -1,0 +1,246 @@
+{
+ "fps": 30,
+ "durationInFrames": 5293,
+ "scenes": [
+  {
+   "id": "intro",
+   "title": "Intro",
+   "from": 0,
+   "durationInFrames": 245,
+   "lines": [
+    {
+     "id": "a1",
+     "text": "This is how Aalayam went from selling on Instagram and WhatsApp to running its own Shopify store, and why it chose Shopify.",
+     "from": 15,
+     "durationInFrames": 219
+    }
+   ]
+  },
+  {
+   "id": "instagram",
+   "title": "Instagram",
+   "from": 245,
+   "durationInFrames": 531,
+   "lines": [
+    {
+     "id": "b1",
+     "text": "Aalayam didn't start with a website. It started where its customers already were: on Instagram.",
+     "from": 15,
+     "durationInFrames": 159
+    },
+    {
+     "id": "b2",
+     "text": "It was the cheapest, fastest way to test demand.",
+     "from": 181,
+     "durationInFrames": 74
+    },
+    {
+     "id": "b3",
+     "text": "Every post became a product page: a co-ord set, its colour, its fabric and its price. And every direct message became a checkout counter.",
+     "from": 262,
+     "durationInFrames": 258
+    }
+   ]
+  },
+  {
+   "id": "whatsapp",
+   "title": "WhatsApp",
+   "from": 776,
+   "durationInFrames": 450,
+   "lines": [
+    {
+     "id": "c1",
+     "text": "WhatsApp became the shop counter. Customers saw the catalogue, asked about sizes, and confirmed their orders, with a real person on the other side.",
+     "from": 15,
+     "durationInFrames": 252
+    },
+    {
+     "id": "c2",
+     "text": "One idea from here lasted: send us your measurements, and we'll tell you honestly which size to buy.",
+     "from": 274,
+     "durationInFrames": 164
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "title": "Test",
+   "from": 1226,
+   "durationInFrames": 378,
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Before spending more, Aalayam ran one Instagram test campaign, and promoted a pop-up event in Kakkanad, Kochi.",
+     "from": 15,
+     "durationInFrames": 207
+    },
+    {
+     "id": "d2",
+     "text": "The result was recorded simply as good results. Enough to commit to a bigger plan.",
+     "from": 228,
+     "durationInFrames": 138
+    }
+   ]
+  },
+  {
+   "id": "breaks",
+   "title": "Where chat breaks",
+   "from": 1604,
+   "durationInFrames": 595,
+   "lines": [
+    {
+     "id": "e1",
+     "text": "People were interested. But selling through chat started to strain.",
+     "from": 15,
+     "durationInFrames": 101
+    },
+    {
+     "id": "e2",
+     "text": "Every order was manual. Stock by size was hard to track. Payments came as screenshots. The same questions came again and again. There were no policy pages to build trust, and no way to see which post brought which sale.",
+     "from": 122,
+     "durationInFrames": 396
+    },
+    {
+     "id": "e3",
+     "text": "Chat sells. But chat doesn't scale.",
+     "from": 525,
+     "durationInFrames": 58
+    }
+   ]
+  },
+  {
+   "id": "insight",
+   "title": "The insight",
+   "from": 2199,
+   "durationInFrames": 222,
+   "lines": [
+    {
+     "id": "f1",
+     "text": "The answer wasn't to leave Instagram or WhatsApp. It was to connect them to a home: a website that could take the order.",
+     "from": 15,
+     "durationInFrames": 196
+    }
+   ]
+  },
+  {
+   "id": "options",
+   "title": "The options",
+   "from": 2421,
+   "durationInFrames": 509,
+   "lines": [
+    {
+     "id": "g1",
+     "text": "Three platforms made the shortlist.",
+     "from": 15,
+     "durationInFrames": 52
+    },
+    {
+     "id": "g2",
+     "text": "Shopify: a hosted store with a full checkout and a large app store. Dukaan: an Indian platform built for small sellers, quick and low cost. And WooCommerce: free and flexible, but it needs hosting, updates and technical upkeep.",
+     "from": 73,
+     "durationInFrames": 425
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "title": "The scorecard",
+   "from": 2930,
+   "durationInFrames": 527,
+   "lines": [
+    {
+     "id": "h1",
+     "text": "We scored them on seven factors, weighted by what a small team really needs: checkout, ease, apps, data, cost, room to grow, and design.",
+     "from": 15,
+     "durationInFrames": 247
+    },
+    {
+     "id": "h2",
+     "text": "Dukaan won on cost and ease. WooCommerce won on control. Shopify won on checkout, apps and growth, and came out on top overall.",
+     "from": 269,
+     "durationInFrames": 247
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "title": "Why Shopify",
+   "from": 3457,
+   "durationInFrames": 544,
+   "lines": [
+    {
+     "id": "j1",
+     "text": "In the owner's own words, three reasons decided it: checkout, apps, and room to grow.",
+     "from": 15,
+     "durationInFrames": 146
+    },
+    {
+     "id": "j2",
+     "text": "A real checkout replaced payment screenshots. Apps connected reviews, WhatsApp and Instagram. And the store could grow without being rebuilt. As a bonus, all the sales data would finally be in one place.",
+     "from": 168,
+     "durationInFrames": 365
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "title": "Building the store",
+   "from": 4001,
+   "durationInFrames": 609,
+   "lines": [
+    {
+     "id": "k1",
+     "text": "Then the Instagram posts became product pages.",
+     "from": 15,
+     "durationInFrames": 81
+    },
+    {
+     "id": "k2",
+     "text": "Thirteen products went live: nine co-ord sets, an Anarkali set, an Onam saree, a set mundu, and an Ajrakh skirt, priced from eight hundred and fifty to two thousand rupees.",
+     "from": 103,
+     "durationInFrames": 322
+    },
+    {
+     "id": "k3",
+     "text": "Every product got a code for its type, colour and size, so stock could be tracked size by size.",
+     "from": 431,
+     "durationInFrames": 167
+    }
+   ]
+  },
+  {
+   "id": "trust",
+   "title": "WhatsApp inside, trust pages",
+   "from": 4610,
+   "durationInFrames": 382,
+   "lines": [
+    {
+     "id": "m1",
+     "text": "WhatsApp didn't disappear. It moved inside the store, as a size check and a chat button.",
+     "from": 15,
+     "durationInFrames": 147
+    },
+    {
+     "id": "m2",
+     "text": "And trust pages did what a chat never could: delivery in five to seven days, thirty-day returns, and order tracking.",
+     "from": 169,
+     "durationInFrames": 201
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "title": "Three channels, one system",
+   "from": 4992,
+   "durationInFrames": 301,
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Today, the three work as one system. Instagram finds her. WhatsApp helps her choose. And Shopify takes the order, and keeps the data.",
+     "from": 15,
+     "durationInFrames": 239
+    }
+   ]
+  }
+ ]
+}
