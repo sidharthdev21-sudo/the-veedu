@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Veedu — Built, Then Approached</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --obsidian:#08090C; --charcoal:#0E1015; --charcoal2:#14171E; --line:#22262F; --white:#ECECF1; --grey:#A3A5B0; --dim:#6B6E79; --cyan:#6CF0FF; --violet:#B48CFF; --lime:#D4FF6A; --green:#5EE6A8; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--obsidian); }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--obsidian); font-family: 'Inter', system-ui, sans-serif; color: var(--white); }
+  h1, h2, h3 { font-family: 'Space Grotesk', 'Inter', sans-serif; margin: 0; letter-spacing: -0.02em; font-weight: 500; }
+  p { margin: 0; }
+  .grid { position: absolute; inset: 0; opacity: 0.04; background-image: linear-gradient(var(--grey) 1px, transparent 1px), linear-gradient(90deg, var(--grey) 1px, transparent 1px); background-size: 160px 160px; }
+  .scene { position: absolute; inset: 0; opacity: 0; }
+  .abs { position: absolute; }
+  #bug { position: absolute; top: 56px; left: 96px; font-family: 'Space Grotesk'; font-size: 20px; letter-spacing: 4px; color: rgba(236,236,241,0.6); }
+  #bug b { color: var(--cyan); font-weight: 500; }
+  #plan { position: absolute; top: 48px; right: 96px; font-family: 'Space Grotesk'; font-size: 17px; letter-spacing: 3px; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--violet); color: var(--violet); }
+  #built { position: absolute; top: 48px; right: 96px; font-family: 'Space Grotesk'; font-size: 17px; letter-spacing: 3px; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--green); color: var(--green); }
+  .eyebrow { font-family: 'Space Grotesk'; font-size: 22px; letter-spacing: 5px; text-transform: uppercase; color: var(--cyan); }
+  .h-xl { font-size: 84px; line-height: 1.05; } .h-l { font-size: 58px; line-height: 1.1; } .h-m { font-size: 40px; line-height: 1.18; }
+  .soft { color: var(--grey); }
+  .panel { background: var(--charcoal); border: 1px solid var(--line); border-radius: 20px; }
+  .k { font-family: 'Space Grotesk'; font-size: 18px; letter-spacing: 3px; text-transform: uppercase; color: var(--dim); }
+  .card { padding: 24px 28px; }
+  .card h3 { font-size: 30px; margin-top: 10px; line-height: 1.2; }
+  .card p { font-size: 22px; color: var(--grey); margin-top: 10px; line-height: 1.4; }
+  .src { position: absolute; left: 96px; bottom: 56px; font-size: 20px; color: var(--grey); }
+  .src::before { content: "SOURCE  "; color: var(--dim); letter-spacing: 2px; font-family: 'Space Grotesk'; font-size: 17px; }
+  .node { position: absolute; padding: 18px 22px; }
+  .node h3 { font-size: 26px; } .node p { font-size: 19px; color: var(--grey); margin-top: 6px; line-height: 1.35; }
+  .strike { position: relative; } .strike::after { content: ''; position: absolute; left: -4px; right: -4px; top: 52%; height: 3px; background: var(--violet); transform: scaleX(var(--s, 0)); transform-origin: left; }
+  .row { display: grid; grid-template-columns: 300px 1fr 70px 1fr; align-items: center; padding: 18px 0; border-top: 1px solid var(--line); font-size: 28px; }
+  .seg { height: 72px; border-radius: 12px; display: flex; align-items: center; padding: 0 22px; font-family: 'Space Grotesk'; font-size: 26px; color: #0A0B0E; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="grid"></div>
+
+  <!-- 1 BUILT / PLANNED -->
+  <section class="scene" data-i="0">
+    <div class="abs a" data-t="1.4" style="left:0;top:0;width:960px;height:1080px;background:rgba(94,230,168,0.07);border-right:2px solid var(--line)"></div>
+    <div class="abs a" data-t="1.4" style="left:96px;top:420px"><div class="k" style="color:var(--green)">Real</div><h1 class="h-xl" style="margin-top:14px;color:var(--green)">Built</h1><p class="soft" style="font-size:26px;margin-top:14px">The prototype · Aug–Oct 2026</p></div>
+    <div class="abs a" data-t="3.0" style="left:1056px;top:420px"><div class="k" style="color:var(--violet)">Not yet</div><h1 class="h-xl" style="margin-top:14px;color:var(--violet)">Planned</h1><p class="soft" style="font-size:26px;margin-top:14px">Hospital and host outreach</p></div>
+    <div class="abs a" data-t="4.7" style="left:0;right:0;top:860px;text-align:center;font-size:30px;font-family:'Space Grotesk'">Built, Then Approached · <span class="soft">The Veedu outreach plan</span></div>
+  </section>
+
+  <!-- 2 ARCHITECTURE -->
+  <section class="scene" data-i="1" data-tag="built">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">How I built it</div></div>
+    <div class="node panel a" data-t="0.4" style="left:96px;top:240px;width:420px;border-color:rgba(94,230,168,.6)"><h3>Claude Code</h3><p>prompts become code changes</p></div>
+    <div class="node panel a" data-t="3.3" style="left:96px;top:420px;width:420px"><h3>GitHub repository</h3><p>index.html + support.js · 13 commits</p></div>
+    <div class="node panel a" data-t="3.8" style="left:96px;top:600px;width:420px"><h3>GitHub Pages</h3><p>the live site anyone can open</p></div>
+    <div class="abs a" data-t="3.3" style="left:305px;top:338px;width:2px;height:80px;background:var(--dim)"></div>
+    <div class="abs a" data-t="3.8" style="left:305px;top:518px;width:2px;height:80px;background:var(--dim)"></div>
+    <div class="abs a" data-t="10.4" style="left:516px;top:648px;width:122px;height:2px;background:var(--dim)"></div>
+    <div class="abs a" data-t="10.4" style="left:1062px;top:622px;width:116px;height:2px;background:var(--dim)"></div>
+    <div class="node panel a" data-t="10.4" style="left:640px;top:600px;width:420px"><h3>The Veedu web app</h3><p>families search · hosts manage listings</p></div>
+    <div class="abs panel a" data-t="5.0" style="left:1180px;top:240px;width:644px;padding:22px 26px;background:#0B0D11"><div style="font-family:'Space Grotesk';font-size:28px">Supabase</div>
+      <div class="panel" style="padding:16px 20px;margin-top:14px"><div style="font-size:24px">Auth</div><div class="soft" style="font-size:19px">host sign-up and sign-in</div></div>
+      <div class="panel" style="padding:16px 20px;margin-top:12px"><div style="font-size:24px">Postgres</div><div class="soft" style="font-size:19px">properties · hospitals · enquiries · reviews · blocked dates · analytics</div></div>
+      <div class="panel" style="padding:16px 20px;margin-top:12px"><div style="font-size:24px">Storage</div><div class="soft" style="font-size:19px">property photos and videos</div></div></div>
+    <div class="abs" style="left:96px;top:820px;width:1728px;display:flex;gap:16px">
+      <div class="panel a" data-t="11.2" style="padding:16px 22px;font-size:22px">WhatsApp · guest messages host</div><div class="panel a" data-t="11.5" style="padding:16px 22px;font-size:22px">Airbnb iCal · hourly availability</div><div class="panel a" data-t="11.8" style="padding:16px 22px;font-size:22px">Maps + Overpass · nearby places</div></div>
+  </section>
+
+  <!-- 3 COMMITS -->
+  <section class="scene" data-i="2" data-tag="built">
+    <div class="abs a" data-t="0.4" style="left:96px;top:170px;display:flex;align-items:baseline;gap:24px"><span style="font-family:'Space Grotesk';font-size:140px;font-weight:600;letter-spacing:-0.04em">13</span><span style="font-size:34px" class="soft">commits · Aug to Oct 2026</span></div>
+    <div class="abs a" data-t="0.8" style="left:96px;top:470px;width:1728px;height:2px;background:var(--line)"></div>
+    <div class="abs" style="left:96px;top:440px;width:1728px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px">
+      <div class="a" data-t="2.6"><div style="width:22px;height:22px;border-radius:50%;background:var(--green);margin-top:19px"></div><div class="k" style="margin-top:20px;color:var(--green)">12 Aug</div><div style="font-size:28px;margin-top:8px;font-family:'Space Grotesk'">Reviews only from real stays</div></div>
+      <div class="a" data-t="4.7"><div style="width:22px;height:22px;border-radius:50%;background:var(--green);margin-top:19px"></div><div class="k" style="margin-top:20px;color:var(--green)">12 Aug</div><div style="font-size:28px;margin-top:8px;font-family:'Space Grotesk'">WhatsApp one tap away</div></div>
+      <div class="a" data-t="6.1"><div style="width:22px;height:22px;border-radius:50%;background:var(--green);margin-top:19px"></div><div class="k" style="margin-top:20px;color:var(--green)">28 Aug</div><div style="font-size:28px;margin-top:8px;font-family:'Space Grotesk'">Airbnb calendar sync</div></div>
+      <div class="a" data-t="7.0"><div style="width:22px;height:22px;border-radius:50%;background:var(--green);margin-top:19px"></div><div class="k" style="margin-top:20px;color:var(--green)">31 Aug</div><div style="font-size:28px;margin-top:8px;font-family:'Space Grotesk'">Hosts control their listings</div></div>
+    </div>
+    <div class="src a" data-t="0.4" style="--x:0">Project repository commit history</div>
+  </section>
+
+  <!-- 4 GAPS -->
+  <section class="scene" data-i="3">
+    <div class="abs" style="left:96px;top:160px"><div class="eyebrow a" data-t="0.2">Tested against my own research · Nov 2026</div><h2 class="h-l a" data-t="0.5" style="margin-top:20px">I found gaps.</h2></div>
+    <div class="abs" style="left:96px;top:380px;width:1728px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px">
+      <div class="card panel a" data-t="3.6" style="border-color:rgba(180,140,255,.5)"><div class="k" style="color:var(--violet)">Gap 1</div><h3>Straight-line distances</h3><p>not walking or driving routes</p></div>
+      <div class="card panel a" data-t="5.1" style="border-color:rgba(180,140,255,.5)"><div class="k" style="color:var(--violet)">Gap 2</div><h3>Areas, not hospitals</h3><p>12 areas in the search picker</p></div>
+      <div class="card panel a" data-t="6.8" style="border-color:rgba(180,140,255,.5)"><div class="k" style="color:var(--violet)">Gap 3</div><h3>No listings yet</h3><p>0 published on the live site</p></div>
+      <div class="card panel a" data-t="8.6" style="border-color:rgba(180,140,255,.5)"><div class="k" style="color:var(--violet)">Gap 4</div><h3><span class="strike" id="vstrike">"Verified"</span></h3><p>with nothing behind it yet</p></div>
+    </div>
+  </section>
+
+  <!-- 5 KERALA -->
+  <section class="scene" data-i="4">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">Kerala is promoting homestays</div></div>
+    <div class="abs" style="left:96px;top:230px;display:flex;gap:18px">
+      <div class="panel a" data-t="2.1" style="padding:26px 34px;text-align:center;width:250px;border-color:rgba(108,240,255,.6)"><div style="font-size:44px">◆</div><div style="font-family:'Space Grotesk';font-size:32px;margin-top:8px">Diamond</div></div>
+      <div class="panel a" data-t="2.4" style="padding:26px 34px;text-align:center;width:250px"><div style="font-size:44px;color:var(--lime)">●</div><div style="font-family:'Space Grotesk';font-size:32px;margin-top:8px">Gold</div></div>
+      <div class="panel a" data-t="2.7" style="padding:26px 34px;text-align:center;width:250px"><div style="font-size:44px;color:var(--grey)">●</div><div style="font-family:'Space Grotesk';font-size:32px;margin-top:8px">Silver</div></div>
+      <div class="a" data-t="3.0" style="padding:26px 10px;width:520px;font-size:26px;line-height:1.4" class="soft">Official homestay classification by Kerala Tourism, against a published checklist</div>
+    </div>
+    <div class="abs" style="left:96px;top:480px;width:1728px;display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div class="card panel a" data-t="5.6"><div class="k" style="color:var(--cyan)">K-Homes · Budget 2025</div><h3>Unoccupied homes turned into tourist stays</h3><p>Starting at Kovalam, Kumarakom, Munnar and Fort Kochi</p></div>
+      <div class="card panel a" data-t="6.6"><div class="k" style="color:var(--cyan)">Responsible Tourism Mission</div><h3>17,631 women tourism entrepreneurs registered</h3><p>Including homestay owners · training for 952 units</p></div>
+    </div>
+    <div class="abs a" data-t="9.7" style="left:96px;top:800px;font-size:34px;font-family:'Space Grotesk'">A ready-made source of <span style="color:var(--lime)">trusted supply.</span></div>
+    <div class="src a" data-t="2.1">Kerala Tourism homestay classification pages · K-Homes and RT Mission news reports, 2025</div>
+  </section>
+
+  <!-- 6 COMPARISON -->
+  <section class="scene" data-i="5">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">How The Veedu should be seen</div></div>
+    <div class="abs" style="left:96px;top:230px;width:1728px">
+      <div class="row a" data-t="0.4" style="border-top:none;font-size:20px;letter-spacing:3px;font-family:'Space Grotesk'"><span></span><span style="color:var(--dim)">BOOKING PLATFORMS</span><span></span><span style="color:var(--cyan)">THE VEEDU</span></div>
+      <div class="row a" data-t="2.7"><span class="k">Starts with</span><span class="soft">a city and dates</span><span class="soft">→</span><span>the hospital</span></div>
+      <div class="row a" data-t="6.7"><span class="k">Distance</span><span class="soft">"near the hospital"</span><span class="soft">→</span><span>measured walk to the entrance</span></div>
+      <div class="row a" data-t="8.8"><span class="k">Price</span><span class="soft">headline rate</span><span class="soft">→</span><span>all-in price for the family</span></div>
+      <div class="row a" data-t="10.6"><span class="k">Trust</span><span class="soft">platform star ratings</span><span class="soft">→</span><span>state grade + our dated check</span></div>
+    </div>
+  </section>
+
+  <!-- 7 PRODUCT -->
+  <section class="scene" data-i="6">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">Designed into the product · next build</div></div>
+    <div class="abs" style="left:96px;top:240px;width:820px;display:grid;gap:14px">
+      <div class="panel a" data-t="2.2" style="padding:22px 26px;font-size:30px">Hospital-first search</div>
+      <div class="panel a" data-t="2.9" style="padding:22px 26px;font-size:30px">A dated facts card</div>
+      <div class="panel a" data-t="3.7" style="padding:22px 26px;font-size:30px">A family share card</div>
+      <div class="panel a" data-t="4.6" style="padding:22px 26px;font-size:30px">Malayalam throughout</div>
+    </div>
+    <div class="abs a" data-t="1.0" style="left:1000px;top:240px;width:824px;padding:30px 34px;border:1.5px dashed rgba(163,165,176,.45);border-radius:20px">
+      <div class="k">Concept wireframe · not a live product</div>
+      <div style="font-family:'Space Grotesk';font-size:32px;margin-top:14px">Checked facts</div>
+      <div style="display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line);margin-top:14px;font-size:24px"><span>Walk to main entrance</span><span style="color:var(--dim)">[measured] min</span></div>
+      <div style="display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line);font-size:24px"><span>All-in price · family of [n]</span><span style="color:var(--dim)">₹[total]</span></div>
+      <div style="display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line);font-size:24px"><span>Kerala Tourism grade</span><span style="color:var(--dim)">[grade]</span></div>
+      <div style="display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line);font-size:24px"><span>Checked in person</span><span style="color:var(--dim)">[date]</span></div>
+    </div>
+  </section>
+
+  <!-- 8 HOSTS -->
+  <section class="scene" data-i="7" data-tag="plan">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">Supply comes first</div></div>
+    <div class="abs" style="left:96px;top:250px;width:1728px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+      <div class="card panel a" data-t="1.8"><div class="k">1</div><h3>Build the long list</h3><p>classified homestays, RT Mission members</p></div>
+      <div class="card panel a" data-t="2.7"><div class="k">2</div><h3>First call</h3><p>week-long stays? 3+ guests?</p></div>
+      <div class="card panel a" data-t="3.6" style="border-color:rgba(212,255,106,.6)"><div class="k" style="color:var(--lime)">3</div><h3>Visit and verify</h3><p>certificate seen · walk timed · all-in price</p></div>
+      <div class="card panel a" data-t="4.5"><div class="k">4</div><h3>Founding-host terms</h3><p>free in pilot · 24 h replies</p></div>
+      <div class="card panel a" data-t="5.4"><div class="k">5</div><h3>Publish, dated</h3><p>re-check every 30 days</p></div>
+      <div class="card panel a" data-t="6.3"><div class="k">6</div><h3>Close the loop</h3><p>did distance and price match?</p></div>
+    </div>
+  </section>
+
+  <!-- 9 FLOW -->
+  <section class="scene" data-i="8" data-tag="plan">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">Then a hospital · Aster Medcity first</div></div>
+    <div class="abs" style="left:96px;top:330px;width:1728px;display:grid;grid-template-columns:1fr 50px 1fr 50px 1fr 50px 1fr;align-items:center">
+      <div class="card panel a" data-t="4.2"><div class="k">1</div><h3>Fix the product</h3></div><div class="a soft" data-t="4.5" style="text-align:center;font-size:36px">→</div>
+      <div class="card panel a" data-t="4.8" style="border-color:rgba(212,255,106,.6)"><div class="k" style="color:var(--lime)">2</div><h3>Verify homestays</h3></div><div class="a soft" data-t="5.1" style="text-align:center;font-size:36px">→</div>
+      <div class="card panel a" data-t="5.6"><div class="k">3</div><h3>Warm introduction</h3></div><div class="a soft" data-t="5.9" style="text-align:center;font-size:36px">→</div>
+      <div class="card panel a" data-t="6.6"><div class="k">4</div><h3>First meeting</h3></div>
+    </div>
+    <div class="abs a" data-t="7.4" style="left:96px;top:620px;font-size:34px;font-family:'Space Grotesk'">Supply first, <span class="soft">then a permission-based ask.</span></div>
+  </section>
+
+  <!-- 10 DECISION -->
+  <section class="scene" data-i="9" data-tag="plan">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">The ask</div></div>
+    <div class="abs a" data-t="0.4" style="left:820px;top:230px;width:280px;height:280px;transform-origin:center"><div style="width:200px;height:200px;margin:40px;transform:rotate(45deg);border:2px solid var(--grey)"></div><div class="abs" style="left:0;top:118px;width:280px;text-align:center;font-family:'Space Grotesk';font-size:28px">Share the list?</div></div>
+    <div class="abs card panel a" data-t="1.6" style="left:96px;top:290px;width:560px;border-color:rgba(108,240,255,.5)"><div class="k" style="color:var(--cyan)">Yes</div><h3>Help desk shares our QR card with families who ask</h3><p>no endorsement claimed · monthly review</p></div>
+    <div class="abs card panel a" data-t="4.7" style="left:1264px;top:290px;width:560px"><div class="k">No, or not yet</div><h3>Families find us via search and WhatsApp</h3><p>ask again with results</p></div>
+  </section>
+
+  <!-- 11 TEAMS -->
+  <section class="scene" data-i="10" data-tag="plan">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">Who I'd approach</div></div>
+    <div class="abs" style="left:96px;top:260px;width:1728px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div class="card panel a" data-t="3.4" style="padding:34px"><div class="k" style="color:var(--cyan)">Aster Medcity · now</div><h3 style="font-size:38px">Patient relations · international patient desk</h3><p>they already field "where can my family stay?" questions</p></div>
+      <div class="card panel a" data-t="6.6" style="padding:34px;opacity:.7"><div class="k">Amrita · later</div><h3 style="font-size:38px">Inpatient admissions counter</h3><p>manages the on-campus guest house</p></div>
+    </div>
+    <div class="abs a" data-t="7.5" style="left:96px;top:660px;font-size:26px" class="soft">Warm introduction first · no cold pitching at counters · nothing on hospital premises</div>
+  </section>
+
+  <!-- 12 ONE-PAGER -->
+  <section class="scene" data-i="11" data-tag="plan">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">One page left behind</div></div>
+    <div class="abs a" data-t="2.1" style="left:96px;top:240px;width:820px;padding:40px;border:1.5px dashed rgba(163,165,176,.45);border-radius:20px">
+      <div class="k">Concept · not printed yet</div>
+      <div style="font-family:'Space Grotesk';font-size:36px;margin-top:16px;line-height:1.2">Checked places to stay near Aster Medcity, for families of patients</div>
+      <div style="font-size:22px;color:var(--grey);margin-top:18px;line-height:1.5">Each visited in person · walk time to the main entrance · all-in family price · Kerala Tourism grade where it exists</div>
+    </div>
+    <div class="abs" style="left:1000px;top:240px;width:824px;display:grid;gap:14px">
+      <div class="panel a" data-t="6.0" style="padding:22px 26px;font-size:30px">Free for families and the hospital</div>
+      <div class="panel a" data-t="6.6" style="padding:22px 26px;font-size:30px">Independent · no endorsement claimed</div>
+      <div class="panel a" data-t="8.2" style="padding:22px 26px;font-size:30px">No referral fees</div>
+      <div class="panel a" data-t="9.6" style="padding:22px 26px;font-size:30px">No patient data</div>
+    </div>
+  </section>
+
+  <!-- 13 MEETING -->
+  <section class="scene" data-i="12" data-tag="plan">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">First meeting</div><h2 class="h-l a" data-t="0.4" style="margin-top:20px">20 minutes, mostly listening.</h2></div>
+    <div class="abs" style="left:96px;top:420px;width:1728px;display:flex;gap:8px">
+      <div class="seg a" data-t="3.3" style="width:40%;background:var(--cyan)">Listen · 8 min</div>
+      <div class="seg a" data-t="7.1" style="width:25%;background:var(--grey)">Show · 5</div>
+      <div class="seg a" data-t="7.8" style="width:20%;background:var(--lime)">Ask · 4</div>
+      <div class="seg a" data-t="8.5" style="width:15%;background:#6B6E79;color:var(--white)">Next · 3</div>
+    </div>
+    <div class="abs" style="left:96px;top:540px;font-size:28px;line-height:1.7" >
+      <div class="a soft" data-t="3.3">How are these questions handled today?</div>
+      <div class="a soft" data-t="5.5">What goes wrong for families?</div>
+      <div class="a" data-t="7.8">Could the desk share our QR card with families who ask?</div>
+    </div>
+  </section>
+
+  <!-- 14 RED LINES -->
+  <section class="scene" data-i="13" data-tag="plan">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2" style="color:var(--violet)">Lines I'd never cross</div></div>
+    <div class="abs" style="left:96px;top:260px;width:1728px;display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div class="card panel a" data-t="2.2"><h3><span class="strike rl">"Partnered with…"</span></h3><p>not without a signed agreement</p></div>
+      <div class="card panel a" data-t="4.8"><h3><span class="strike rl">Hospital logos</span></h3><p>never on our materials</p></div>
+      <div class="card panel a" data-t="6.3"><h3><span class="strike rl">Paying staff for referrals</span></h3><p>it would compromise their duty to patients</p></div>
+      <div class="card panel a" data-t="8.2"><h3><span class="strike rl">Medical data</span></h3><p>never asked for, never stored</p></div>
+    </div>
+  </section>
+
+  <!-- 15 TIMELINE -->
+  <section class="scene" data-i="14" data-tag="plan">
+    <div class="abs" style="left:96px;top:150px"><div class="eyebrow a" data-t="0.2">Eight weeks, end to end</div></div>
+    <div class="abs a" data-t="0.4" style="left:96px;top:300px;width:1728px;height:2px;background:var(--line)"></div>
+    <div class="abs" style="left:96px;top:270px;width:1728px;display:grid;grid-template-columns:repeat(5,1fr)">
+      <div class="a" data-t="1.9"><div style="width:22px;height:22px;border-radius:50%;border:2px solid var(--cyan);background:var(--obsidian);margin-top:19px"></div><div class="k" style="margin-top:18px;color:var(--cyan)">Week 1</div><div style="font-size:26px;margin-top:8px">Fix the product</div></div>
+      <div class="a" data-t="2.8"><div style="width:22px;height:22px;border-radius:50%;border:2px solid var(--cyan);background:var(--obsidian);margin-top:19px"></div><div class="k" style="margin-top:18px;color:var(--cyan)">Weeks 1–3</div><div style="font-size:26px;margin-top:8px">Verify supply</div></div>
+      <div class="a" data-t="3.7"><div style="width:22px;height:22px;border-radius:50%;border:2px solid var(--cyan);background:var(--obsidian);margin-top:19px"></div><div class="k" style="margin-top:18px;color:var(--cyan)">Weeks 3–4</div><div style="font-size:26px;margin-top:8px">Meet the hospital</div></div>
+      <div class="a" data-t="4.6"><div style="width:22px;height:22px;border-radius:50%;border:2px solid var(--cyan);background:var(--obsidian);margin-top:19px"></div><div class="k" style="margin-top:18px;color:var(--cyan)">Weeks 4–8</div><div style="font-size:26px;margin-top:8px">Soft launch</div></div>
+      <div class="a" data-t="5.8"><div style="width:22px;height:22px;transform:rotate(45deg);border:2px solid var(--lime);background:var(--obsidian);margin-top:19px;margin-left:2px"></div><div class="k" style="margin-top:18px;color:var(--lime)">Week 8</div><div style="font-size:26px;margin-top:8px">Review: continue, adjust, stop</div></div>
+    </div>
+    <div class="abs a" data-t="7.6" style="left:96px;top:600px;width:1728px;display:flex;gap:14px;flex-wrap:wrap">
+      <span class="panel" style="padding:14px 22px;font-size:24px">Success: a written yes from the desk</span><span class="panel" style="padding:14px 22px;font-size:24px">Families say the facts card saved calls</span><span class="panel" style="padding:14px 22px;font-size:24px">No listing found wrong</span>
+    </div>
+  </section>
+
+  <!-- 16 CLOSE -->
+  <section class="scene" data-i="15">
+    <div class="abs" style="left:96px;top:240px">
+      <h2 class="h-m soft a" data-t="0.4">None of this has happened yet.</h2>
+      <h1 class="h-xl a" data-t="4.7" style="margin-top:50px">Build first.</h1>
+      <h1 class="h-xl a" data-t="5.9">Verify everything.</h1>
+      <h1 class="h-xl a" data-t="7.2" style="color:var(--cyan)">Permission before attention.</h1>
+    </div>
+  </section>
+
+  <!-- END -->
+  <section class="scene" data-i="16">
+    <div class="abs" style="left:96px;top:340px">
+      <div class="a" data-t="0.2" style="font-family:'Space Grotesk';font-size:150px;font-weight:600;letter-spacing:-0.04em">The <span style="color:var(--cyan)">Veedu</span></div>
+      <div class="a" data-t="0.6" style="font-family:'Space Grotesk';font-size:38px;margin-top:8px">Built, Then Approached</div>
+      <div class="a" data-t="1.2" style="font-size:20px;color:var(--dim);margin-top:60px">Prototype built Aug–Oct 2026 · outreach is a plan, not carried out · no hospital partnerships exist</div>
+    </div>
+  </section>
+
+  <div id="bug">THE VEEDU <b>·</b> EP 06</div>
+  <div id="plan">PLAN · NOT CARRIED OUT</div>
+  <div id="built">BUILT</div>
+</div>
+
+<script src="timing.js"></script>
+<script>
+  const clamp = v => Math.max(0, Math.min(1, v));
+  const ease = p => 1 - Math.pow(1 - p, 3);
+  const $ = id => document.getElementById(id);
+  const scenes = [...document.querySelectorAll('.scene')].map(s => { const T = TIMING.scenes[+s.dataset.i]; return { el: s, start: T.start, dur: T.dur, tag: s.dataset.tag, items: [...s.querySelectorAll('.a')] }; });
+  const TOTAL = TIMING.total; window.TOTAL = TOTAL;
+  const FADE = 0.4;
+  function render(t) {
+    let active = null, av = 0;
+    for (const s of scenes) {
+      const L = t - s.start;
+      if (L < -0.01 || L > s.dur + 0.01) { s.el.style.opacity = 0; continue; }
+      const vis = Math.min(clamp(L / FADE), clamp((s.dur - L) / FADE));
+      s.el.style.opacity = vis; if (vis > av) { active = s; av = vis; }
+      for (const it of s.items) {
+        const p = ease(clamp((L - (+it.dataset.t || 0)) / 0.55));
+        it.style.opacity = p;
+        if (!it.style.width || it.classList.contains('seg')) it.style.transform = it.classList.contains('seg') ? `scaleX(${p})` : `translateY(${(1 - p) * 22}px)`;
+        if (it.classList.contains('seg')) it.style.transformOrigin = 'left';
+      }
+      if (s.el.dataset.i === '3') $('vstrike').style.setProperty('--s', ease(clamp((L - 9.4) / 0.5)));
+      if (s.el.dataset.i === '13') s.el.querySelectorAll('.rl').forEach((e, k) => e.style.setProperty('--s', ease(clamp((L - [2.9, 5.4, 6.9, 8.8].at(k)) / 0.5))));
+    }
+    const tag = active ? active.tag : null;
+    $('plan').style.opacity = tag === 'plan' ? av : 0;
+    $('built').style.opacity = tag === 'built' ? av : 0;
+    $('bug').style.opacity = active && !['0', '15', '16'].includes(active.el.dataset.i) ? av : 0;
+  }
+  window.render = render;
+  if (!window.__RENDERING__) {
+    const t0 = performance.now() - (+(new URLSearchParams(location.search).get('t') || 0)) * 1000;
+    const fit = () => { const k = Math.min(innerWidth / 1920, innerHeight / 1080); document.getElementById('stage').style.cssText += `;transform:scale(${k});transform-origin:0 0`; };
+    addEventListener('resize', fit); fit();
+    (function loop(){ render(((performance.now() - t0) / 1000) % TOTAL); requestAnimationFrame(loop); })();
+  }
+</script>
+</body>
+</html>
