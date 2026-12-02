@@ -1,0 +1,1619 @@
+1
+00:00:00,000 --> 00:00:04,500
+Welcome! In this video, we will learn product management from scratch.
+
+2
+00:00:04,767 --> 00:00:08,000
+You don't need any business or technology background.
+
+3
+00:00:08,267 --> 00:00:13,467
+We will use simple words, everyday examples, and one tiny tea stall.
+
+4
+00:00:13,733 --> 00:00:19,733
+Meet Ammu. She runs a small chai stall next to a big office park in Kochi, in India.
+
+5
+00:00:20,000 --> 00:00:25,367
+Ammu is made up, but her stall will help us understand every idea in this video.
+
+6
+00:00:25,633 --> 00:00:31,600
+Because a tiny tea stall and a giant tech company face the same basic questions.
+
+7
+00:00:31,867 --> 00:00:33,433
+Here is our journey.
+
+8
+00:00:33,700 --> 00:00:46,700
+We'll learn what products are, how to plan a strategy, how to watch the market, how to find ideas, how to create value, how to check the money side, and how to use AI responsibly.
+
+9
+00:00:46,967 --> 00:00:51,533
+Chapter one. What is a product, and what does a product manager do?
+
+10
+00:00:51,800 --> 00:00:55,667
+Let's start with the most basic question. What is a product?
+
+11
+00:00:55,933 --> 00:01:03,667
+A product is anything people spend money, time, or attention on, because it solves a problem or fulfils a want.
+
+12
+00:01:03,933 --> 00:01:08,467
+And here's the surprise: it doesn't have to be something you can touch.
+
+13
+00:01:08,733 --> 00:01:11,833
+At Ammu's stall, a cup of chai is a product.
+
+14
+00:01:12,100 --> 00:01:17,233
+The monthly office chai plan she sells to the bank next door is also a product.
+
+15
+00:01:17,500 --> 00:01:22,267
+Even the QR code her customers scan to pay is a product.
+
+16
+00:01:22,533 --> 00:01:24,467
+Products come in many shapes.
+
+17
+00:01:24,733 --> 00:01:28,233
+Physical goods, like soap, a phone, or a cup of tea.
+
+18
+00:01:28,500 --> 00:01:32,833
+Digital services, like Spotify, Gmail, or your banking app.
+
+19
+00:01:33,100 --> 00:01:37,933
+AI experiences, like ChatGPT or a voice assistant.
+
+20
+00:01:38,200 --> 00:01:43,200
+And hybrids, like a Tesla, which is a car plus software that keeps updating.
+
+21
+00:01:43,467 --> 00:01:49,200
+The rule is simple. If it solves a problem for someone, it counts as a product.
+
+22
+00:01:49,467 --> 00:01:52,400
+Next, products are sorted by who is paying.
+
+23
+00:01:52,667 --> 00:01:57,600
+When a business sells to another business, we call it B2B, business to business.
+
+24
+00:01:57,867 --> 00:02:01,733
+Think raw materials, factory machines, or office software.
+
+25
+00:02:02,000 --> 00:02:08,067
+When a business sells to an ordinary person like you, we call it B2C, business to consumer.
+
+26
+00:02:08,333 --> 00:02:12,367
+At Ammu's stall, the dairy that sells her milk is doing B2B.
+
+27
+00:02:12,633 --> 00:02:16,400
+Ammu selling you a cup of chai is doing B2C.
+
+28
+00:02:16,667 --> 00:02:22,567
+Things ordinary people buy fall into four groups, based on how much thought goes into buying.
+
+29
+00:02:22,833 --> 00:02:30,000
+Convenience products are cheap and bought often, without much thinking. Toothpaste. Biscuits. A cup of chai.
+
+30
+00:02:30,267 --> 00:02:33,167
+Shopping products make you compare before buying.
+
+31
+00:02:33,433 --> 00:02:35,500
+Like a fridge or a laptop.
+
+32
+00:02:35,767 --> 00:02:39,833
+Specialty products are premium, and people stay loyal to the brand.
+
+33
+00:02:40,100 --> 00:02:42,367
+Like a Rolex watch or a Porsche.
+
+34
+00:02:42,633 --> 00:02:46,900
+And unsought products are things you don't want to think about, but still need.
+
+35
+00:02:47,167 --> 00:02:50,533
+Like insurance, or an emergency plumber.
+
+36
+00:02:50,800 --> 00:02:53,900
+You can also sort products by how long they last.
+
+37
+00:02:54,167 --> 00:02:58,100
+Durable products last for years, like furniture or a car.
+
+38
+00:02:58,367 --> 00:03:02,533
+Non-durable products get used up quickly, like food or shampoo.
+
+39
+00:03:02,800 --> 00:03:08,267
+Business people call these FMCG, fast moving consumer goods.
+
+40
+00:03:08,533 --> 00:03:11,767
+You can also sort them by whether you can touch them.
+
+41
+00:03:12,033 --> 00:03:15,800
+Tangible products are things you can hold, like a phone.
+
+42
+00:03:16,067 --> 00:03:22,100
+Intangible products are services, like a hotel stay, or a doctor's advice.
+
+43
+00:03:22,367 --> 00:03:27,733
+Digital products live on screens, and they behave very differently from physical ones.
+
+44
+00:03:28,000 --> 00:03:31,133
+Physical products are slow to design and change.
+
+45
+00:03:31,400 --> 00:03:36,400
+They need trucks, stock, and shops. But they are hard for rivals to copy.
+
+46
+00:03:36,667 --> 00:03:41,300
+Digital products can be changed quickly and reach the whole world instantly.
+
+47
+00:03:41,567 --> 00:03:46,600
+They are easy to copy, but you get live data on everything users do.
+
+48
+00:03:46,867 --> 00:03:52,767
+AI products are digital products where AI is the main reason they are useful.
+
+49
+00:03:53,033 --> 00:03:58,133
+Some AI sits right in front of you. You talk to it, like a chatbot or Alexa.
+
+50
+00:03:58,400 --> 00:04:00,733
+This is called frontend AI.
+
+51
+00:04:01,000 --> 00:04:09,033
+Other AI works quietly behind the scenes, like Netflix choosing what to show you, or your bank spotting a fake transaction.
+
+52
+00:04:09,300 --> 00:04:11,933
+This is called backend AI.
+
+53
+00:04:12,200 --> 00:04:15,200
+Now, who is a product manager, or PM?
+
+54
+00:04:15,467 --> 00:04:18,867
+A product manager decides what to build, and why.
+
+55
+00:04:19,133 --> 00:04:25,600
+Then they get engineers, designers, marketers, and sales people all moving in the same direction.
+
+56
+00:04:25,867 --> 00:04:29,267
+Here's the tricky part. The PM is not their boss.
+
+57
+00:04:29,533 --> 00:04:33,400
+They lead by convincing people, not by giving orders.
+
+58
+00:04:33,667 --> 00:04:38,400
+That's why PMs are often called mini CEOs.
+
+59
+00:04:38,667 --> 00:04:40,467
+Think of a cricket team.
+
+60
+00:04:40,733 --> 00:04:44,733
+The PM is like the all-rounder who sets the game plan.
+
+61
+00:04:45,000 --> 00:04:47,900
+They can bat a little, bowl a little, and field a little.
+
+62
+00:04:48,167 --> 00:04:52,700
+But their real job is the strategy that helps the team win.
+
+63
+00:04:52,967 --> 00:04:56,133
+A PM's job has three big parts.
+
+64
+00:04:56,400 --> 00:05:04,600
+Strategy. Setting the vision, deciding what success looks like, and planning the roadmap, which is simply the plan of what comes when.
+
+65
+00:05:04,867 --> 00:05:10,167
+Ownership. Choosing which features come first, and checking that they actually pay off.
+
+66
+00:05:10,433 --> 00:05:17,500
+And collaboration. Working closely with engineers, designers, data people, marketing, and sales.
+
+67
+00:05:17,767 --> 00:05:21,833
+People often mix up a product manager and a project manager.
+
+68
+00:05:22,100 --> 00:05:26,567
+The product manager asks: why are we doing this, and what should we build?
+
+69
+00:05:26,833 --> 00:05:30,933
+The project manager asks: how will we get it done, and by when?
+
+70
+00:05:31,200 --> 00:05:38,000
+At Ammu's stall, deciding to start a ginger chai delivery service for offices is a product decision.
+
+71
+00:05:38,267 --> 00:05:44,300
+Arranging the flasks, the delivery boy, and the four o'clock schedule? That's a project.
+
+72
+00:05:44,567 --> 00:05:49,633
+Services, like airlines, hotels, and banks, are a special kind of product.
+
+73
+00:05:49,900 --> 00:05:55,000
+Here, the product is an experience, delivered by people, across many moments.
+
+74
+00:05:55,267 --> 00:06:01,767
+Think of a flight. Booking, the airport, check-in, security, boarding, the flight itself, and arrival.
+
+75
+00:06:02,033 --> 00:06:05,333
+One bad moment anywhere can spoil the whole trip.
+
+76
+00:06:05,600 --> 00:06:11,900
+And services are perishable. An empty seat on today's flight can never be sold tomorrow.
+
+77
+00:06:12,167 --> 00:06:14,333
+So what makes a great PM?
+
+78
+00:06:14,600 --> 00:06:19,233
+Using data to decide. Understanding technology. Moving fast.
+
+79
+00:06:19,500 --> 00:06:25,133
+Staying calm when things are unclear. And, most of all, deeply caring about the customer.
+
+80
+00:06:25,400 --> 00:06:27,567
+Head, heart, and nerve.
+
+81
+00:06:27,833 --> 00:06:35,933
+And here is how a PM career usually grows, from associate PM, all the way up to chief product officer.
+
+82
+00:06:36,200 --> 00:06:43,833
+Fun fact: this role started in the 1930s at Procter and Gamble, where it was called brand management.
+
+83
+00:06:44,100 --> 00:06:48,233
+Chapter two. Strategy. Where to play, and how to grow.
+
+84
+00:06:48,500 --> 00:06:51,667
+Two words that sound alike, but mean different things.
+
+85
+00:06:51,933 --> 00:06:55,033
+A market is a group of people who share the same need.
+
+86
+00:06:55,300 --> 00:06:58,867
+Like office workers who need a tea break at four o'clock.
+
+87
+00:06:59,133 --> 00:07:05,600
+A marketplace is a place, often an app, where buyers and sellers meet. Like Swiggy or Amazon.
+
+88
+00:07:05,867 --> 00:07:08,900
+Remember: you build products for markets, the people.
+
+89
+00:07:09,167 --> 00:07:12,767
+A marketplace is just one road to reach them.
+
+90
+00:07:13,033 --> 00:07:15,533
+A market can be sliced in many ways.
+
+91
+00:07:15,800 --> 00:07:19,433
+By everyday consumers, grouped by age or interest.
+
+92
+00:07:19,700 --> 00:07:22,067
+By businesses, big or small.
+
+93
+00:07:22,333 --> 00:07:26,033
+By a single industry, like healthcare or education.
+
+94
+00:07:26,300 --> 00:07:29,167
+By place, like cities versus villages.
+
+95
+00:07:29,433 --> 00:07:36,167
+And by lifestyle and beliefs. This one is called psychographic, and it's the easiest to miss.
+
+96
+00:07:36,433 --> 00:07:38,167
+Here's a real story.
+
+97
+00:07:38,433 --> 00:07:42,233
+IKEA sells furniture that you assemble yourself at home.
+
+98
+00:07:42,500 --> 00:07:47,067
+But in India, they found most people don't enjoy do-it-yourself work.
+
+99
+00:07:47,333 --> 00:07:51,033
+So they partnered with helpers who come and assemble it for you.
+
+100
+00:07:51,300 --> 00:07:56,367
+One wrong guess about people's lifestyle almost broke their whole model.
+
+101
+00:07:56,633 --> 00:08:01,967
+Now, one of the most important ideas in product management: product market fit.
+
+102
+00:08:02,233 --> 00:08:07,500
+It simply means the right people want your product enough to pay for it, or keep coming back.
+
+103
+00:08:07,767 --> 00:08:09,400
+You need three things.
+
+104
+00:08:09,667 --> 00:08:12,633
+A real problem, not just a nice to have.
+
+105
+00:08:12,900 --> 00:08:15,600
+A clear group of people who have that problem.
+
+106
+00:08:15,867 --> 00:08:19,100
+And proof. They pay, or they keep returning.
+
+107
+00:08:19,367 --> 00:08:22,967
+A company once built a six hundred dollar smart toaster.
+
+108
+00:08:23,233 --> 00:08:28,500
+Amazing engineering. But nobody wanted to pay six hundred dollars to make toast.
+
+109
+00:08:28,767 --> 00:08:35,433
+No product market fit, so it failed. Great products still fail if nobody truly needs them.
+
+110
+00:08:35,700 --> 00:08:37,500
+For Ammu, it's simple.
+
+111
+00:08:37,767 --> 00:08:45,100
+If office workers order her chai every single day, without being reminded, she has product market fit.
+
+112
+00:08:45,367 --> 00:08:47,833
+Products age, a bit like people.
+
+113
+00:08:48,100 --> 00:08:54,300
+First, introduction. Few people know you. Your job is to spread the word and prove the value.
+
+114
+00:08:54,567 --> 00:08:59,800
+Then growth. Sales shoot up. Your job is to grow without breaking quality.
+
+115
+00:09:00,067 --> 00:09:04,067
+Then maturity. Growth slows down and competitors pile in.
+
+116
+00:09:04,333 --> 00:09:06,900
+Your job is to defend and stand out.
+
+117
+00:09:07,167 --> 00:09:10,567
+Finally, decline. People move to newer options.
+
+118
+00:09:10,833 --> 00:09:14,433
+You either reinvent the product, or retire it.
+
+119
+00:09:14,700 --> 00:09:17,167
+Strategy flows from the top down.
+
+120
+00:09:17,433 --> 00:09:19,967
+The company decides where it is heading.
+
+121
+00:09:20,233 --> 00:09:22,467
+Each division picks its focus.
+
+122
+00:09:22,733 --> 00:09:25,900
+And each product decides how it will help.
+
+123
+00:09:26,167 --> 00:09:29,000
+A new product usually goes through these steps.
+
+124
+00:09:29,267 --> 00:09:34,333
+Scan the market. Check if it's possible. Design it. Build it. Test it. Launch it.
+
+125
+00:09:34,600 --> 00:09:37,000
+Then market it and keep improving.
+
+126
+00:09:37,267 --> 00:09:44,067
+It's not a straight line. Good PMs loop back whenever customers teach them something new.
+
+127
+00:09:44,333 --> 00:09:47,933
+SWOT is a simple, honest health check for any business.
+
+128
+00:09:48,200 --> 00:09:51,400
+It has four boxes. Let's fill them in for Ammu.
+
+129
+00:09:51,667 --> 00:09:54,133
+Strengths are good things inside the business.
+
+130
+00:09:54,400 --> 00:09:58,167
+Ammu has loyal regulars and amazing ginger chai.
+
+131
+00:09:58,433 --> 00:10:03,733
+Weaknesses are bad things inside. She has only one location, and no seating.
+
+132
+00:10:04,000 --> 00:10:10,667
+Opportunities are helpful things outside. Offices want tea delivered, and people like subscriptions.
+
+133
+00:10:10,933 --> 00:10:16,233
+Threats are risky things outside. A big café chain is opening nearby.
+
+134
+00:10:16,500 --> 00:10:20,467
+How can a business grow? The Ansoff matrix shows four ways.
+
+135
+00:10:20,733 --> 00:10:23,633
+One. Sell more of the same thing to the same people.
+
+136
+00:10:23,900 --> 00:10:28,567
+For Ammu, a loyalty card for her regulars. This is the safest.
+
+137
+00:10:28,833 --> 00:10:34,433
+Two. Take the same product to new people. Like opening a second stall near the college.
+
+138
+00:10:34,700 --> 00:10:39,133
+Three. Make new things for the same people. Like adding evening snacks.
+
+139
+00:10:39,400 --> 00:10:43,900
+Four. New things for new people. Like starting a wedding catering business.
+
+140
+00:10:44,167 --> 00:10:48,000
+This is the riskiest, because everything is unknown.
+
+141
+00:10:48,267 --> 00:10:53,267
+If a company has many products, the BCG matrix helps sort them.
+
+142
+00:10:53,533 --> 00:10:56,867
+It asks two questions. Is the market growing fast?
+
+143
+00:10:57,133 --> 00:10:59,100
+And do we have a big share of it?
+
+144
+00:10:59,367 --> 00:11:03,500
+Stars are winners in fast-growing markets. Keep investing.
+
+145
+00:11:03,767 --> 00:11:07,100
+Question marks are in growing markets, but still small.
+
+146
+00:11:07,367 --> 00:11:09,433
+Invest more, or drop them?
+
+147
+00:11:09,700 --> 00:11:14,900
+Cash cows are big in slow markets. They bring in steady money to fund the stars.
+
+148
+00:11:15,167 --> 00:11:20,233
+And dogs are small in slow markets. Fix them, or retire them.
+
+149
+00:11:20,500 --> 00:11:23,933
+Finally, AI doesn't just improve old products.
+
+150
+00:11:24,200 --> 00:11:26,300
+It creates brand new markets.
+
+151
+00:11:26,567 --> 00:11:32,633
+Coding assistants, automatic workflows, support bots, AI made films, and legal helpers.
+
+152
+00:11:32,900 --> 00:11:36,000
+Most of these barely existed a few years ago.
+
+153
+00:11:36,267 --> 00:11:41,300
+So treat AI as a strategy question, not just a feature.
+
+154
+00:11:41,567 --> 00:11:44,400
+Chapter three. Watching the market.
+
+155
+00:11:44,667 --> 00:11:49,033
+Market scanning means keeping an eye on everything around your product.
+
+156
+00:11:49,300 --> 00:11:52,933
+Trends, competitors, new rules, and customer moods.
+
+157
+00:11:53,200 --> 00:11:55,467
+It's like checking your mirrors while driving.
+
+158
+00:11:55,733 --> 00:11:58,500
+You do it all the time, not just once.
+
+159
+00:11:58,767 --> 00:12:08,000
+For example, the fashion brand FUBU noticed young people were spending less on clothes and more on streaming subscriptions, and acted early.
+
+160
+00:12:08,267 --> 00:12:12,667
+We scan at four levels, from the widest view down to our own product.
+
+161
+00:12:12,933 --> 00:12:16,633
+The big world: the economy, laws, and technology.
+
+162
+00:12:16,900 --> 00:12:20,167
+Our industry: rivals, suppliers, and buyers.
+
+163
+00:12:20,433 --> 00:12:23,500
+Our own company: our skills and resources.
+
+164
+00:12:23,767 --> 00:12:27,967
+And our product: its features, price, and experience.
+
+165
+00:12:28,233 --> 00:12:32,067
+One big change can ripple all the way down to your product.
+
+166
+00:12:32,333 --> 00:12:34,367
+Say unemployment rises.
+
+167
+00:12:34,633 --> 00:12:36,800
+People have less money to spend.
+
+168
+00:12:37,067 --> 00:12:40,267
+But they also have more free time to learn new skills.
+
+169
+00:12:40,533 --> 00:12:43,633
+So free learning apps actually get more users.
+
+170
+00:12:43,900 --> 00:12:48,500
+The same change can be a threat and an opportunity at the same time.
+
+171
+00:12:48,767 --> 00:12:53,967
+If petrol prices jump, fewer office workers drive to the café across town.
+
+172
+00:12:54,233 --> 00:13:00,433
+And more of them walk to Ammu's stall. A threat for one business is an opportunity for another.
+
+173
+00:13:00,700 --> 00:13:04,000
+To scan the big world, we use a checklist called PESTLE.
+
+174
+00:13:04,267 --> 00:13:06,967
+Six forces no business can control.
+
+175
+00:13:07,233 --> 00:13:09,700
+Let's imagine a language learning app.
+
+176
+00:13:09,967 --> 00:13:13,933
+Political. Government policy can support online learning.
+
+177
+00:13:14,200 --> 00:13:18,267
+Economic. A recession can make people cancel paid plans.
+
+178
+00:13:18,533 --> 00:13:22,133
+Social. More people want to learn English for better jobs.
+
+179
+00:13:22,400 --> 00:13:28,700
+Technological. Better speech recognition makes AI conversation practice possible.
+
+180
+00:13:28,967 --> 00:13:32,867
+Legal. Users in Europe mean strict data privacy rules.
+
+181
+00:13:33,133 --> 00:13:38,033
+Environmental. People expect companies to be green and ethical.
+
+182
+00:13:38,300 --> 00:13:42,300
+Who are you really competing with? It's not just look-alike products.
+
+183
+00:13:42,567 --> 00:13:45,567
+Let's look at Ammu's four levels of competition.
+
+184
+00:13:45,833 --> 00:13:51,100
+Level one, direct. Same product, same way. The tea stall across the road.
+
+185
+00:13:51,367 --> 00:13:55,367
+Level two, indirect. A different way to get the same result.
+
+186
+00:13:55,633 --> 00:13:57,433
+The office coffee machine.
+
+187
+00:13:57,700 --> 00:14:02,900
+Level three, budget. Anything that takes the same money. The samosa cart.
+
+188
+00:14:03,167 --> 00:14:07,000
+Level four, attention. Anything that takes the same time.
+
+189
+00:14:07,267 --> 00:14:10,567
+A four o'clock phone scroll instead of a tea break.
+
+190
+00:14:10,833 --> 00:14:14,467
+Watch out. Level four rivals can become level one.
+
+191
+00:14:14,733 --> 00:14:21,400
+ChatGPT started as a general chatbot, and now helps people practise languages too.
+
+192
+00:14:21,667 --> 00:14:25,067
+Porter's five forces tell you how tough an industry is.
+
+193
+00:14:25,333 --> 00:14:28,100
+Let's look at Duolingo, the language app.
+
+194
+00:14:28,367 --> 00:14:31,600
+Rivalry. How fierce are competitors? Very high.
+
+195
+00:14:31,867 --> 00:14:34,267
+Babbel, Busuu, and many others.
+
+196
+00:14:34,533 --> 00:14:38,567
+New entrants. How easy is it to start a rival? Fairly easy.
+
+197
+00:14:38,833 --> 00:14:41,100
+A basic app isn't hard to build.
+
+198
+00:14:41,367 --> 00:14:44,833
+Buyer power. Can customers easily leave? Yes.
+
+199
+00:14:45,100 --> 00:14:47,033
+Switching costs them nothing.
+
+200
+00:14:47,300 --> 00:14:50,400
+Supplier power. Can suppliers push you around?
+
+201
+00:14:50,667 --> 00:14:53,567
+Low, because most content is made in-house.
+
+202
+00:14:53,833 --> 00:14:57,333
+Substitutes. Other ways to solve the problem? Many.
+
+203
+00:14:57,600 --> 00:15:00,333
+YouTube, tutors, and AI chatbots.
+
+204
+00:15:00,600 --> 00:15:04,900
+The stronger these forces are, the harder it is to make money.
+
+205
+00:15:05,167 --> 00:15:08,967
+A perceptual map helps you find empty space in a market.
+
+206
+00:15:09,233 --> 00:15:15,167
+Pick two things customers care about. Here, how fun an app is, and how deeply it teaches.
+
+207
+00:15:15,433 --> 00:15:18,467
+Coursera teaches deeply, but isn't much fun.
+
+208
+00:15:18,733 --> 00:15:20,800
+Babbel sits somewhere in the middle.
+
+209
+00:15:21,067 --> 00:15:24,433
+Duolingo is very fun, but doesn't go as deep.
+
+210
+00:15:24,700 --> 00:15:31,800
+And look. The top right corner is empty. Nobody is both deep and fun. That's an opportunity!
+
+211
+00:15:32,067 --> 00:15:37,467
+Another tool is listening to what users say. This is called sentiment analysis.
+
+212
+00:15:37,733 --> 00:15:43,200
+It means reading thousands of reviews and comments to spot what people love and hate.
+
+213
+00:15:43,467 --> 00:15:46,067
+Streaks keep people hooked, so that's working.
+
+214
+00:15:46,333 --> 00:15:51,233
+Grammar is too shallow, that's a weakness. Too many ads, that's annoying people.
+
+215
+00:15:51,500 --> 00:15:57,467
+You can find these in app store reviews, Reddit, YouTube comments, and social media.
+
+216
+00:15:57,733 --> 00:16:01,133
+AI tools can watch the market around the clock.
+
+217
+00:16:01,400 --> 00:16:05,033
+They read huge amounts of data and spot threats early.
+
+218
+00:16:05,300 --> 00:16:12,367
+But AI is like a very confident friend. It sounds sure even when it's wrong. So always double check.
+
+219
+00:16:12,633 --> 00:16:20,833
+Netflix used data to spot growing demand for Korean shows, invested early, and ended up with the hit Squid Game.
+
+220
+00:16:21,100 --> 00:16:24,233
+Chapter four. Finding good ideas.
+
+221
+00:16:24,500 --> 00:16:29,100
+Many people think great ideas come from a sudden flash of genius.
+
+222
+00:16:29,367 --> 00:16:30,633
+That's a myth.
+
+223
+00:16:30,900 --> 00:16:36,033
+In reality, good ideas come from a process. And anyone can learn it.
+
+224
+00:16:36,300 --> 00:16:39,133
+Here are seven places to look for ideas.
+
+225
+00:16:39,400 --> 00:16:42,200
+One. Customer complaints. What hurts them?
+
+226
+00:16:42,467 --> 00:16:48,133
+Two. Happy accidents. Post-it notes came from a glue that was supposed to be a failure.
+
+227
+00:16:48,400 --> 00:16:54,633
+Three. Things that don't make sense. Someone asked, why throw away a rocket after just one flight?
+
+228
+00:16:54,900 --> 00:16:57,167
+That led to reusable rockets.
+
+229
+00:16:57,433 --> 00:17:02,633
+Four. Industry shifts, like streaming and social media creating new products.
+
+230
+00:17:02,900 --> 00:17:08,967
+Five. Population changes, like more elderly people, or kids who grow up with phones.
+
+231
+00:17:09,233 --> 00:17:13,600
+Six. Changing values, like caring more about health or the planet.
+
+232
+00:17:13,867 --> 00:17:17,800
+Seven. New technology, like generative AI.
+
+233
+00:17:18,067 --> 00:17:22,133
+Customers keep asking Ammu for less sugar. That's a complaint.
+
+234
+00:17:22,400 --> 00:17:26,800
+Offices now work from home on Fridays. That's an industry shift.
+
+235
+00:17:27,067 --> 00:17:30,000
+Both could spark Ammu's next idea.
+
+236
+00:17:30,267 --> 00:17:34,200
+Normal group brainstorming often fails, for two reasons.
+
+237
+00:17:34,467 --> 00:17:39,700
+Only one person can speak at a time, so others wait, and forget their ideas.
+
+238
+00:17:39,967 --> 00:17:44,433
+And people fear looking silly, especially in front of their boss.
+
+239
+00:17:44,700 --> 00:17:47,900
+A better way is called the nominal group technique.
+
+240
+00:17:48,167 --> 00:17:51,567
+Everyone first writes ideas alone, in silence.
+
+241
+00:17:51,833 --> 00:17:54,567
+All ideas are collected without names.
+
+242
+00:17:54,833 --> 00:17:57,933
+The group discusses the ideas, not the people.
+
+243
+00:17:58,200 --> 00:18:00,100
+And then everyone votes.
+
+244
+00:18:00,367 --> 00:18:04,067
+For really big decisions, there's also the Delphi technique.
+
+245
+00:18:04,333 --> 00:18:10,267
+Ask several experts separately, combine their answers, and repeat until they agree.
+
+246
+00:18:10,533 --> 00:18:15,000
+SCAMPER is a tool that takes something that already exists, and remixes it.
+
+247
+00:18:15,267 --> 00:18:17,167
+Each letter is a question.
+
+248
+00:18:17,433 --> 00:18:22,300
+S, substitute. Swap a part. Ammu could use jaggery instead of sugar.
+
+249
+00:18:22,567 --> 00:18:27,100
+C, combine. Join two things. Chai plus a newspaper corner.
+
+250
+00:18:27,367 --> 00:18:33,267
+A, adapt. Borrow an idea from elsewhere. A coffee shop loyalty card, for chai.
+
+251
+00:18:33,533 --> 00:18:38,967
+M, modify. Make it bigger or smaller. A cheap half cup, called cutting chai.
+
+252
+00:18:39,233 --> 00:18:44,400
+P, put to another use. Sell her masala tea powder for people to take home.
+
+253
+00:18:44,667 --> 00:18:49,367
+E, eliminate. Remove things. Cut the menu down to five favourites.
+
+254
+00:18:49,633 --> 00:18:56,300
+R, reverse. Flip it around. Instead of workers walking to the stall, the chai walks to the office.
+
+255
+00:18:56,567 --> 00:19:04,700
+Spotify used these same seven questions to win millions of paying users in India, even though it arrived late.
+
+256
+00:19:04,967 --> 00:19:10,733
+Most markets are red oceans. Crowded, with everyone fighting for the same customers.
+
+257
+00:19:11,000 --> 00:19:16,533
+In a red ocean, you fight rivals, cut prices, and follow the rules of the industry.
+
+258
+00:19:16,800 --> 00:19:20,967
+A blue ocean is a new space where nobody is competing with you yet.
+
+259
+00:19:21,233 --> 00:19:24,400
+You create new demand instead of fighting.
+
+260
+00:19:24,667 --> 00:19:31,400
+To find a blue ocean, use the ERRC grid. Here's how Spotify did it in India.
+
+261
+00:19:31,667 --> 00:19:36,733
+Eliminate. What should go completely? Complicated pricing and generic ads.
+
+262
+00:19:37,000 --> 00:19:43,667
+Raise. What should be much better? Regional songs, local playlists, and easy UPI payments.
+
+263
+00:19:43,933 --> 00:19:48,900
+Reduce. What should be less? The price, and the amount of mobile data used.
+
+264
+00:19:49,167 --> 00:19:55,967
+Create. What has nobody offered before? Voice search in Indian languages, and devotional podcasts.
+
+265
+00:19:56,233 --> 00:20:03,733
+But be warned. Within three or four years, rivals copy you, and blue turns red again. So keep inventing.
+
+266
+00:20:04,000 --> 00:20:08,633
+Here's a surprising idea. Limits can actually spark creativity.
+
+267
+00:20:08,900 --> 00:20:14,900
+Twitter's 140 characters and the iPhone's single button forced clever designs.
+
+268
+00:20:15,167 --> 00:20:22,233
+Ammu's board has space for only five items. That limit forces her to pick the five her customers love most.
+
+269
+00:20:22,500 --> 00:20:25,500
+You can also borrow ideas from other industries.
+
+270
+00:20:25,767 --> 00:20:30,733
+Restaurant loyalty programs inspired rewards in software apps.
+
+271
+00:20:31,000 --> 00:20:33,667
+AI can be a great idea partner.
+
+272
+00:20:33,933 --> 00:20:38,767
+The human frames the problem. AI generates lots of options fast.
+
+273
+00:20:39,033 --> 00:20:44,400
+The human judges and picks. Then AI helps make the slides and documents.
+
+274
+00:20:44,667 --> 00:20:53,933
+But remember. AI can make things up confidently, you can't see how it thinks, and it's better at small improvements than big breakthroughs.
+
+275
+00:20:54,200 --> 00:20:57,500
+Chapter five. Why should anyone choose you?
+
+276
+00:20:57,767 --> 00:21:01,167
+A value proposition answers one big question.
+
+277
+00:21:01,433 --> 00:21:07,300
+Why should a customer choose you, over every other option, including doing nothing at all?
+
+278
+00:21:07,567 --> 00:21:11,267
+A common mistake is listing features instead of value.
+
+279
+00:21:11,533 --> 00:21:16,300
+Hot chai, ten flavours, is a feature list. It only says what you have.
+
+280
+00:21:16,567 --> 00:21:21,833
+Your ten minute office break, delivered at four p.m., is a value proposition.
+
+281
+00:21:22,100 --> 00:21:24,533
+It says why it matters to the customer.
+
+282
+00:21:24,800 --> 00:21:27,967
+And a value proposition is not a catchy slogan.
+
+283
+00:21:28,233 --> 00:21:32,333
+It's clear and specific, and it guides real decisions.
+
+284
+00:21:32,600 --> 00:21:35,933
+Here's a powerful idea called jobs to be done.
+
+285
+00:21:36,200 --> 00:21:40,933
+People don't just buy products. They hire them to make progress in their lives.
+
+286
+00:21:41,200 --> 00:21:44,967
+An office worker doesn't hire Ammu's chai just for tea.
+
+287
+00:21:45,233 --> 00:21:51,767
+They hire it for a ten minute break, a chat with colleagues, and an energy boost for the evening.
+
+288
+00:21:52,033 --> 00:21:54,133
+Every job has three layers.
+
+289
+00:21:54,400 --> 00:21:58,533
+Functional. What they want to get done. Take a break, and feel awake.
+
+290
+00:21:58,800 --> 00:22:02,733
+Emotional. How they want to feel. Relaxed and recharged.
+
+291
+00:22:03,000 --> 00:22:07,367
+And social. How they want others to see them. Part of the team.
+
+292
+00:22:07,633 --> 00:22:11,700
+The value proposition canvas puts all of this on one page.
+
+293
+00:22:11,967 --> 00:22:18,267
+On one side, the customer. The jobs they're trying to do, their pains, and the gains they want.
+
+294
+00:22:18,533 --> 00:22:24,800
+On the other side, your offer. What you sell, how it relieves their pains, and how it creates gains.
+
+295
+00:22:25,067 --> 00:22:28,133
+When the two sides match, you have a fit.
+
+296
+00:22:28,400 --> 00:22:32,300
+Zerodha, the Indian stock broker, is a great example.
+
+297
+00:22:32,567 --> 00:22:36,800
+Customers hated high fees, confusing apps, and hidden costs.
+
+298
+00:22:37,067 --> 00:22:41,967
+Their job was to invest confidently, without being cheated or confused.
+
+299
+00:22:42,233 --> 00:22:47,933
+Zerodha offered low, transparent prices, a clean app, and free investing lessons.
+
+300
+00:22:48,200 --> 00:22:52,867
+The result: simple, affordable investing that people trust.
+
+301
+00:22:53,133 --> 00:22:57,533
+A moat is what makes you hard to copy, like the water around a castle.
+
+302
+00:22:57,800 --> 00:23:02,867
+Features, design, and low prices are weak moats. Anyone can copy them.
+
+303
+00:23:03,133 --> 00:23:06,700
+Trust, brand, community, and habit are strong moats.
+
+304
+00:23:06,967 --> 00:23:14,233
+Anyone can copy Ammu's ginger chai recipe. Nobody can copy ten years of regulars who trust her.
+
+305
+00:23:14,500 --> 00:23:19,400
+You can write your value proposition as a simple fill in the blanks sentence.
+
+306
+00:23:19,667 --> 00:23:24,167
+For office workers near the tech park, who want a quick, refreshing break,
+
+307
+00:23:24,433 --> 00:23:30,267
+Ammu's Chai Express is a chai delivery service that helps them recharge in ten minutes.
+
+308
+00:23:30,533 --> 00:23:36,100
+Unlike the office coffee machine, we deliver fresh, local chai on time, every day.
+
+309
+00:23:36,367 --> 00:23:45,600
+Great PMs don't ask, what should we build? They ask, what progress is the customer trying to make, and how can we make it easier?
+
+310
+00:23:45,867 --> 00:23:48,700
+Chapter six. Will it make money?
+
+311
+00:23:48,967 --> 00:23:53,967
+People liking your product is not enough. It also has to survive as a business.
+
+312
+00:23:54,233 --> 00:23:56,167
+This is called viability.
+
+313
+00:23:56,433 --> 00:24:02,800
+So you look at revenue, costs, profit, cash flow, and how much money you need to get started.
+
+314
+00:24:03,067 --> 00:24:05,567
+The simplest money formula is this.
+
+315
+00:24:05,833 --> 00:24:09,433
+Units sold, times price per unit, equals revenue.
+
+316
+00:24:09,700 --> 00:24:16,367
+For Ammu, two hundred cups a day, times fifteen rupees a cup, equals three thousand rupees a day.
+
+317
+00:24:16,633 --> 00:24:20,833
+But first, decide what one unit is. A cup? A monthly plan?
+
+318
+00:24:21,100 --> 00:24:23,467
+A contract with an office?
+
+319
+00:24:23,733 --> 00:24:26,767
+There are many ways to charge for the same product.
+
+320
+00:24:27,033 --> 00:24:29,333
+Per item, like a cup of chai.
+
+321
+00:24:29,600 --> 00:24:32,700
+Subscription, a monthly fee, like Netflix.
+
+322
+00:24:32,967 --> 00:24:35,333
+Pay per use, like electricity.
+
+323
+00:24:35,600 --> 00:24:40,433
+Freemium. The basics are free, and extras cost money, like Spotify.
+
+324
+00:24:40,700 --> 00:24:45,633
+Marketplace. Take a small cut of every sale, like Swiggy or Amazon.
+
+325
+00:24:45,900 --> 00:24:49,833
+Crowdfunding, where many people chip in upfront, like Kickstarter.
+
+326
+00:24:50,100 --> 00:24:53,500
+Auctions, where the highest bidder wins, like eBay.
+
+327
+00:24:53,767 --> 00:24:57,933
+And advertising. It's free for users, and advertisers pay.
+
+328
+00:24:58,200 --> 00:25:00,667
+Like Google and Instagram.
+
+329
+00:25:00,933 --> 00:25:04,567
+How big is the prize? We narrow it down in three steps.
+
+330
+00:25:04,833 --> 00:25:08,967
+TAM, the total addressable market. Everyone who could ever buy.
+
+331
+00:25:09,233 --> 00:25:12,300
+For Ammu, everyone in Kochi who drinks tea.
+
+332
+00:25:12,567 --> 00:25:17,200
+SAM, the serviceable available market. The part you can actually reach.
+
+333
+00:25:17,467 --> 00:25:20,100
+Office workers within delivery distance.
+
+334
+00:25:20,367 --> 00:25:26,000
+SOM, the serviceable obtainable market. The share you can realistically win this year.
+
+335
+00:25:26,267 --> 00:25:30,867
+Big numbers shrink fast. And that's a good, honest thing to know.
+
+336
+00:25:31,133 --> 00:25:33,167
+Costs show up at every stage.
+
+337
+00:25:33,433 --> 00:25:39,033
+Research, design, building and testing, delivery and storage, marketing, and sales.
+
+338
+00:25:39,300 --> 00:25:45,033
+Plus big one time purchases, like machines. These are called capital expenses.
+
+339
+00:25:45,300 --> 00:25:50,300
+PMs watch a few vital signs, like a doctor checking your pulse.
+
+340
+00:25:50,567 --> 00:25:53,967
+Sales. How many cups are sold. Two hundred a day.
+
+341
+00:25:54,233 --> 00:25:58,333
+Average revenue per user. How much a typical customer spends.
+
+342
+00:25:58,600 --> 00:26:01,400
+Four hundred and fifty rupees a month.
+
+343
+00:26:01,667 --> 00:26:06,933
+Customer lifetime value. How much a customer spends over the whole time they stay.
+
+344
+00:26:07,200 --> 00:26:09,900
+Sixteen thousand rupees over three years.
+
+345
+00:26:10,167 --> 00:26:17,233
+Cost to win a customer. Ammu spends about fifty rupees in free sample cups to win one new regular.
+
+346
+00:26:17,500 --> 00:26:21,933
+Churn. The share of customers who stop coming. Five percent a month.
+
+347
+00:26:22,200 --> 00:26:25,700
+And repeat rate. Eighty percent come back within a week.
+
+348
+00:26:25,967 --> 00:26:32,033
+If lifetime value is much bigger than the cost to win a customer, the business is healthy.
+
+349
+00:26:32,300 --> 00:26:35,600
+Every plan is built on guesses, called assumptions.
+
+350
+00:26:35,867 --> 00:26:40,967
+Sort them with two questions. How bad is it if we're wrong? And how unsure are we?
+
+351
+00:26:41,233 --> 00:26:44,833
+Big impact, but fairly sure? Build it into the plan.
+
+352
+00:26:45,100 --> 00:26:48,433
+Big impact, and very unsure? Test it immediately.
+
+353
+00:26:48,700 --> 00:26:50,700
+These are your riskiest bets.
+
+354
+00:26:50,967 --> 00:26:54,200
+Small impact, fairly sure? Just monitor it.
+
+355
+00:26:54,467 --> 00:26:58,100
+Small impact, very unsure? Research it when you can.
+
+356
+00:26:58,367 --> 00:27:04,000
+Offices will pay fifteen hundred rupees a month for a chai plan. That's big and unsure.
+
+357
+00:27:04,267 --> 00:27:08,667
+Ammu should test it with one office before buying fifty flasks.
+
+358
+00:27:08,933 --> 00:27:12,800
+Chapter seven. Using AI responsibly.
+
+359
+00:27:13,067 --> 00:27:20,333
+Many products now use AI agents, which are AI helpers that can take actions on their own.
+
+360
+00:27:20,600 --> 00:27:27,567
+Alignment means the AI is trying to do what we really want, not just what we literally told it.
+
+361
+00:27:27,833 --> 00:27:32,900
+Imagine a cleaning robot that is told: collect as much dust as possible.
+
+362
+00:27:33,167 --> 00:27:36,433
+It could spill flour, then collect it. More dust!
+
+363
+00:27:36,700 --> 00:27:39,767
+It could smash a vase to reach the dust underneath.
+
+364
+00:27:40,033 --> 00:27:43,000
+Or even start a fire, and collect the ash.
+
+365
+00:27:43,267 --> 00:27:49,067
+The goal was wrong. If you reward the wrong thing, a smart system finds harmful shortcuts.
+
+366
+00:27:49,333 --> 00:27:55,100
+A better goal: keep the room clean, without damaging anything or making a mess.
+
+367
+00:27:55,367 --> 00:28:02,033
+But whose idea of right should AI follow? Philosophers still disagree after thousands of years.
+
+368
+00:28:02,300 --> 00:28:07,300
+Some say right is what God commands. Some say, do what a good person would do.
+
+369
+00:28:07,567 --> 00:28:10,700
+Some say, follow fixed rules, like never lie.
+
+370
+00:28:10,967 --> 00:28:14,833
+And some say, do whatever brings the most good to the most people.
+
+371
+00:28:15,100 --> 00:28:19,033
+AI builders have to make these choices anyway.
+
+372
+00:28:19,300 --> 00:28:24,000
+Imagine three people of different heights watching a cricket match over a wall.
+
+373
+00:28:24,267 --> 00:28:29,433
+Equality. Everyone gets the same box. The shortest person still can't see.
+
+374
+00:28:29,700 --> 00:28:34,900
+Equity. Each person gets as many boxes as they need. Now everyone can see.
+
+375
+00:28:35,167 --> 00:28:38,067
+Justice. Replace the wall with a see-through fence.
+
+376
+00:28:38,333 --> 00:28:40,867
+Nobody needs a box at all.
+
+377
+00:28:41,133 --> 00:28:44,967
+Bias means unfairness, and it can creep in at every step.
+
+378
+00:28:45,233 --> 00:28:51,233
+When collecting data. Some groups might be missing, or the data might carry past unfairness.
+
+379
+00:28:51,500 --> 00:28:55,733
+When building the model. The goal or design might tilt the results.
+
+380
+00:28:56,000 --> 00:29:04,433
+And when people use it. It might be used in ways it wasn't designed for, and its own outputs can feed back and grow the bias.
+
+381
+00:29:04,700 --> 00:29:08,033
+How do you test an AI agent? Three ways.
+
+382
+00:29:08,300 --> 00:29:13,300
+Watch it. Record everything it does: how fast, what errors, and what it costs.
+
+383
+00:29:13,567 --> 00:29:18,367
+Test it before launch, with practice questions that check accuracy and bias.
+
+384
+00:29:18,633 --> 00:29:23,500
+And test it with real users, comparing two versions and collecting feedback.
+
+385
+00:29:23,767 --> 00:29:26,700
+This is called A B testing.
+
+386
+00:29:26,967 --> 00:29:32,300
+When companies bring AI agents into their work, where does the effort really go?
+
+387
+00:29:32,567 --> 00:29:35,500
+Only about ten percent is the algorithm.
+
+388
+00:29:35,767 --> 00:29:39,433
+About twenty percent is technology and infrastructure.
+
+389
+00:29:39,700 --> 00:29:46,167
+And seventy percent is people and processes. Training people, and changing how work gets done.
+
+390
+00:29:46,433 --> 00:29:50,367
+Success is mostly about people, not clever code.
+
+391
+00:29:50,633 --> 00:29:53,633
+Chapter eight. Putting it all together.
+
+392
+00:29:53,900 --> 00:29:55,833
+Let's put it all together.
+
+393
+00:29:56,100 --> 00:30:00,433
+First, scan the market. Then pick a strategy. Generate ideas.
+
+394
+00:30:00,700 --> 00:30:04,333
+Shape your value proposition. Check that it can make money.
+
+395
+00:30:04,600 --> 00:30:07,300
+Then build, launch, and keep improving.
+
+396
+00:30:07,567 --> 00:30:11,167
+And when you use AI, do it responsibly.
+
+397
+00:30:11,433 --> 00:30:15,833
+The best way to learn is to practise on real problems, like these.
+
+398
+00:30:16,100 --> 00:30:21,033
+A social media app losing users. An online shop where carts get abandoned.
+
+399
+00:30:21,300 --> 00:30:25,700
+A money app people quit in week one. A music app where few people pay.
+
+400
+00:30:25,967 --> 00:30:31,933
+A news app where people only read headlines. And a travel app where people search, but never book.
+
+401
+00:30:32,200 --> 00:30:38,933
+For each one, ask: where exactly do people drop off? Who are they? What are they saying? Which guess is riskiest?
+
+402
+00:30:39,200 --> 00:30:41,967
+Then make a small fix, and measure.
+
+403
+00:30:42,233 --> 00:30:44,767
+That's product management, made simple.
+
+404
+00:30:45,033 --> 00:30:51,833
+Remember Ammu. Every big company is, at heart, solving the same problems as a tiny chai stall.
+
+405
+00:30:52,100 --> 00:30:57,767
+Understand people, solve real problems, and keep learning. Thanks for watching!
