@@ -1,0 +1,1219 @@
+1
+00:00:00,000 --> 00:00:05,000
+Welcome back! In this video, we'll learn how great products actually get built.
+
+2
+00:00:05,267 --> 00:00:10,933
+From understanding people, to designing, to choosing technology, to releasing safely.
+
+3
+00:00:11,200 --> 00:00:16,633
+No technical background needed. We'll explain every word in simple language.
+
+4
+00:00:16,900 --> 00:00:21,200
+Remember Ammu, who runs a chai stall near an office park in Kochi?
+
+5
+00:00:21,467 --> 00:00:28,067
+Business is good. Now she wants to build a phone app, so office workers can order chai straight to their desks.
+
+6
+00:00:28,333 --> 00:00:36,000
+We'll follow her journey, along with real examples like Swiggy, Paytm, and a mental health app called Avika.
+
+7
+00:00:36,267 --> 00:00:37,733
+Here's our journey.
+
+8
+00:00:38,000 --> 00:00:48,567
+Design thinking. Personas and user journeys. Deciding what to build first. Design. Choosing technology. Releasing safely. And prototyping.
+
+9
+00:00:48,833 --> 00:00:51,600
+Chapter one. Design thinking.
+
+10
+00:00:51,867 --> 00:00:58,167
+Here's a surprising fact. Most products don't fail because of bad technology, or lack of money.
+
+11
+00:00:58,433 --> 00:01:01,600
+They fail because the team solved the wrong problem.
+
+12
+00:01:01,867 --> 00:01:07,000
+Picture this. A team builds an app for three months, and launches it with excitement.
+
+13
+00:01:07,267 --> 00:01:13,867
+Then seventy percent of users don't care. Fifty lakh rupees are wasted, and the team is heartbroken.
+
+14
+00:01:14,133 --> 00:01:19,300
+The root cause? They skipped understanding users, and jumped straight to building.
+
+15
+00:01:19,567 --> 00:01:23,433
+Design thinking is a people-first way to solve problems.
+
+16
+00:01:23,700 --> 00:01:28,300
+The old way: assume the problem, build one solution, ship it, and hope.
+
+17
+00:01:28,567 --> 00:01:37,067
+Design thinking: first understand people deeply, define the right problem, try many solutions, and keep improving with feedback.
+
+18
+00:01:37,333 --> 00:01:44,900
+And it's actually faster. Nine months of building and fixing, versus about eight weeks of building the right thing.
+
+19
+00:01:45,167 --> 00:01:47,567
+Design thinking has five stages.
+
+20
+00:01:47,833 --> 00:01:50,267
+Empathize. Understand people.
+
+21
+00:01:50,533 --> 00:01:53,000
+Define. Frame the real problem.
+
+22
+00:01:53,267 --> 00:01:55,967
+Ideate. Come up with lots of ideas.
+
+23
+00:01:56,233 --> 00:01:59,033
+Prototype. Make a quick, cheap version.
+
+24
+00:01:59,300 --> 00:02:01,867
+And test. Learn from real users.
+
+25
+00:02:02,133 --> 00:02:07,533
+This is not a straight line. You keep looping back whenever you learn something new.
+
+26
+00:02:07,800 --> 00:02:11,433
+The first stage, empathy, isn't about being nice to users.
+
+27
+00:02:11,700 --> 00:02:14,333
+It's about truly understanding their lives.
+
+28
+00:02:14,600 --> 00:02:18,667
+Think of an iceberg. Only a small tip is above the water.
+
+29
+00:02:18,933 --> 00:02:21,367
+The tip is what people say they want.
+
+30
+00:02:21,633 --> 00:02:24,233
+Under the water is why they want it.
+
+31
+00:02:24,500 --> 00:02:28,333
+What they actually do, which is often different from what they say.
+
+32
+00:02:28,600 --> 00:02:29,900
+What they fear.
+
+33
+00:02:30,167 --> 00:02:34,767
+And what they dream of. The best products are built on the hidden part.
+
+34
+00:02:35,033 --> 00:02:38,100
+There are four main ways to understand users.
+
+35
+00:02:38,367 --> 00:02:45,200
+Watching them, in their real environment. This gives the best insights, because people act naturally.
+
+36
+00:02:45,467 --> 00:02:48,233
+Talking to them one on one, for about an hour.
+
+37
+00:02:48,500 --> 00:02:52,800
+The golden rule: let the user talk around eighty percent of the time.
+
+38
+00:02:53,067 --> 00:02:56,100
+Surveys, where many people answer quick questions.
+
+39
+00:02:56,367 --> 00:03:01,333
+Useful to confirm patterns, but people often say one thing and do another.
+
+40
+00:03:01,600 --> 00:03:06,333
+And usage data. What people actually click, and where they give up.
+
+41
+00:03:06,600 --> 00:03:12,633
+Ammu tries this. Instead of asking people what app they want, she watches them at four o'clock.
+
+42
+00:03:12,900 --> 00:03:18,200
+She notices they're rushed, they keep checking their phones, and they hate waiting in line.
+
+43
+00:03:18,467 --> 00:03:24,733
+So the real need isn't a fancy menu. It's getting chai fast, without leaving their desk.
+
+44
+00:03:25,000 --> 00:03:29,533
+Swiggy did this too. They found that hungry users didn't just want food.
+
+45
+00:03:29,800 --> 00:03:35,467
+They wanted certainty. Will it arrive on time? Will it be good? Can I decide quickly?
+
+46
+00:03:35,733 --> 00:03:40,100
+So Swiggy stopped focusing on just more restaurants and more dishes.
+
+47
+00:03:40,367 --> 00:03:45,000
+And focused on live tracking, on-time promises, and quick re-ordering.
+
+48
+00:03:45,267 --> 00:03:50,333
+Because the product matched the real need, many more people ended up ordering.
+
+49
+00:03:50,600 --> 00:03:54,233
+The second stage is define. Framing the right problem.
+
+50
+00:03:54,500 --> 00:04:01,933
+Albert Einstein supposedly said: with one hour to solve a problem, I'd spend fifty five minutes defining it.
+
+51
+00:04:02,200 --> 00:04:07,900
+A handy sentence is: how might we help a certain user achieve a goal, despite a barrier?
+
+52
+00:04:08,167 --> 00:04:15,833
+For Ammu: how might we help busy office workers get a hot chai at their desk, despite having no time to step out?
+
+53
+00:04:16,100 --> 00:04:20,667
+Vague problems like the app is confusing don't tell the team what to do.
+
+54
+00:04:20,933 --> 00:04:23,967
+Clear ones name the user, the goal, and the barrier.
+
+55
+00:04:24,233 --> 00:04:27,300
+And they don't jump to a solution too early.
+
+56
+00:04:27,567 --> 00:04:31,033
+To find the real cause of a problem, keep asking why.
+
+57
+00:04:31,300 --> 00:04:33,300
+This is called the five whys.
+
+58
+00:04:33,567 --> 00:04:37,300
+The Avika mental health app saw users quit after one week.
+
+59
+00:04:37,567 --> 00:04:40,833
+Why? The mood diary feature disappointed them.
+
+60
+00:04:41,100 --> 00:04:43,933
+Why? It took five minutes to write an entry.
+
+61
+00:04:44,200 --> 00:04:48,667
+Why does that matter? Users wrote it in the evening, tired after work.
+
+62
+00:04:48,933 --> 00:04:55,833
+So the real need was quick mood capture. The fix: one tap on an emoji, instead of typing.
+
+63
+00:04:56,100 --> 00:04:59,967
+The third stage is ideate. Here, quantity beats quality.
+
+64
+00:05:00,233 --> 00:05:03,667
+Come up with a hundred ideas, then pick the best ten.
+
+65
+00:05:03,933 --> 00:05:10,433
+No judging, and wild ideas are welcome. Phrases like that won't work, kill creativity.
+
+66
+00:05:10,700 --> 00:05:14,233
+Brainstorming. Write down everything, judge nothing.
+
+67
+00:05:14,500 --> 00:05:21,733
+Crazy eights. Fold a paper into eight boxes, and sketch one idea per minute. It breaks perfectionism.
+
+68
+00:05:22,000 --> 00:05:32,233
+SCAMPER. Remix an existing idea using seven questions: substitute, combine, adapt, modify, put to another use, eliminate, and reverse.
+
+69
+00:05:32,500 --> 00:05:35,467
+And what if questions. What if therapy were free?
+
+70
+00:05:35,733 --> 00:05:38,967
+That leads to ideas like a free basic plan.
+
+71
+00:05:39,233 --> 00:05:44,433
+Then the team votes, groups similar ideas, and picks three to five to try.
+
+72
+00:05:44,700 --> 00:05:51,533
+The fourth stage is prototype. A prototype is a rough version of an idea, made just to learn from.
+
+73
+00:05:51,800 --> 00:06:01,967
+It can be a paper sketch in five minutes, a simple layout in an hour, a clickable screen in a few hours, a polished design in a day, or real code in a week.
+
+74
+00:06:02,233 --> 00:06:07,700
+Rough versions teach you fast. Polished ones teach you details. Start rough.
+
+75
+00:06:07,967 --> 00:06:14,300
+The fifth stage is test. The question changes from, will users like it, to, where am I wrong?
+
+76
+00:06:14,567 --> 00:06:19,667
+A usability test. Give five to ten people a task, watch them, and don't help.
+
+77
+00:06:19,933 --> 00:06:22,733
+This finds about eighty percent of problems.
+
+78
+00:06:23,000 --> 00:06:26,833
+An A B test. Show two versions to different people.
+
+79
+00:06:27,100 --> 00:06:32,633
+Avika found that asking how are you feeling, got fifteen percent more clicks than log mood.
+
+80
+00:06:32,900 --> 00:06:37,500
+And a pilot launch. Release to a small group in real life, and learn.
+
+81
+00:06:37,767 --> 00:06:42,800
+Then you redesign and test again, until you're confident enough to launch.
+
+82
+00:06:43,067 --> 00:06:46,467
+Chapter two. Personas and user journeys.
+
+83
+00:06:46,733 --> 00:06:51,833
+A persona is a made-up character who represents a whole group of real users.
+
+84
+00:06:52,100 --> 00:06:56,033
+It's based on real research, not guesses or stereotypes.
+
+85
+00:06:56,300 --> 00:07:00,067
+It gets a name, a photo, goals, frustrations, and a quote.
+
+86
+00:07:00,333 --> 00:07:02,933
+Then the team asks: would she want this?
+
+87
+00:07:03,200 --> 00:07:11,467
+To create one, you group users by behaviour, interview five to ten people per group, write it down, and share it everywhere.
+
+88
+00:07:11,733 --> 00:07:14,367
+Here are two personas from the Avika app.
+
+89
+00:07:14,633 --> 00:07:18,333
+Aditi is twenty six, a software engineer in Bangalore.
+
+90
+00:07:18,600 --> 00:07:23,233
+She loves technology, and wants graphs that show her emotional patterns.
+
+91
+00:07:23,500 --> 00:07:26,900
+Ramesh is thirty five, a construction site manager.
+
+92
+00:07:27,167 --> 00:07:33,033
+He has an old shared phone, prefers Hindi or Gujarati, and fears being labelled weak.
+
+93
+00:07:33,300 --> 00:07:41,867
+One design can't serve both. So the app needs a data-rich mode for Aditi, and a simple voice and emoji mode for Ramesh.
+
+94
+00:07:42,133 --> 00:07:44,333
+Ammu creates two personas too.
+
+95
+00:07:44,600 --> 00:07:49,833
+Priya, a busy manager who orders for her whole team, and wants a repeat button.
+
+96
+00:07:50,100 --> 00:07:56,167
+And Joseph, a security guard who wants one quick, cheap cup, with cash on delivery.
+
+97
+00:07:56,433 --> 00:08:03,000
+A user journey map shows every step a person takes to reach their goal, including what they think and feel.
+
+98
+00:08:03,267 --> 00:08:07,067
+Awareness. They first hear about the product, and feel unsure.
+
+99
+00:08:07,333 --> 00:08:10,767
+Discovery. They compare options, and feel skeptical.
+
+100
+00:08:11,033 --> 00:08:16,133
+First use. They sign up, hopeful, but maybe overwhelmed by a long form.
+
+101
+00:08:16,400 --> 00:08:20,667
+Regular use. If it works, they build a habit and feel confident.
+
+102
+00:08:20,933 --> 00:08:25,033
+At each step, you note their pain points, and the opportunities to help.
+
+103
+00:08:25,300 --> 00:08:27,933
+That's how you find hidden friction.
+
+104
+00:08:28,200 --> 00:08:31,733
+Design thinking asks, how might we solve this problem?
+
+105
+00:08:32,000 --> 00:08:35,533
+Personas ask, would our real users actually use it?
+
+106
+00:08:35,800 --> 00:08:39,200
+And journeys ask, at which step is it hardest for them?
+
+107
+00:08:39,467 --> 00:08:43,900
+Together, they keep real people at the centre of every decision.
+
+108
+00:08:44,167 --> 00:08:47,833
+A powerful real example: Aravind Eye Care in India.
+
+109
+00:08:48,100 --> 00:08:53,633
+They found villagers had to travel fifty kilometres for eye surgery, and feared the cost.
+
+110
+00:08:53,900 --> 00:08:58,967
+So they asked: how might we bring surgery to the villages, while keeping quality high?
+
+111
+00:08:59,233 --> 00:09:04,133
+They tried mobile eye camps with trained helpers, first in just three villages.
+
+112
+00:09:04,400 --> 00:09:08,800
+The result: the same quality as a hospital, at one tenth of the cost.
+
+113
+00:09:09,067 --> 00:09:11,633
+Over four million surgeries.
+
+114
+00:09:11,900 --> 00:09:15,300
+Chapter three. Deciding what to build first.
+
+115
+00:09:15,567 --> 00:09:18,433
+Any team can list ten features in five minutes.
+
+116
+00:09:18,700 --> 00:09:21,467
+Deciding the order is the real job.
+
+117
+00:09:21,733 --> 00:09:26,367
+And here's a helpful mindset. Features you don't build now aren't gone forever.
+
+118
+00:09:26,633 --> 00:09:28,867
+They just wait their turn.
+
+119
+00:09:29,133 --> 00:09:33,600
+A simple tool is called MoSCoW. It sorts features into four buckets.
+
+120
+00:09:33,867 --> 00:09:35,867
+Let's try it on Ammu's app.
+
+121
+00:09:36,133 --> 00:09:41,267
+Must have. The app is useless without it. Ordering chai, paying, and delivery.
+
+122
+00:09:41,533 --> 00:09:44,633
+Should have. Important, but the app works without it.
+
+123
+00:09:44,900 --> 00:09:47,000
+A repeat last order button.
+
+124
+00:09:47,267 --> 00:09:51,267
+Could have. Nice if there's time. A fun chai of the day badge.
+
+125
+00:09:51,533 --> 00:09:56,500
+And won't have this time. Clearly out for now. Snack subscriptions.
+
+126
+00:09:56,767 --> 00:10:01,767
+Another tool compares how valuable a feature is, with how hard it is to build.
+
+127
+00:10:02,033 --> 00:10:06,233
+Big value and easy to build? Do these first. They're quick wins.
+
+128
+00:10:06,500 --> 00:10:09,833
+Big value but hard to build? Plan them carefully.
+
+129
+00:10:10,100 --> 00:10:12,800
+Small value and easy? Maybe later.
+
+130
+00:10:13,067 --> 00:10:16,233
+Small value and hard? Avoid them.
+
+131
+00:10:16,500 --> 00:10:20,200
+Teams often describe features as short user stories.
+
+132
+00:10:20,467 --> 00:10:27,067
+As a busy manager, I want to repeat my last order, so that I can order for my team in one tap.
+
+133
+00:10:27,333 --> 00:10:32,067
+Then they arrange these stories along the user's journey, in order of priority.
+
+134
+00:10:32,333 --> 00:10:34,800
+This is called story mapping.
+
+135
+00:10:35,067 --> 00:10:37,567
+Chapter four. Design.
+
+136
+00:10:37,833 --> 00:10:41,800
+Two terms you'll hear all the time: UI and UX.
+
+137
+00:10:42,067 --> 00:10:49,333
+UI, the user interface, is what you see. Colours, fonts, buttons, and icons. Like a car's dashboard.
+
+138
+00:10:49,600 --> 00:10:55,100
+UX, the user experience, is how it feels to use. Is it easy? Is it clear?
+
+139
+00:10:55,367 --> 00:10:57,533
+Like how the car feels to drive.
+
+140
+00:10:57,800 --> 00:11:05,000
+Beautiful but confusing frustrates people. Easy but ugly doesn't attract them. Great products do both.
+
+141
+00:11:05,267 --> 00:11:09,600
+Think of Netflix's dark screen with red, or Duolingo's green owl.
+
+142
+00:11:09,867 --> 00:11:12,967
+Good design becomes recognisable.
+
+143
+00:11:13,233 --> 00:11:17,900
+Building a product is like a relay race, where the baton is passed along.
+
+144
+00:11:18,167 --> 00:11:22,233
+The product manager researches users and defines the problem.
+
+145
+00:11:22,500 --> 00:11:29,167
+The designer turns that into screens and a style guide, which is a rulebook of colours, fonts, and buttons.
+
+146
+00:11:29,433 --> 00:11:33,767
+And the developer builds the real product, following that guide.
+
+147
+00:11:34,033 --> 00:11:40,067
+A designer named Jakob Nielsen wrote simple rules for easy-to-use design. Here are four.
+
+148
+00:11:40,333 --> 00:11:45,033
+Show what's happening. Like step two of five, or, your chai is on the way.
+
+149
+00:11:45,300 --> 00:11:50,900
+Use familiar words and pictures. A shopping cart icon, not technical jargon.
+
+150
+00:11:51,167 --> 00:11:55,633
+Let people go back. Always give an undo, cancel, or exit.
+
+151
+00:11:55,900 --> 00:12:02,767
+And prevent mistakes. For example, an age list for adults only that simply starts at eighteen.
+
+152
+00:12:03,033 --> 00:12:08,100
+The UX honeycomb is a checklist of seven questions for any product.
+
+153
+00:12:08,367 --> 00:12:12,867
+Is it useful? Easy to use? Desirable? Can people find things?
+
+154
+00:12:13,133 --> 00:12:16,467
+Can people with disabilities use it? Do they trust it?
+
+155
+00:12:16,733 --> 00:12:19,367
+And does it create real value?
+
+156
+00:12:19,633 --> 00:12:24,233
+Accessibility means people with disabilities can use your product too.
+
+157
+00:12:24,500 --> 00:12:30,033
+For example, someone who can't see well uses a screen reader that reads the screen aloud.
+
+158
+00:12:30,300 --> 00:12:34,467
+There are global guidelines for this, called WCAG.
+
+159
+00:12:34,733 --> 00:12:38,233
+Most companies aim for the middle level, called double A.
+
+160
+00:12:38,500 --> 00:12:45,433
+The guidelines ask that content can be seen, operated, understood, and works with helper tools.
+
+161
+00:12:45,700 --> 00:12:49,700
+Product managers work closely with designers. A few tips.
+
+162
+00:12:49,967 --> 00:12:54,100
+Share the why, not just the what. Explain the user's problem.
+
+163
+00:12:54,367 --> 00:13:00,533
+Give specific feedback. Not, it doesn't look right, but, the blue button distracts from the main action.
+
+164
+00:13:00,800 --> 00:13:04,667
+Allow time for improvement. First drafts are never final.
+
+165
+00:13:04,933 --> 00:13:09,433
+And involve designers early, right from defining the problem.
+
+166
+00:13:09,700 --> 00:13:13,767
+UX is the experience inside the app, screen to screen.
+
+167
+00:13:14,033 --> 00:13:20,533
+CX, customer experience, is everything. Customer support, delivery, even the packaging.
+
+168
+00:13:20,800 --> 00:13:27,367
+For Ammu, the app is UX. A smiling delivery boy and a chai that's still hot? That's CX.
+
+169
+00:13:27,633 --> 00:13:33,833
+To check design, teams measure task completion, time taken, errors, and user satisfaction.
+
+170
+00:13:34,100 --> 00:13:37,400
+And they combine numbers with real feedback.
+
+171
+00:13:37,667 --> 00:13:40,900
+Chapter five. Choosing technology.
+
+172
+00:13:41,167 --> 00:13:44,000
+A product manager doesn't need to write code.
+
+173
+00:13:44,267 --> 00:13:46,300
+Think of a music conductor.
+
+174
+00:13:46,567 --> 00:13:51,867
+They don't play every instrument, but they understand them all, and keep the orchestra together.
+
+175
+00:13:52,133 --> 00:13:56,767
+A PM asks smart questions. Why build this instead of buying it?
+
+176
+00:13:57,033 --> 00:14:01,567
+Can it handle ten times more users? How long will it take? What could break?
+
+177
+00:14:01,833 --> 00:14:04,133
+Can our team maintain it?
+
+178
+00:14:04,400 --> 00:14:08,167
+Technology has four layers. Think of it like a building.
+
+179
+00:14:08,433 --> 00:14:13,933
+The app itself is the rooms people use. The screens and the logic behind them.
+
+180
+00:14:14,200 --> 00:14:19,133
+Frameworks are ready-made building parts that make work two or three times faster.
+
+181
+00:14:19,400 --> 00:14:22,933
+The cloud is like renting space instead of buying land.
+
+182
+00:14:23,200 --> 00:14:26,867
+Companies like Amazon and Google rent out computers.
+
+183
+00:14:27,133 --> 00:14:32,867
+And at the bottom, the actual hardware. The cloud company takes care of that for you.
+
+184
+00:14:33,133 --> 00:14:38,367
+A big decision: should we build something ourselves, or buy a ready-made service?
+
+185
+00:14:38,633 --> 00:14:42,600
+Build it if it's core and unique to you. The thing that makes you special.
+
+186
+00:14:42,867 --> 00:14:44,867
+Paytm built its own wallet.
+
+187
+00:14:45,133 --> 00:14:52,433
+Buy it if it's common. Payments, text messages, email, and logins can be bought from specialist companies.
+
+188
+00:14:52,700 --> 00:14:58,100
+Paytm did this, and needed about a hundred engineers instead of three hundred.
+
+189
+00:14:58,367 --> 00:15:03,033
+For Ammu, the chai to desk ordering flow is special. That's worth building.
+
+190
+00:15:03,300 --> 00:15:08,233
+But payments, SMS alerts, and hosting? She simply buys those.
+
+191
+00:15:08,500 --> 00:15:11,667
+AI tools now help teams build faster.
+
+192
+00:15:11,933 --> 00:15:16,733
+Coding assistants suggest code as developers type, making them much faster.
+
+193
+00:15:17,000 --> 00:15:20,467
+But humans still make security and design decisions.
+
+194
+00:15:20,733 --> 00:15:24,600
+App builders can create a whole app from a plain English description.
+
+195
+00:15:24,867 --> 00:15:26,967
+Great for quick test versions.
+
+196
+00:15:27,233 --> 00:15:31,733
+The reality: AI makes developers faster, not unnecessary.
+
+197
+00:15:32,000 --> 00:15:38,833
+AI handles the routine eighty percent. Humans make the critical twenty percent of decisions.
+
+198
+00:15:39,100 --> 00:15:44,767
+A very common mistake is over-engineering. Building for millions when you have thousands.
+
+199
+00:15:45,033 --> 00:15:49,500
+One startup with five thousand users built a giant complex system.
+
+200
+00:15:49,767 --> 00:15:52,200
+Six months, and fifty lakh rupees.
+
+201
+00:15:52,467 --> 00:15:56,600
+A simple setup would have taken six weeks and five lakh rupees.
+
+202
+00:15:56,867 --> 00:16:03,800
+So start simple, use popular, proven tools that are easy to hire for, and upgrade as you grow.
+
+203
+00:16:04,067 --> 00:16:07,600
+Technology should grow with your users, step by step.
+
+204
+00:16:07,867 --> 00:16:16,433
+From a simple test version with one or two engineers, to growth, to scale, and finally a huge system with dozens of engineers.
+
+205
+00:16:16,700 --> 00:16:21,767
+Most companies, like Paytm, started simple and upgraded as they grew.
+
+206
+00:16:22,033 --> 00:16:24,600
+Engineers often debate two styles.
+
+207
+00:16:24,867 --> 00:16:31,167
+A monolith is one single app. Simple and fast. Perfect for small teams. Start here.
+
+208
+00:16:31,433 --> 00:16:35,100
+Microservices split the product into many small apps.
+
+209
+00:16:35,367 --> 00:16:40,033
+Harder to manage, but they scale massively. Move here only when you're big.
+
+210
+00:16:40,300 --> 00:16:48,267
+Similarly, for storing data, a reliable, organised database like PostgreSQL is a safe default.
+
+211
+00:16:48,533 --> 00:16:51,433
+Chapter six. Releasing safely.
+
+212
+00:16:51,700 --> 00:16:56,300
+Getting new code to users is not just pushing a button. Think of cricket.
+
+213
+00:16:56,567 --> 00:17:02,033
+Development is the practice nets. Developers write and try code with test data.
+
+214
+00:17:02,300 --> 00:17:08,800
+Testing, or staging, is a practice match. A dress rehearsal that looks just like the real thing.
+
+215
+00:17:09,067 --> 00:17:15,200
+Production is the real match, with real users, so it has the highest security and monitoring.
+
+216
+00:17:15,467 --> 00:17:20,533
+Skipping stages leads to problems that cost much more to fix later.
+
+217
+00:17:20,800 --> 00:17:23,500
+Releasing software rests on three pillars.
+
+218
+00:17:23,767 --> 00:17:28,167
+Packaging. Bundling the code and everything it needs into one box.
+
+219
+00:17:28,433 --> 00:17:33,233
+Environments. Where that box runs. Practice, rehearsal, or real.
+
+220
+00:17:33,500 --> 00:17:40,300
+And configuration. The settings that change between environments, like which database to use.
+
+221
+00:17:40,567 --> 00:17:43,633
+Do you know why shipping containers changed world trade?
+
+222
+00:17:43,900 --> 00:17:46,800
+Any ship, truck, or crane can handle them.
+
+223
+00:17:47,067 --> 00:17:54,100
+Docker does the same for software. It packs the code into a standard container that runs the same everywhere.
+
+224
+00:17:54,367 --> 00:17:58,200
+It ends the classic excuse: but it worked on my computer!
+
+225
+00:17:58,467 --> 00:18:02,267
+Each package gets a version number like five point three point two.
+
+226
+00:18:02,533 --> 00:18:08,733
+Big change, small change, and bug fix. So you always know what's running, and can go back.
+
+227
+00:18:09,000 --> 00:18:14,367
+Configuration means the same code can behave differently in each environment.
+
+228
+00:18:14,633 --> 00:18:19,267
+Secrets, like passwords and keys, must be kept in a locked digital vault.
+
+229
+00:18:19,533 --> 00:18:21,233
+Never written in the code.
+
+230
+00:18:21,500 --> 00:18:29,133
+And a PM's favourite: feature flags. A switch that turns a feature on or off, without releasing new code.
+
+231
+00:18:29,400 --> 00:18:38,467
+Ammu can ship a new UPI payment feature switched off, turn it on for a few customers, watch closely, and then turn it on for everyone.
+
+232
+00:18:38,733 --> 00:18:42,267
+And if something goes wrong, flip it off instantly.
+
+233
+00:18:42,533 --> 00:18:48,200
+Modern teams use automation, called CI CD, to check and release code.
+
+234
+00:18:48,467 --> 00:18:50,967
+Every time a developer saves a change,
+
+235
+00:18:51,233 --> 00:18:53,633
+the system automatically builds it,
+
+236
+00:18:53,900 --> 00:18:57,933
+runs all the tests, and stops immediately if anything fails,
+
+237
+00:18:58,200 --> 00:19:01,333
+then releases it, with approvals along the way.
+
+238
+00:19:01,600 --> 00:19:09,033
+This brings consistency, speed, reliability, a record of every change, and an easy way to go back.
+
+239
+00:19:09,300 --> 00:19:13,500
+There are different kinds of tests, like checking a car before a road trip.
+
+240
+00:19:13,767 --> 00:19:16,967
+Does each small part work? Do the parts work together?
+
+241
+00:19:17,233 --> 00:19:20,433
+Can a user finish a whole task, like ordering chai?
+
+242
+00:19:20,700 --> 00:19:25,200
+Is it fast when many people use it? And can hackers break in?
+
+243
+00:19:25,467 --> 00:19:28,033
+There are several ways to release safely.
+
+244
+00:19:28,300 --> 00:19:35,167
+Blue green. Keep two identical systems. Put the new version on the spare one, then switch traffic instantly.
+
+245
+00:19:35,433 --> 00:19:37,533
+If there's trouble, switch back.
+
+246
+00:19:37,800 --> 00:19:43,433
+Rolling. Replace the old version with the new one, bit by bit, so there's no downtime.
+
+247
+00:19:43,700 --> 00:19:48,067
+Canary. Give the new version to a small group first, and watch closely.
+
+248
+00:19:48,333 --> 00:19:52,467
+Like the canaries miners once carried to detect danger early.
+
+249
+00:19:52,733 --> 00:19:58,800
+And automatic rollback. If errors suddenly spike, the system goes back on its own.
+
+250
+00:19:59,067 --> 00:20:03,867
+After launch, teams keep watching, like a doctor monitoring a patient.
+
+251
+00:20:04,133 --> 00:20:08,067
+They track speed and errors, and get alerts if things go wrong.
+
+252
+00:20:08,333 --> 00:20:12,167
+They group bugs together, and fix the most harmful ones first.
+
+253
+00:20:12,433 --> 00:20:15,100
+And they build security checks into every step.
+
+254
+00:20:15,367 --> 00:20:17,967
+This is called DevSecOps.
+
+255
+00:20:18,233 --> 00:20:21,567
+Websites can be updated and fixed very quickly.
+
+256
+00:20:21,833 --> 00:20:29,033
+Mobile apps are slower. Apple and Google review every update, which can take days, and phones vary a lot.
+
+257
+00:20:29,300 --> 00:20:36,700
+And APIs, the connections other apps rely on, must not suddenly change and break those apps.
+
+258
+00:20:36,967 --> 00:20:39,433
+So what should a PM remember?
+
+259
+00:20:39,700 --> 00:20:45,900
+Plan realistically. Changing how data is stored takes much longer than changing a button.
+
+260
+00:20:46,167 --> 00:20:50,233
+Plan for problems. When will we roll back, and who tells users?
+
+261
+00:20:50,500 --> 00:20:56,767
+Give other teams notice. Testers, customer support, and marketing all need time to prepare.
+
+262
+00:20:57,033 --> 00:21:00,400
+And ask good questions. What's tested automatically?
+
+263
+00:21:00,667 --> 00:21:03,633
+How will we know if users have problems?
+
+264
+00:21:03,900 --> 00:21:07,333
+Chapter seven. Prototyping in practice.
+
+265
+00:21:07,600 --> 00:21:10,800
+Prototyping is stage four of design thinking.
+
+266
+00:21:11,067 --> 00:21:16,367
+It's like testing a new recipe on a small portion, before cooking for a big party.
+
+267
+00:21:16,633 --> 00:21:23,067
+It checks that people want something before you spend heavily, and it helps everyone see the same picture.
+
+268
+00:21:23,333 --> 00:21:26,133
+Prototypes build on everything we've learned.
+
+269
+00:21:26,400 --> 00:21:31,100
+Personas tell us who the users are. User stories say what they want and why.
+
+270
+00:21:31,367 --> 00:21:37,467
+The journey shows their steps. And the prototype turns it all into something people can try.
+
+271
+00:21:37,733 --> 00:21:41,633
+Prototypes come in three levels of detail, called fidelity.
+
+272
+00:21:41,900 --> 00:21:47,000
+Low fidelity is rough sketches. Great for deciding what's in and what's out.
+
+273
+00:21:47,267 --> 00:21:50,133
+Should Ammu's app sell snacks too, or just chai?
+
+274
+00:21:50,400 --> 00:21:56,867
+Medium fidelity has clickable screens. Great for testing the user journey and getting the team aligned.
+
+275
+00:21:57,133 --> 00:22:01,067
+PMs can make these themselves in a tool like Figma.
+
+276
+00:22:01,333 --> 00:22:06,767
+High fidelity looks almost real. Used for testing with the market and beta users.
+
+277
+00:22:07,033 --> 00:22:10,333
+Usually made by a professional designer.
+
+278
+00:22:10,600 --> 00:22:15,700
+How do we know a prototype works? We measure, with numbers and with observation.
+
+279
+00:22:15,967 --> 00:22:19,033
+How many people finish the task? How many sign up?
+
+280
+00:22:19,300 --> 00:22:23,067
+Which version wins an A B test? Where do people click?
+
+281
+00:22:23,333 --> 00:22:26,833
+Where do they look confused? And do they come back?
+
+282
+00:22:27,100 --> 00:22:28,867
+A few useful terms.
+
+283
+00:22:29,133 --> 00:22:33,133
+Technical debt. Shortcuts taken now that cause problems later.
+
+284
+00:22:33,400 --> 00:22:35,733
+Like skipping a building's foundation.
+
+285
+00:22:36,000 --> 00:22:42,900
+MVP, the minimum viable product. The simplest version that still delivers real value.
+
+286
+00:22:43,167 --> 00:22:47,667
+Analysis paralysis. Analysing forever and never deciding.
+
+287
+00:22:47,933 --> 00:22:53,900
+And regression testing. Making sure new changes don't break things that already worked.
+
+288
+00:22:54,167 --> 00:22:57,867
+AI can now create designs from a written description.
+
+289
+00:22:58,133 --> 00:23:06,100
+The trick is a good prompt. Give clear instructions, background context, and your limits, like budget, time, and technology.
+
+290
+00:23:06,367 --> 00:23:10,033
+And remember your audience. Engineers care how it's built.
+
+291
+00:23:10,300 --> 00:23:14,467
+Business leaders care about returns and beating competitors.
+
+292
+00:23:14,733 --> 00:23:17,733
+Chapter eight. Putting it all together.
+
+293
+00:23:18,000 --> 00:23:20,733
+Here's the whole journey of building a product.
+
+294
+00:23:21,000 --> 00:23:28,800
+Understand users. Define the right problem. Generate ideas. Decide what comes first. Prototype and test.
+
+295
+00:23:29,067 --> 00:23:32,467
+Build with simple technology. And release safely.
+
+296
+00:23:32,733 --> 00:23:37,833
+Then the feedback you collect after launch loops right back to understanding users.
+
+297
+00:23:38,100 --> 00:23:40,867
+The process never really ends.
+
+298
+00:23:41,133 --> 00:23:44,633
+Before building anything, ask yourself these questions.
+
+299
+00:23:44,900 --> 00:23:49,167
+Did I talk to real users? Can I state the problem in one sentence?
+
+300
+00:23:49,433 --> 00:23:53,467
+Did I explore at least three solutions? Did real users test it?
+
+301
+00:23:53,733 --> 00:23:57,600
+Would my personas use it? And did I test it with a skeptic?
+
+302
+00:23:57,867 --> 00:24:01,700
+If any answer is no, do a bit more research first.
+
+303
+00:24:01,967 --> 00:24:04,400
+And that's how great products get built.
+
+304
+00:24:04,667 --> 00:24:10,267
+Ammu's app started with watching tired office workers at four o'clock. Not with code.
+
+305
+00:24:10,533 --> 00:24:16,667
+Understand people, start simple, test early, and release safely. Thanks for watching!
