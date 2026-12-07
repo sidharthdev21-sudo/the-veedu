@@ -21,6 +21,11 @@ export const POSITIONS: MapPoint[] = [
   { label: "The Veedu", x: 9.35, y: 9.0, r: 24, kind: "veedu", labelSide: "left" },
 ];
 
+// Narrower maps (thumbnail, reel): two bubbles nudged so labels do not collide. Positions stay qualitative.
+export const COMPACT_POSITIONS: MapPoint[] = POSITIONS.map((p) =>
+  p.label === "Instagram / WhatsApp" ? { ...p, x: 5.3 } : p.label === "MMT / Goibibo" ? { ...p, x: 3.0 } : p,
+);
+
 const LegendRow: React.FC<{ kind: MapPoint["kind"]; text: string }> = ({ kind, text }) => (
   <div style={{ display: "flex", alignItems: "center", gap: 14, fontFamily: sans, fontSize: T.small, color: kind === "veedu" ? C.terracotta : C.ink, fontWeight: kind === "veedu" ? 800 : 400 }}>
     <svg width={40} height={40}>

@@ -1,12 +1,13 @@
 import React from "react";
-import { AbsoluteFill, Freeze } from "remotion";
+import { AbsoluteFill } from "remotion";
 import { C, T, alpha, sans, serif } from "./theme";
 import { KeralaBackdrop } from "./components/Backdrop";
 import { KasavuRule, Wordmark } from "./components/core";
 import { TwoByTwoMap } from "./components/charts";
-import { POSITIONS } from "./scenes/s13-16";
+import { COMPACT_POSITIONS } from "./scenes/s13-16";
 
 // Thumbnail: the positioning map (Scene 13) with the title.
+// A Still renders frame 0, so the map timings are set in the past: fully drawn.
 export const Thumbnail: React.FC = () => (
   <AbsoluteFill>
     <KeralaBackdrop />
@@ -22,10 +23,8 @@ export const Thumbnail: React.FC = () => (
       <div style={{ fontFamily: sans, fontSize: T.small, fontWeight: 700, color: C.teal, marginTop: 30 }}>Product case study by Sid</div>
     </div>
     <div style={{ position: "absolute", left: 880, top: 170, padding: 28, background: "#FFFFFF", borderRadius: 24, boxShadow: `0 10px 40px ${alpha(C.ink, 0.08)}` }}>
-      <Freeze frame={400}>
-        <TwoByTwoMap width={880} height={640} points={POSITIONS} start={10} glowAt={60} glowRect={[7.5, 7.9, 10, 10]}
+        <TwoByTwoMap width={880} height={640} points={COMPACT_POSITIONS} start={-400} glowAt={-300} glowRect={[7.5, 7.9, 10, 10]}
           xAxis={["Generic", "Kerala-specialised"]} yAxis={["Transactional", "Authentic home"]} />
-      </Freeze>
     </div>
   </AbsoluteFill>
 );

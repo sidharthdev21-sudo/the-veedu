@@ -1,0 +1,471 @@
+1
+00:00:00,400 --> 00:00:04,000
+Twenty-five point nine million visits to Kerala last year.
+
+2
+00:00:04,000 --> 00:00:04,800
+A record.
+
+3
+00:00:04,800 --> 00:00:07,600
+Yet verified homestays are hard to find.
+
+4
+00:00:09,100 --> 00:00:10,300
+Meet The Veedu.
+
+5
+00:00:10,300 --> 00:00:12,300
+Veedu means home in Malayalam.
+
+6
+00:00:12,300 --> 00:00:15,900
+It is a homestay platform made only for Kerala:
+
+7
+00:00:15,900 --> 00:00:17,100
+verified, owner-hosted homes,
+
+8
+00:00:17,100 --> 00:00:19,100
+with local experiences built in.
+
+9
+00:00:21,100 --> 00:00:22,700
+Can this idea win?
+
+10
+00:00:22,700 --> 00:00:26,300
+To find out, we scan from the outside in,
+
+11
+00:00:26,300 --> 00:00:29,100
+from the big forces down to ourselves.
+
+12
+00:00:31,100 --> 00:00:32,300
+Start with demand.
+
+13
+00:00:32,300 --> 00:00:35,500
+Kerala had twenty-five million domestic visits in 2025,
+
+14
+00:00:35,500 --> 00:00:37,100
+up almost thirteen percent.
+
+15
+00:00:37,100 --> 00:00:40,700
+Foreign visits grew eleven percent, but remain below 2019.
+
+16
+00:00:40,700 --> 00:00:43,100
+Tourism earned over fifty thousand crore.
+
+17
+00:00:43,100 --> 00:00:45,100
+And Ernakulam, home to Kochi,
+
+18
+00:00:45,100 --> 00:00:47,900
+is the gateway: second for Indian visitors,
+
+19
+00:00:47,900 --> 00:00:49,500
+first for foreign ones.
+
+20
+00:00:51,100 --> 00:00:52,700
+Demand follows the calendar.
+
+21
+00:00:52,700 --> 00:00:54,300
+Winter is peak season.
+
+22
+00:00:54,300 --> 00:00:57,100
+Indian families travel in April and May.
+
+23
+00:00:57,100 --> 00:01:01,100
+In the monsoon, Gulf families arrive to escape the heat,
+
+24
+00:01:01,100 --> 00:01:02,700
+and Ayurveda season begins.
+
+25
+00:01:05,100 --> 00:01:07,100
+How big is the prize?
+
+26
+00:01:07,100 --> 00:01:11,500
+Two methods give roughly five hundred and fifty to seven hundred
+
+27
+00:01:11,500 --> 00:01:13,900
+crore rupees a year in bookings.
+
+28
+00:01:13,900 --> 00:01:16,700
+Ernakulam is about eighteen percent of that,
+
+29
+00:01:16,700 --> 00:01:19,100
+around one hundred and fifteen crore.
+
+30
+00:01:19,100 --> 00:01:23,900
+A realistic first year is fifty hosts with ten bookings a month:
+
+31
+00:01:23,900 --> 00:01:26,300
+two point four crore in bookings,
+
+32
+00:01:26,300 --> 00:01:28,300
+about thirty-six lakh in revenue.
+
+33
+00:01:28,300 --> 00:01:31,100
+So we win one dense cluster first.
+
+34
+00:01:33,100 --> 00:01:34,700
+First, the big picture.
+
+35
+00:01:34,700 --> 00:01:37,500
+Politically, the state classifies homestays and promotes
+
+36
+00:01:37,500 --> 00:01:40,300
+responsible tourism, but runs no booking engine.
+
+37
+00:01:40,300 --> 00:01:41,900
+Economically, spending is rising,
+
+38
+00:01:41,900 --> 00:01:45,100
+and platforms take about fifteen percent from hosts.
+
+39
+00:01:45,100 --> 00:01:47,500
+Socially, almost all visitors are domestic,
+
+40
+00:01:47,500 --> 00:01:50,700
+and they want to live like a local.
+
+41
+00:01:50,700 --> 00:01:52,700
+Technology helps: UPI is everywhere,
+
+42
+00:01:52,700 --> 00:01:55,500
+and discovery happens on Reels and Maps.
+
+43
+00:01:55,500 --> 00:01:57,900
+The threats are floods and landslides,
+
+44
+00:01:57,900 --> 00:02:00,300
+and the legal side: homestay rules,
+
+45
+00:02:00,300 --> 00:02:01,900
+tax and data privacy.
+
+46
+00:02:01,900 --> 00:02:04,300
+Overall, the environment leans towards opportunity.
+
+47
+00:02:13,100 --> 00:02:14,300
+Next, the industry.
+
+48
+00:02:14,300 --> 00:02:18,300
+Building a listing site is easy; earning trust is hard.
+
+49
+00:02:18,300 --> 00:02:22,300
+Travellers compare prices in seconds and switch at no cost.
+
+50
+00:02:22,300 --> 00:02:25,500
+Hotels, houseboats, relatives and direct WhatsApp bookings are
+
+51
+00:02:25,500 --> 00:02:26,300
+all substitutes.
+
+52
+00:02:26,300 --> 00:02:31,100
+And the rivals are giants, though none of them specialise in Kerala.
+
+53
+00:02:31,100 --> 00:02:35,500
+The industry is only moderately attractive, so we pick a niche.
+
+54
+00:02:45,100 --> 00:02:46,700
+Who are we serving?
+
+55
+00:02:46,700 --> 00:02:51,100
+Interstate families who want a safe, authentic stay on a budget.
+
+56
+00:02:51,100 --> 00:02:53,500
+Gulf families escaping the summer heat.
+
+57
+00:02:53,500 --> 00:02:57,100
+International explorers who want to live like a local.
+
+58
+00:02:57,100 --> 00:02:59,900
+Young experience-seekers hunting for something worth posting.
+
+59
+00:02:59,900 --> 00:03:04,300
+And on the other side, hosts who want steady bookings without
+
+60
+00:03:04,300 --> 00:03:06,300
+losing their peace of mind.
+
+61
+00:03:13,100 --> 00:03:15,500
+Who else is in the game?
+
+62
+00:03:15,500 --> 00:03:17,500
+Global and Indian travel sites,
+
+63
+00:03:17,500 --> 00:03:19,900
+premium villa brands, the government directory,
+
+64
+00:03:19,900 --> 00:03:21,900
+host associations and travel agents.
+
+65
+00:03:21,900 --> 00:03:23,900
+But no Kerala-only platform dominates.
+
+66
+00:03:23,900 --> 00:03:25,900
+The real competitor is fragmentation:
+
+67
+00:03:25,900 --> 00:03:27,900
+Instagram, WhatsApp and generic sites.
+
+68
+00:03:31,100 --> 00:03:33,500
+Airbnb has the most Kerala listings,
+
+69
+00:03:33,500 --> 00:03:35,500
+but many are whole apartments,
+
+70
+00:03:35,500 --> 00:03:37,500
+not homes with a host.
+
+71
+00:03:37,500 --> 00:03:40,300
+Booking.com and MakeMyTrip feel like hotel sites.
+
+72
+00:03:40,300 --> 00:03:43,100
+The government portal has the official list,
+
+73
+00:03:43,100 --> 00:03:44,700
+but you cannot book.
+
+74
+00:03:44,700 --> 00:03:47,500
+Instagram is free, but offers no protection.
+
+75
+00:03:47,500 --> 00:03:51,100
+The Veedu starts small, with about twenty curated homes,
+
+76
+00:03:51,100 --> 00:03:53,100
+each one checked in person.
+
+77
+00:03:57,100 --> 00:04:00,300
+Line up the features, and a gap appears.
+
+78
+00:04:00,300 --> 00:04:02,300
+Nobody combines verified owner-hosted homes,
+
+79
+00:04:02,300 --> 00:04:05,500
+Kerala curation and real booking in one place.
+
+80
+00:04:13,100 --> 00:04:16,700
+Map the players, and the top-right corner is empty:
+
+81
+00:04:16,700 --> 00:04:18,300
+Kerala-specialised, authentic and bookable.
+
+82
+00:04:18,300 --> 00:04:20,700
+That is where The Veedu sits.
+
+83
+00:04:31,100 --> 00:04:34,300
+The big platforms win on reach and ease.
+
+84
+00:04:34,300 --> 00:04:37,500
+The Veedu deliberately gives up breadth and brand,
+
+85
+00:04:37,500 --> 00:04:40,300
+and raises what they ignore: verified homes,
+
+86
+00:04:40,300 --> 00:04:43,900
+Kerala curation, local experiences and real help for hosts.
+
+87
+00:04:43,900 --> 00:04:46,300
+We eliminate hotel clutter, reduce commission,
+
+88
+00:04:46,300 --> 00:04:49,900
+raise trust, and create a Kerala certified homestay badge.
+
+89
+00:04:57,100 --> 00:04:58,300
+Now, the mirror.
+
+90
+00:04:58,300 --> 00:04:59,900
+Strengths: a Kochi-based founder,
+
+91
+00:04:59,900 --> 00:05:02,700
+a live prototype and a Kerala-only focus.
+
+92
+00:05:02,700 --> 00:05:06,300
+Weaknesses: no inventory, no reviews and no brand yet.
+
+93
+00:05:06,300 --> 00:05:07,500
+Opportunities: record demand,
+
+94
+00:05:07,500 --> 00:05:10,700
+and thousands of hosts with no online presence.
+
+95
+00:05:10,700 --> 00:05:12,700
+Threats: big platforms copying us,
+
+96
+00:05:12,700 --> 00:05:14,300
+guests booking hosts directly,
+
+97
+00:05:14,300 --> 00:05:15,500
+and the weather.
+
+98
+00:05:17,100 --> 00:05:19,100
+Crossing them gives four moves:
+
+99
+00:05:19,100 --> 00:05:21,100
+launch certified homestays in Ernakulam,
+
+100
+00:05:21,100 --> 00:05:25,100
+build a trust layer, prove demand with a WhatsApp concierge,
+
+101
+00:05:25,100 --> 00:05:27,100
+and list only compliant homes,
+
+102
+00:05:27,100 --> 00:05:29,900
+avoiding the hills in the first monsoon.
+
+103
+00:05:33,100 --> 00:05:35,500
+Our beachhead is the Ernakulam cluster:
+
+104
+00:05:35,500 --> 00:05:38,300
+Kochi, Fort Kochi, Cherai and the islands,
+
+105
+00:05:38,300 --> 00:05:40,300
+all close to the airport.
+
+106
+00:05:40,300 --> 00:05:44,700
+Every home on The Veedu is owner-hosted and checked in person.
+
+107
+00:05:49,100 --> 00:05:51,900
+How will we know it is working?
+
+108
+00:05:51,900 --> 00:05:55,500
+Revenue is bookings, times booking value, times our take.
+
+109
+00:05:55,500 --> 00:06:00,300
+Go ahead with fifty hosts and two hundred bookings within three months.
+
+110
+00:06:00,300 --> 00:06:03,500
+With fewer than twenty hosts or fifty bookings,
+
+111
+00:06:03,500 --> 00:06:06,700
+we pivot to a booking engine for hosts.
+
+112
+00:06:09,100 --> 00:06:11,100
+The risks, and our answers.
+
+113
+00:06:11,100 --> 00:06:15,100
+Few hosts: partner with host associations and waive early commissions.
+
+114
+00:06:15,100 --> 00:06:17,900
+Weak demand: target interstate and Gulf families.
+
+115
+00:06:17,900 --> 00:06:19,500
+Quality: visit every home.
+
+116
+00:06:23,100 --> 00:06:23,900
+The Veedu.
+
+117
+00:06:23,900 --> 00:06:25,500
+Your home in Kerala.
+
+118
+00:06:25,500 --> 00:06:28,300
+See the live prototype at the link.

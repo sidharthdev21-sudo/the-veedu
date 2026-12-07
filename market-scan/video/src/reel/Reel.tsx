@@ -14,7 +14,7 @@ import { allCues } from "../captions";
 import { REEL_SCRIPT } from "../script";
 import { SceneTiming, VO_LEAD_IN, buildTimeline, totalFrames } from "../timeline";
 import { facts as f, fmtInt, roundCr, sizing, topForeign } from "../data/market";
-import { POSITIONS, CANVAS, FACTORS } from "../scenes/s13-16";
+import { COMPACT_POSITIONS, CANVAS, FACTORS } from "../scenes/s13-16";
 import { BeachheadMap, CTA_URL, CREDIT, MAP_W, TAGLINE } from "../scenes/s17-21";
 
 export const RW = 1080, RH = 1920, RSAFE = 96;
@@ -180,7 +180,7 @@ const R4: React.FC<P> = ({ dur }) => {
   const glowAt = Math.round(dur * 0.4);
   return (
     <ReelFrame dur={dur} title="Positioning map" soWhat="own the empty corner: Kerala-only, authentic and bookable." soWhatAt={glowAt + 60}>
-      <TwoByTwoMap width={CW} height={860} points={POSITIONS} start={20} stagger={8} glowAt={glowAt} glowRect={[7.5, 7.9, 10, 10]}
+      <TwoByTwoMap width={CW} height={860} points={COMPACT_POSITIONS} start={20} stagger={8} glowAt={glowAt} glowRect={[7.5, 7.9, 10, 10]}
         xAxis={["Generic", "Kerala-specialised"]} yAxis={["Transactional", "Authentic home"]} />
       <div style={{ fontFamily: sans, fontSize: T.small, color: MUTED, marginTop: 14, lineHeight: 1.3, ...reveal(frame, 40, 16) }}>
         Hollow = no booking · dashed = low trust · gold zone = whitespace. Positions are qualitative.
