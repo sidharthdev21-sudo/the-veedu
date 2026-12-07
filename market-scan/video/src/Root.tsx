@@ -9,6 +9,8 @@ import { ThumbnailA, ThumbnailB } from "./route/Thumbnails";
 import { buildTimeline, totalFrames } from "./timeline";
 import { scriptFor } from "./script";
 import { FPS, H, W } from "./theme";
+import { VeeduSolutionDesign, calculatePart2Metadata } from "./part2/Part2";
+import { SCRIPT_P2 } from "./script";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -22,6 +24,16 @@ export const RemotionRoot: React.FC = () => {
         height={H}
         defaultProps={{ showCaptions: true, hookVariant: "A" as const, wireframe: false }}
         calculateMetadata={calculateVeeduMetadata}
+      />
+      <Composition
+        id="VeeduSolutionDesign"
+        component={VeeduSolutionDesign}
+        durationInFrames={totalFrames(buildTimeline({}, SCRIPT_P2))}
+        fps={FPS}
+        width={W}
+        height={H}
+        defaultProps={{ showCaptions: true }}
+        calculateMetadata={calculatePart2Metadata}
       />
       <Composition
         id="VeeduMarketScanReel"

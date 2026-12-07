@@ -6,7 +6,7 @@
 # Run from video/: bash scripts/make-voiceover.sh   (needs python3, ffmpeg, network access to github.com)
 set -euo pipefail
 WORK="${TTS_WORK:-${TMPDIR:-/tmp}/veedu-tts}"; VOICE=en-gb-southern_english_female-low
-mkdir -p "$WORK/wav" public/voiceover
+mkdir -p "$WORK/wav" public/voiceover/part2
 if [ ! -f "$WORK/voice-$VOICE/$VOICE.onnx" ]; then
   curl -sSL -o "$WORK/voice-$VOICE.tar.gz" "https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-$VOICE.tar.gz"
   mkdir -p "$WORK/voice-$VOICE" && tar -xzf "$WORK/voice-$VOICE.tar.gz" -C "$WORK/voice-$VOICE"
@@ -15,17 +15,25 @@ fi
 npx tsx scripts/sync-vo.ts
 npx tsx -e '
 import { VO_MARKED } from "./src/vo.generated"; import { blocksOf, ttsText } from "./src/vo";
-console.log(JSON.stringify(Object.entries(VO_MARKED).map(([k, v]) => ({
-  key: k, file: "scene-" + k.replace(/\D/g, "").padStart(2, "0") + (k.endsWith("B") ? "b" : ""), blocks: blocksOf(v).map(ttsText) }))));' > "$WORK/vo.json"
+const only = process.env.ONLY ?? "";
+console.log(JSON.stringify(Object.entries(VO_MARKED).filter(([k]) => k.startsWith(only)).map(([k, v]) => ({
+  key: k, file: (k.startsWith("P2-") ? "part2/" : "") + "scene-" + k.replace(/^P2-/, "").replace(/\D/g, "").padStart(2, "0") + (k.endsWith("B") ? "b" : ""),
+  blocks: blocksOf(v).map(ttsText) }))));' > "$WORK/vo.json"
 "$WORK/venv/bin/python" - "$WORK" "$VOICE" <<'PY'
 import json, subprocess, sys, wave
 work, voice = sys.argv[1], sys.argv[2]
 GAP = 0.7
+import re, os
 timing = {}
+if os.path.exists("src/data/vo-timing.generated.ts"):
+    src = open("src/data/vo-timing.generated.ts").read()
+    m = re.search(r"= (\{.*\});", src, re.S)
+    if m and m.group(1).strip() != "{}":
+        timing = json.loads(m.group(1))
 for s in json.load(open(f"{work}/vo.json")):
     frames, rate, t, wins = [], None, 0.0, []
     for i, text in enumerate(s["blocks"]):
-        wav = f"{work}/wav/{s['file']}-{i}.wav"
+        wav = f"{work}/wav/{s['file'].replace('/', '-')}-{i}.wav"
         subprocess.run([f"{work}/venv/bin/piper", "-m", f"{work}/voice-{voice}/{voice}.onnx", "-f", wav,
                         "--sentence-silence", "0.25", "--length-scale", "1.05"], input=text.encode(), check=True, capture_output=True)
         with wave.open(wav) as w:
@@ -35,7 +43,7 @@ for s in json.load(open(f"{work}/vo.json")):
         d = len(data) / 2 / rate
         wins.append([round(t, 3), round(t + d, 3)]); t += d
         frames.append(data)
-    out = f"{work}/wav/{s['file']}.wav"
+    out = f"{work}/wav/{s['file'].replace('/', '-')}.wav"
     with wave.open(out, "wb") as w:
         w.setparams(params); w.writeframes(b"".join(frames))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5",

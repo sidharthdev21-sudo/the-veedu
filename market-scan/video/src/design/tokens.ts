@@ -125,6 +125,20 @@ export const STOPS = [
   { n: 6, name: "Ourselves", scenes: [15, 16] },
   { n: 7, name: "The way forward", scenes: [17, 18, 19] },
 ] as const;
+/** Part 2 (designing the solution): its own 5-stop route. */
+export const STOPS_P2 = [
+  { n: 1, name: "Findings → problems", scenes: [3] },
+  { n: 2, name: "Journeys", scenes: [4, 5, 6] },
+  { n: 3, name: "Features", scenes: [7] },
+  { n: 4, name: "Prioritise", scenes: [8, 9] },
+  { n: 5, name: "Design", scenes: [10, 11, 12, 13, 14] },
+] as const;
+export type Stop = { n: number; name: string; scenes: readonly number[] };
+/** Stop for a scene on any route: 0 = Departure, stops.length + 1 = Arrival. */
+export const stopOnRoute = (stops: readonly Stop[], scene: number) => {
+  const s = stops.find((x) => x.scenes.includes(scene));
+  return s ? s.n : scene < stops[0].scenes[0] ? 0 : stops.length + 1;
+};
 /** Route stop for a scene: 0 = Departure (scenes 1–3), 8 = Arrival (20–21). */
 export const stopOf = (scene: number) => {
   const s = STOPS.find((x) => (x.scenes as readonly number[]).includes(scene));

@@ -1,4 +1,5 @@
 import { HookVariant, marked, plain, voKey } from "./vo";
+import { VO_MARKED } from "./vo.generated";
 
 // Voiceover script: one entry per scene. This drives scene timing (when no audio
 // exists), the burned-in captions, voiceover/script.md and the .srt export.
@@ -66,3 +67,28 @@ export const REEL_SCRIPT: SceneScript[] = [
     vo: "We start in Ernakulam: Kochi, Fort Kochi, Cherai and the islands. Every home is checked in person." },
   { n: 7, key: "r-cta", title: "CTA", minSec: 6, vo: "The Veedu. Your home in Kerala." },
 ];
+
+// ---------------------------------------------------------------------------
+// Part 2: Designing the solution. Spoken words from voiceover/part2-script.md (keys P2-1..P2-16).
+// ---------------------------------------------------------------------------
+const P2_META: Omit<SceneScript, "vo">[] = [
+  { n: 1, key: "p2-hook", title: "Hook", minSec: 8 },
+  { n: 2, key: "p2-route", title: "The route", minSec: 10 },
+  { n: 3, key: "p2-problems", title: "Findings into problems", minSec: 14 },
+  { n: 4, key: "p2-sides", title: "Three sides", minSec: 12 },
+  { n: 5, key: "p2-guest", title: "Guest journey", minSec: 14 },
+  { n: 6, key: "p2-host", title: "Host journey", minSec: 12 },
+  { n: 7, key: "p2-features", title: "Fifteen features", minSec: 14 },
+  { n: 8, key: "p2-priority", title: "Impact vs effort", minSec: 14 },
+  { n: 9, key: "p2-releases", title: "Release plan", minSec: 16 },
+  { n: 10, key: "p2-explore", title: "Explore screen", minSec: 12 },
+  { n: 11, key: "p2-listing", title: "Listing screen", minSec: 10 },
+  { n: 12, key: "p2-booking", title: "Enquiry + held payment", minSec: 12 },
+  { n: 13, key: "p2-hostapp", title: "Host app", minSec: 12 },
+  { n: 14, key: "p2-verify", title: "Verification visit", minSec: 12 },
+  { n: 15, key: "p2-measure", title: "Measure and learn", minSec: 14 },
+  { n: 16, key: "p2-outro", title: "Outro", minSec: 9, tailSec: 2 },
+  { n: 17, key: "p2-credits", title: "Credits", minSec: 8 },
+];
+export const SCRIPT_P2: SceneScript[] = P2_META.map((m) =>
+  m.n <= 16 ? { ...m, voKey: `P2-${m.n}`, vo: plain(VO_MARKED[`P2-${m.n}`] ?? "") } : { ...m, voKey: "P2-none", vo: "" });

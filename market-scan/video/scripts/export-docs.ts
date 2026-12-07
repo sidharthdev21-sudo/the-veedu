@@ -2,7 +2,7 @@
 // script/timeline the video uses. Run: npx tsx scripts/export-docs.ts
 import fs from "fs";
 import path from "path";
-import { SCRIPT, wordCount } from "../src/script";
+import { SCRIPT, SCRIPT_P2, wordCount } from "../src/script";
 import { buildTimeline, totalFrames } from "../src/timeline";
 import { allVoCues as allCues } from "../src/vo";
 import { SOURCES } from "../src/scenes/s17-21";
@@ -48,6 +48,19 @@ const CHAPTERS: [number, string][] = [
 const startOf = (n: number) => timeline.filter((t) => t.n < n).reduce((a, t) => a + t.durationInFrames, 0) / FPS;
 const mmss = (sec: number) => `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, "0")}`;
 fs.writeFileSync(path.join(root, "out/chapters.txt"), CHAPTERS.map(([n, t]) => `${mmss(startOf(n))} ${t}`).join("\n") + "\n");
+
+// ---- Part 2: SRT + chapters ----
+const audio2: Record<number, number> = {};
+for (const s of SCRIPT_P2) {
+  const f = path.join(root, "public", "voiceover", "part2", `scene-${String(s.n).padStart(2, "0")}.mp3`);
+  if (fs.existsSync(f)) audio2[s.n] = await new Input({ formats: ALL_FORMATS, source: new FilePathSource(f) }).computeDuration();
+}
+const tl2 = buildTimeline(audio2, SCRIPT_P2);
+fs.writeFileSync(path.join(root, "out/veedu-solution-design.srt"), allCues(tl2).map((c, i) => `${i + 1}\n${ts(c.startFrame)} --> ${ts(c.endFrame)}\n${c.text}\n`).join("\n"));
+const CH2: [number, string][] = [[1, "Intro"], [3, "Stop 1: Findings into problems"], [4, "Stop 2: Users and journeys"], [7, "Stop 3: Features"],
+  [8, "Stop 4: Prioritise"], [10, "Stop 5: Design the first screens"], [15, "Measure and learn"], [17, "Credits"]];
+const start2 = (n: number) => tl2.filter((t) => t.n < n).reduce((a, t) => a + t.durationInFrames, 0) / FPS;
+fs.writeFileSync(path.join(root, "out/chapters-part2.txt"), CH2.map(([n, t]) => `${mmss(start2(n))} ${t}`).join("\n") + "\n");
 
 // ---- Sources ----
 let src = `# Sources\n\nShown on screen in Scene 21. Status of every number is in \`video/src/data/market.ts\`.\n\n`;

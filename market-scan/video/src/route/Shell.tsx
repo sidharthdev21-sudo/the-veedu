@@ -3,7 +3,7 @@
 // Every colour, size and timing comes from design/tokens.ts.
 import React, { createContext, useContext } from "react";
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
-import { color, type, zone, motion, STOPS, stopOf, grid } from "../design/tokens";
+import { color, type, zone, motion, STOPS, stopOnRoute, grid, Stop } from "../design/tokens";
 import { RouteMap, SoWhatBand, text, EASE } from "../design/components";
 import { VoCue, spokenAt } from "../vo";
 
@@ -13,6 +13,14 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 export type SceneCtx = { n: number; dur: number; lead: number; voEnd: number; cues: VoCue[]; blockStarts: number[] };
 export const Ctx = createContext<SceneCtx>({ n: 0, dur: 300, lead: 12, voEnd: 280, cues: [], blockStarts: [0] });
 export const useScene = () => useContext(Ctx);
+
+// ---------- which route (Part 1: 7 stops, Part 2: 5 stops) ----------
+export type RouteInfo = { stops: readonly Stop[]; last: number; soWhatLabel: string };
+export const RouteCtx = createContext<RouteInfo>({ stops: STOPS, last: 21, soWhatLabel: "So what for The Veedu:" });
+export const useRoute = () => {
+  const r = useContext(RouteCtx);
+  return { ...r, stopOf: (n: number) => stopOnRoute(r.stops, n), arrival: r.stops.length + 1 };
+};
 
 /** Frame at which a word is spoken (scene-relative); falls back to `fallback` (a frame). */
 export const useBeat = () => {
@@ -41,12 +49,6 @@ export const Wave: React.FC<{ tone?: "light" | "dark" }> = ({ tone = "light" }) 
   );
 };
 
-const LAST_SCENE = 21;
-const chapterOf = (n: number) => stopOf(n);
-const chapterName = (n: number) => {
-  const s = chapterOf(n);
-  return s === 0 ? "Departure" : s === 8 ? "Arrival" : `Stop ${s} · ${STOPS[s - 1].name}`;
-};
 
 /** Water wipe (design brief 6.7): a teal band with wavy edges and a boat on its leading edge sweeps
  *  left to right across a chapter change, half at the end of the old scene, half at the start of the new one. */
@@ -76,6 +78,13 @@ const WaterBand: React.FC<{ p: number; label: string }> = ({ p, label }) => {
 export const SceneFade: React.FC<{ children: React.ReactNode; bg: string }> = ({ children, bg }) => {
   const frame = useCurrentFrame();
   const { dur, n } = useScene();
+  const route = useRoute();
+  const chapterOf = route.stopOf;
+  const chapterName = (m: number) => {
+    const s = chapterOf(m);
+    return s === 0 ? "Departure" : s === route.arrival ? "Arrival" : `Stop ${s} · ${route.stops[s - 1].name}`;
+  };
+  const LAST_SCENE = route.last;
   const wipeIn = n > 1 && chapterOf(n) !== chapterOf(n - 1);
   const wipeOut = n < LAST_SCENE && chapterOf(n + 1) !== chapterOf(n);
   const OUT = 15;
@@ -95,7 +104,7 @@ export const SceneFade: React.FC<{ children: React.ReactNode; bg: string }> = ({
 // ---------- header ----------
 const fitH1 = (s: string) => (s.length > 30 ? type.h2 : type.h1);
 
-export const Header: React.FC<{ eyebrow: string; finding: string; why: string; at?: number }> = ({ eyebrow, finding, why, at = 0 }) => {
+export const Header: React.FC<{ eyebrow: string; finding: string; why: string; at?: number; whyLabel?: string }> = ({ eyebrow, finding, why, at = 0, whyLabel = "Why this framework:" }) => {
   const frame = useCurrentFrame();
   const o = (d: number) => interpolate(frame, [at + d, at + d + motion.enter.frames], [0, 1], { ...clamp, easing: EASE });
   const h1 = fitH1(finding);
@@ -104,7 +113,7 @@ export const Header: React.FC<{ eyebrow: string; finding: string; why: string; a
       <div style={text(type.eyebrow, { color: color.teal, opacity: o(0), whiteSpace: "nowrap" })}>{eyebrow}</div>
       <div style={text(h1, { color: color.ink, marginTop: h1 === type.h1 ? 12 : 18, whiteSpace: "nowrap", opacity: o(4), transform: `translateY(${(1 - o(4)) * motion.enter.rise}px)` })}>{finding}</div>
       <div style={text(type.table, { color: color.mistText, marginTop: h1 === type.h1 ? 10 : 16, whiteSpace: "nowrap", opacity: o(10) })}>
-        <span style={{ fontWeight: 700 }}>Why this framework: </span>{why}
+        <span style={{ fontWeight: 700 }}>{whyLabel} </span>{why}
       </div>
     </div>
   );
@@ -112,14 +121,15 @@ export const Header: React.FC<{ eyebrow: string; finding: string; why: string; a
 
 export const MiniRoute: React.FC<{ n: number }> = ({ n }) => {
   const frame = useCurrentFrame();
-  const cur = stopOf(n);
-  const prev = stopOf(n - 1);
+  const route = useRoute();
+  const cur = route.stopOf(n);
+  const prev = route.stopOf(n - 1);
   const glide = interpolate(frame, [6, 6 + motion.boatGlide], [0, 1], clamp);
   return (
     <div style={{ position: "absolute", left: 1920 - grid.margin - zone.miniRoute.w, top: zone.header.top }}>
-      <RouteMap variant="mini" current={cur} boatFrom={prev !== cur ? prev : cur} glide={glide} />
+      <RouteMap variant="mini" stops={route.stops} current={cur} boatFrom={prev !== cur ? prev : cur} glide={glide} />
       <div style={text(type.table, { color: color.mistText, textAlign: "right", marginTop: 2, fontWeight: 600, whiteSpace: "nowrap" })}>
-        {cur >= 1 && cur <= 7 ? `Stop ${cur} of 7 · ${STOPS[cur - 1].name}` : ""}
+        {cur >= 1 && cur < route.arrival ? `Stop ${cur} of ${route.stops.length} · ${route.stops[cur - 1].name}` : cur === 0 ? "Departure" : "Arrival"}
       </div>
     </div>
   );
@@ -134,22 +144,28 @@ export type FrameworkProps = {
   soWhatAt: number;
   /** Dense scenes (11, 12, 14): content runs to 864 and dims to 35% when the So-what band arrives. */
   dense?: boolean;
+  /** Label before `why` (Part 2 uses "Why this step:"). */
+  whyLabel?: string;
   children: React.ReactNode;
 };
 
-export const FrameworkScene: React.FC<FrameworkProps> = ({ framework, finding, why, soWhat, soWhatAt, dense, children }) => {
+export const FrameworkScene: React.FC<FrameworkProps> = ({ framework, finding, why, soWhat, soWhatAt: at0, dense, children, whyLabel }) => {
   const frame = useCurrentFrame();
-  const { n } = useScene();
-  const s = stopOf(n);
-  const eyebrow = `Stop ${s} of 7 · ${STOPS[s - 1].name} · ${framework}`;
+  const { n, dur } = useScene();
+  // the band must land while the scene is still on screen (≥ 2.5 s before the cut)
+  const soWhatAt = Math.min(at0, dur - 75);
+  const route = useRoute();
+  const s = route.stopOf(n);
+  const place = s >= 1 && s < route.arrival ? `Stop ${s} of ${route.stops.length} · ${route.stops[s - 1].name}` : s === 0 ? "Departure" : "Arrival";
+  const eyebrow = `${place} · ${framework}`;
   const dim = dense ? interpolate(frame, [soWhatAt - motion.emphasis, soWhatAt], [1, motion.dimTo], clamp) : 1;
   const bottom = dense ? zone.contentDense.bottom : zone.content.bottom;
   return (
     <SceneFade bg={color.cream}>
-      <Header eyebrow={eyebrow} finding={finding} why={why} />
+      <Header eyebrow={eyebrow} finding={finding} why={why} whyLabel={whyLabel} />
       <MiniRoute n={n} />
       <div style={{ position: "absolute", left: grid.margin, top: zone.content.top, width: 1728, height: bottom - zone.content.top, opacity: dim }}>{children}</div>
-      <SoWhatBand at={soWhatAt}>{soWhat}</SoWhatBand>
+      <SoWhatBand at={soWhatAt} label={route.soWhatLabel}>{soWhat}</SoWhatBand>
       <Wave />
     </SceneFade>
   );

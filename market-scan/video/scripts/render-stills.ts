@@ -22,7 +22,7 @@ const main = async () => {
     for (const x of fr.split(",")) jobs.push({ n: +n, frame: starts[+n - 1] + Math.round(+x * t[+n - 1].durationInFrames) });
   }
   for (const j of jobs) {
-    const output = `out/stills/${id === "VeeduMarketScanReel" ? "reel-" : ""}s${String(j.n).padStart(2, "0")}-f${j.frame}.png`;
+    const output = `out/stills/${id === "VeeduMarketScanReel" ? "reel-" : id === "VeeduSolutionDesign" ? "p2-" : ""}s${String(j.n).padStart(2, "0")}-f${j.frame}.png`;
     await renderStill({ composition, serveUrl, frame: j.frame, output, scale: +(process.env.SCALE ?? 0.5), browserExecutable, chromeMode, inputProps });
     console.log(output);
   }
