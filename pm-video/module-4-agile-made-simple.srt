@@ -1,0 +1,1051 @@
+1
+00:00:00,000 --> 00:00:06,267
+Welcome! In this video, we'll learn how teams plan and build products, in small, steady steps.
+
+2
+00:00:06,533 --> 00:00:10,200
+This way of working is called Agile. No background needed.
+
+3
+00:00:10,467 --> 00:00:12,867
+We'll keep everything simple.
+
+4
+00:00:13,133 --> 00:00:15,833
+We'll follow a few examples from the course.
+
+5
+00:00:16,100 --> 00:00:21,633
+HirePlus, a job app that connects people looking for work with companies who are hiring.
+
+6
+00:00:21,900 --> 00:00:28,533
+CityCare, an app where citizens report problems like broken streetlights, built for a city government.
+
+7
+00:00:28,800 --> 00:00:31,900
+QuickEats, an app for ordering lunch at an office.
+
+8
+00:00:32,167 --> 00:00:38,100
+And a food delivery app, where people browse for too long and then give up without ordering.
+
+9
+00:00:38,367 --> 00:00:39,833
+Here's our journey.
+
+10
+00:00:40,100 --> 00:00:52,300
+We'll start with project basics, choose a way of working, learn Agile and Scrum, plan the product, write the work clearly, run a sprint, and finally see it all in a tool called Jira.
+
+11
+00:00:52,567 --> 00:00:55,467
+Chapter one. Project basics.
+
+12
+00:00:55,733 --> 00:00:57,733
+First, what is a project?
+
+13
+00:00:58,000 --> 00:01:03,367
+A project has a clear start and end, and creates something new. Like planning a wedding.
+
+14
+00:01:03,633 --> 00:01:06,967
+Everyday work, called operations, goes on and on.
+
+15
+00:01:07,233 --> 00:01:10,700
+Like cooking meals in a restaurant kitchen every day.
+
+16
+00:01:10,967 --> 00:01:18,400
+Building the CityCare app is a project. Fixing complaints every day, after it launches, is operations.
+
+17
+00:01:18,667 --> 00:01:22,800
+Every project is held by three limits, called the triple constraint.
+
+18
+00:01:23,067 --> 00:01:25,100
+Scope, meaning what you build.
+
+19
+00:01:25,367 --> 00:01:27,700
+Time, meaning when it must be done.
+
+20
+00:01:27,967 --> 00:01:30,600
+And budget, meaning how much it costs.
+
+21
+00:01:30,867 --> 00:01:32,700
+Quality sits in the middle.
+
+22
+00:01:32,967 --> 00:01:42,600
+Change one, and the others must move. If a client adds five features but keeps the same deadline and budget, quality usually suffers.
+
+23
+00:01:42,867 --> 00:01:47,833
+Projects also sit inside bigger groups. Let's use Swiggy as an example.
+
+24
+00:01:48,100 --> 00:01:53,967
+A portfolio is a big strategic area of the company, like Swiggy's quick commerce business.
+
+25
+00:01:54,233 --> 00:01:59,500
+A program is a group of projects chasing one goal, like growing Instamart's reach.
+
+26
+00:01:59,767 --> 00:02:05,733
+And a project is one concrete piece of work, like a new ordering system for its warehouses.
+
+27
+00:02:06,000 --> 00:02:11,300
+Projects are about doing things right. Portfolios are about doing the right things.
+
+28
+00:02:11,567 --> 00:02:13,833
+People often mix up two jobs.
+
+29
+00:02:14,100 --> 00:02:18,800
+A project manager owns how and when. Is it on time, and on budget?
+
+30
+00:02:19,067 --> 00:02:25,200
+A product manager owns what and why. Are people using it, and does it grow the business?
+
+31
+00:02:25,467 --> 00:02:29,633
+Chapter two. The life of a project, and handling risk.
+
+32
+00:02:29,900 --> 00:02:32,600
+Every project moves through five stages.
+
+33
+00:02:32,867 --> 00:02:36,700
+Start. Agree why the project exists, and who's involved.
+
+34
+00:02:36,967 --> 00:02:41,733
+Plan. Break the work into smaller pieces, and set the schedule and budget.
+
+35
+00:02:42,000 --> 00:02:45,267
+This breakdown is called a work breakdown structure.
+
+36
+00:02:45,533 --> 00:02:47,467
+Do. Actually build it.
+
+37
+00:02:47,733 --> 00:02:53,133
+Check. Keep comparing progress against the agreed plan, and handle change requests.
+
+38
+00:02:53,400 --> 00:02:58,200
+Close. Hand it over, get sign-off, and write down lessons learned.
+
+39
+00:02:58,467 --> 00:03:03,067
+Here's CityCare's plan. It's a six-month contract, with a fixed price.
+
+40
+00:03:03,333 --> 00:03:11,000
+One month for design, three months of building, one month of testing, and one month to roll out across ten city zones.
+
+41
+00:03:11,267 --> 00:03:17,733
+Because the price is fixed, every extra feature the city asks for eats into the builder's profit.
+
+42
+00:03:18,000 --> 00:03:22,500
+A risk is something that might go wrong. There are four ways to handle one.
+
+43
+00:03:22,767 --> 00:03:26,033
+Avoid it, by changing the plan so it can't happen.
+
+44
+00:03:26,300 --> 00:03:30,833
+Transfer it to someone else. Insurance on your servers is a transfer.
+
+45
+00:03:31,100 --> 00:03:34,567
+Reduce it, making it less likely, or less painful.
+
+46
+00:03:34,833 --> 00:03:38,767
+Or accept it, and keep some money aside just in case.
+
+47
+00:03:39,033 --> 00:03:42,000
+Here's an important money lesson about quality.
+
+48
+00:03:42,267 --> 00:03:46,167
+Preventing mistakes, through training and good standards, is cheap.
+
+49
+00:03:46,433 --> 00:03:49,200
+Catching them through testing costs a bit more.
+
+50
+00:03:49,467 --> 00:03:54,200
+But fixing problems after customers find them is the most expensive of all.
+
+51
+00:03:54,467 --> 00:03:57,667
+You pay in money, and in reputation.
+
+52
+00:03:57,933 --> 00:04:01,067
+Chapter three. Choosing a way of working.
+
+53
+00:04:01,333 --> 00:04:03,133
+There are two main styles.
+
+54
+00:04:03,400 --> 00:04:08,000
+Waterfall goes one phase after another, like water flowing down steps.
+
+55
+00:04:08,267 --> 00:04:12,133
+Plan everything, build everything, then release it all at once.
+
+56
+00:04:12,400 --> 00:04:15,533
+Agile builds in small pieces, again and again.
+
+57
+00:04:15,800 --> 00:04:19,000
+You show each piece to users, learn, and adjust.
+
+58
+00:04:19,267 --> 00:04:23,533
+Think of cooking for a big dinner. Waterfall serves everything at the end.
+
+59
+00:04:23,800 --> 00:04:28,367
+Agile lets guests taste each dish and tell you to add more salt.
+
+60
+00:04:28,633 --> 00:04:33,000
+Agile is a mindset. To practise it, teams use a framework.
+
+61
+00:04:33,267 --> 00:04:37,767
+Scrum works in short, fixed rounds, usually two weeks, called sprints.
+
+62
+00:04:38,033 --> 00:04:44,700
+Kanban has no rounds. Work flows steadily, with a limit on how many things are in progress at once.
+
+63
+00:04:44,967 --> 00:04:47,333
+And hybrid mixes both.
+
+64
+00:04:47,600 --> 00:04:51,300
+So which one fits? It depends on how much is uncertain.
+
+65
+00:04:51,567 --> 00:04:57,867
+CityCare uses Waterfall, because the scope is clear and every stage needs government approval.
+
+66
+00:04:58,133 --> 00:05:03,767
+HirePlus uses Scrum, because priorities change, and users keep giving feedback.
+
+67
+00:05:04,033 --> 00:05:09,867
+A bank upgrade might be hybrid. Strict rules for compliance, and Agile for the new screens.
+
+68
+00:05:10,133 --> 00:05:15,667
+And an IT support team uses Kanban, because tickets keep coming in all day.
+
+69
+00:05:15,933 --> 00:05:19,000
+Chapter four. The Agile mindset.
+
+70
+00:05:19,267 --> 00:05:26,300
+In two thousand and one, a group of software builders wrote the Agile Manifesto. It has four values.
+
+71
+00:05:26,567 --> 00:05:30,633
+People and conversations matter more than processes and tools.
+
+72
+00:05:30,900 --> 00:05:34,300
+A working product matters more than long documents.
+
+73
+00:05:34,567 --> 00:05:38,700
+Working with customers matters more than arguing over contracts.
+
+74
+00:05:38,967 --> 00:05:42,833
+And responding to change matters more than sticking to a plan.
+
+75
+00:05:43,100 --> 00:05:48,067
+The things on the right still matter. The things on the left just matter more.
+
+76
+00:05:48,333 --> 00:05:52,800
+There are also twelve principles. Here they are in five simple groups.
+
+77
+00:05:53,067 --> 00:05:55,000
+Deliver early and often.
+
+78
+00:05:55,267 --> 00:05:57,500
+Welcome change, even late.
+
+79
+00:05:57,767 --> 00:06:00,333
+Trust people, and work at a steady pace.
+
+80
+00:06:00,600 --> 00:06:05,000
+Keep it simple. Agile calls this maximising the work not done.
+
+81
+00:06:05,267 --> 00:06:08,200
+And regularly stop, reflect, and improve.
+
+82
+00:06:08,467 --> 00:06:13,700
+Progress is measured by working software, not by documents or slides.
+
+83
+00:06:13,967 --> 00:06:16,467
+HirePlus puts this into practice.
+
+84
+00:06:16,733 --> 00:06:22,100
+It releases a basic candidate profile first, instead of waiting for the whole app.
+
+85
+00:06:22,367 --> 00:06:26,533
+It skips fancy analytics in the first version. That's simplicity.
+
+86
+00:06:26,800 --> 00:06:31,300
+And when the team said daily meetings were too long, it cut them to ten minutes.
+
+87
+00:06:31,567 --> 00:06:34,133
+That's reflecting and improving.
+
+88
+00:06:34,400 --> 00:06:39,700
+Chapter five. How Scrum works. It's the most popular Agile framework.
+
+89
+00:06:39,967 --> 00:06:41,733
+Scrum has three roles.
+
+90
+00:06:42,000 --> 00:06:45,067
+The product owner asks, are we building the right thing?
+
+91
+00:06:45,333 --> 00:06:48,867
+They own the to-do list and decide what's most important.
+
+92
+00:06:49,133 --> 00:06:52,300
+The scrum master asks, are we working the right way?
+
+93
+00:06:52,567 --> 00:06:56,200
+They're like a coach, removing anything that blocks the team.
+
+94
+00:06:56,467 --> 00:07:01,667
+The developers ask, how do we build it? They organise themselves and do the work.
+
+95
+00:07:01,933 --> 00:07:09,733
+Think of a cricket team. The product owner picks the strategy, the coach keeps the team in shape, and the players play.
+
+96
+00:07:10,000 --> 00:07:13,133
+Scrum has three main things, called artifacts.
+
+97
+00:07:13,400 --> 00:07:18,600
+The product backlog is the full to-do list for the product, most important first.
+
+98
+00:07:18,867 --> 00:07:24,000
+The sprint backlog is the small part we'll do in this sprint, with a goal that says why.
+
+99
+00:07:24,267 --> 00:07:27,700
+And the increment is the usable piece finished at the end.
+
+100
+00:07:27,967 --> 00:07:31,400
+It only counts if it meets the team's definition of done.
+
+101
+00:07:31,667 --> 00:07:35,033
+For example, built, tested, and reviewed.
+
+102
+00:07:35,300 --> 00:07:37,233
+And Scrum has five events.
+
+103
+00:07:37,500 --> 00:07:41,433
+The sprint itself is a fixed round of work, usually two weeks.
+
+104
+00:07:41,700 --> 00:07:45,533
+It starts with sprint planning, where the team chooses what to build.
+
+105
+00:07:45,800 --> 00:07:51,133
+Every day there's a fifteen minute daily scrum, to check progress and spot problems.
+
+106
+00:07:51,400 --> 00:07:55,533
+At the end, the sprint review shows the finished work to stakeholders.
+
+107
+00:07:55,800 --> 00:08:02,667
+Then the retrospective, where the team asks, how can we work better next time? And the cycle repeats.
+
+108
+00:08:02,933 --> 00:08:05,400
+Take QuickEats, the office lunch app.
+
+109
+00:08:05,667 --> 00:08:11,133
+Its goal is to let people order lunch in under three minutes, and cut ordering time in half.
+
+110
+00:08:11,400 --> 00:08:19,333
+The team starts small, with five restaurants and one delivery partner, and releases something usable every two weeks.
+
+111
+00:08:19,600 --> 00:08:23,800
+Chapter six. From a big dream, to a step-by-step plan.
+
+112
+00:08:24,067 --> 00:08:27,600
+There's a chain that connects the big dream to daily work.
+
+113
+00:08:27,867 --> 00:08:33,900
+The vision is why. For HirePlus: connect great candidates with recruiters, efficiently.
+
+114
+00:08:34,167 --> 00:08:38,333
+The strategy is how. Who we serve, and how we'll measure success.
+
+115
+00:08:38,600 --> 00:08:41,233
+The roadmap is when, and in what order.
+
+116
+00:08:41,500 --> 00:08:44,133
+The backlog is exactly what to build.
+
+117
+00:08:44,400 --> 00:08:47,100
+And the sprint is where it gets built.
+
+118
+00:08:47,367 --> 00:08:49,767
+A roadmap can take different shapes.
+
+119
+00:08:50,033 --> 00:08:54,600
+Now, next, later has no dates. Just what we're doing now, next, and later.
+
+120
+00:08:54,867 --> 00:08:56,900
+Great when things change fast.
+
+121
+00:08:57,167 --> 00:09:02,267
+A timeline has real dates. Useful when you've made promises to customers.
+
+122
+00:09:02,533 --> 00:09:06,833
+And a goal-based roadmap ties each quarter to a result.
+
+123
+00:09:07,100 --> 00:09:09,800
+Here's HirePlus's goal-based roadmap.
+
+124
+00:09:10,067 --> 00:09:16,333
+In quarter one, improve the candidate experience, so forty percent more people finish signing up.
+
+125
+00:09:16,600 --> 00:09:20,767
+In quarter two, help recruiters be fifty percent more productive.
+
+126
+00:09:21,033 --> 00:09:24,667
+In quarter three, get thirty percent more people coming back.
+
+127
+00:09:24,933 --> 00:09:28,567
+And in quarter four, add insights and expand.
+
+128
+00:09:28,833 --> 00:09:30,133
+A few tips.
+
+129
+00:09:30,400 --> 00:09:37,300
+Do start from results, not features. Link every item to a number, leave some buffer, and keep it updated.
+
+130
+00:09:37,567 --> 00:09:43,967
+Don't promise exact dates months ahead, don't try to include everything, and don't make it alone.
+
+131
+00:09:44,233 --> 00:09:50,100
+Chapter seven. Deciding what comes first. You'll always have more ideas than time.
+
+132
+00:09:50,367 --> 00:09:52,900
+The simplest tool is called MoSCoW.
+
+133
+00:09:53,167 --> 00:09:56,567
+Must have. Without these, the product doesn't work.
+
+134
+00:09:56,833 --> 00:09:59,700
+Should have. Important, but can wait a little.
+
+135
+00:09:59,967 --> 00:10:01,900
+Could have. Nice extras.
+
+136
+00:10:02,167 --> 00:10:04,733
+And won't have, at least not this time.
+
+137
+00:10:05,000 --> 00:10:11,467
+Your must haves become your first version, called the M V P, or minimum viable product.
+
+138
+00:10:11,733 --> 00:10:14,433
+Another tool compares value with effort.
+
+139
+00:10:14,700 --> 00:10:18,033
+High value and easy? Quick wins. Do these first.
+
+140
+00:10:18,300 --> 00:10:22,100
+High value but hard? Big bets. Plan them carefully.
+
+141
+00:10:22,367 --> 00:10:25,967
+Low value and easy? Fill-ins, if there's spare time.
+
+142
+00:10:26,233 --> 00:10:29,333
+Low value and hard? Avoid them.
+
+143
+00:10:29,600 --> 00:10:33,900
+When you have real data, use RICE. It gives each idea a score.
+
+144
+00:10:34,167 --> 00:10:38,667
+Reach is how many people it affects. Impact is how much it helps them.
+
+145
+00:10:38,933 --> 00:10:42,867
+Confidence is how sure you are. Divide all that by effort.
+
+146
+00:10:43,133 --> 00:10:53,700
+For HirePlus's A.I. resume reader: five hundred users a month, times an impact of two, times eighty percent confidence, divided by three months of work.
+
+147
+00:10:53,967 --> 00:10:57,100
+That's a score of about two hundred and sixty seven.
+
+148
+00:10:57,367 --> 00:11:01,933
+Score every idea the same way, and the highest one goes first.
+
+149
+00:11:02,200 --> 00:11:04,267
+Two more tools you may hear about.
+
+150
+00:11:04,533 --> 00:11:11,200
+Kano sorts features into basics people expect, features they compare, and delightful surprises.
+
+151
+00:11:11,467 --> 00:11:18,433
+And W.S.J.F. asks, how much does it cost us to wait, compared with how big the job is?
+
+152
+00:11:18,700 --> 00:11:22,733
+Whatever tool you use, always check with real users.
+
+153
+00:11:23,000 --> 00:11:27,233
+Chapter eight. Turning plans into clear pieces of work.
+
+154
+00:11:27,500 --> 00:11:33,033
+Work is broken down from big to small, like chapters, pages, and sentences.
+
+155
+00:11:33,300 --> 00:11:35,633
+A theme is a goal from the roadmap.
+
+156
+00:11:35,900 --> 00:11:40,700
+An epic is a big chunk of work. For HirePlus, candidate onboarding.
+
+157
+00:11:40,967 --> 00:11:46,367
+A feature is one ability, like registering with your email and a one-time code.
+
+158
+00:11:46,633 --> 00:11:52,033
+A user story describes what one user wants, small enough to finish in one sprint.
+
+159
+00:11:52,300 --> 00:11:58,433
+And tasks are the actual jobs. Design the screen, build the connection, write the tests.
+
+160
+00:11:58,700 --> 00:12:01,600
+A user story follows a simple template.
+
+161
+00:12:01,867 --> 00:12:03,867
+As a certain type of user,
+
+162
+00:12:04,133 --> 00:12:05,600
+I want something,
+
+163
+00:12:05,867 --> 00:12:07,800
+so that I get some benefit.
+
+164
+00:12:08,067 --> 00:12:13,500
+The so that part is the most important. It explains why the work matters.
+
+165
+00:12:13,767 --> 00:12:16,533
+A good story passes a check called INVEST.
+
+166
+00:12:16,800 --> 00:12:19,867
+Independent. It can be delivered on its own.
+
+167
+00:12:20,133 --> 00:12:23,667
+Negotiable. The details are open to discussion.
+
+168
+00:12:23,933 --> 00:12:27,000
+Valuable. It helps a user or the business.
+
+169
+00:12:27,267 --> 00:12:29,667
+Estimable. The team can size it.
+
+170
+00:12:29,933 --> 00:12:33,467
+Small. It fits within one sprint. If not, split it.
+
+171
+00:12:33,733 --> 00:12:37,033
+Testable. You can clearly check that it's done.
+
+172
+00:12:37,300 --> 00:12:44,400
+Every story also needs acceptance criteria. These are clear rules that say, this is what done looks like.
+
+173
+00:12:44,667 --> 00:12:47,967
+The email field only accepts valid emails.
+
+174
+00:12:48,233 --> 00:12:51,200
+Pressing register sends a one-time code.
+
+175
+00:12:51,467 --> 00:12:54,667
+And if the email is already used, show an error.
+
+176
+00:12:54,933 --> 00:12:57,900
+Always include what happens when things go wrong.
+
+177
+00:12:58,167 --> 00:13:01,333
+Don't write vague rules like, it should be user friendly.
+
+178
+00:13:01,600 --> 00:13:03,967
+A tester can't check that.
+
+179
+00:13:04,233 --> 00:13:07,800
+The product owner owns the backlog, but everyone helps.
+
+180
+00:13:08,067 --> 00:13:16,467
+Engineers size and split stories, designers sketch the screens, testers write the checks, and security adds safety needs.
+
+181
+00:13:16,733 --> 00:13:21,967
+The backlog is reviewed and cleaned up regularly, before every sprint planning.
+
+182
+00:13:22,233 --> 00:13:26,367
+Chapter nine. Estimating how big a piece of work is.
+
+183
+00:13:26,633 --> 00:13:28,633
+There are two kinds of estimates.
+
+184
+00:13:28,900 --> 00:13:35,433
+The product manager gives a rough size, low, medium, or high, just to decide what comes first.
+
+185
+00:13:35,700 --> 00:13:39,500
+The engineers give the detailed size, because they do the work.
+
+186
+00:13:39,767 --> 00:13:42,533
+Never assign story points for them.
+
+187
+00:13:42,800 --> 00:13:44,833
+How can you tell a job is big?
+
+188
+00:13:45,100 --> 00:13:55,267
+It creates a brand new flow, connects to outside apps like payments, touches money or identity, needs several teams, or is risky and hard to undo.
+
+189
+00:13:55,533 --> 00:13:58,767
+Saved payment cards, for example, would be high effort.
+
+190
+00:13:59,033 --> 00:14:04,533
+But a small screen change, using data you already have, is usually low.
+
+191
+00:14:04,800 --> 00:14:07,900
+Engineers use story points. They're not hours.
+
+192
+00:14:08,167 --> 00:14:12,567
+They mix how complex, how much work, and how uncertain something is.
+
+193
+00:14:12,833 --> 00:14:17,433
+Teams use the numbers one, two, three, five, eight, thirteen, and so on.
+
+194
+00:14:17,700 --> 00:14:22,200
+The gaps get bigger, because the bigger a job is, the less sure you can be.
+
+195
+00:14:22,467 --> 00:14:29,167
+Like guessing distances. You can tell one metre from two metres, but not ninety from ninety one.
+
+196
+00:14:29,433 --> 00:14:32,533
+To agree on points, teams play planning poker.
+
+197
+00:14:32,800 --> 00:14:35,800
+Everyone secretly picks a card with a number.
+
+198
+00:14:36,067 --> 00:14:41,300
+Then everyone shows their card at the same time, so nobody just copies the boss.
+
+199
+00:14:41,567 --> 00:14:45,600
+The people with the highest and lowest cards explain their thinking.
+
+200
+00:14:45,867 --> 00:14:49,600
+Then the team votes again, until everyone is close.
+
+201
+00:14:49,867 --> 00:14:52,667
+Chapter ten. Planning a sprint.
+
+202
+00:14:52,933 --> 00:14:55,500
+Sprint planning answers three questions.
+
+203
+00:14:55,767 --> 00:14:59,533
+Why is this sprint valuable? That becomes the sprint goal.
+
+204
+00:14:59,800 --> 00:15:04,033
+What can we get done? The team picks stories from the top of the backlog.
+
+205
+00:15:04,300 --> 00:15:08,167
+How will we do it? The developers break stories into tasks.
+
+206
+00:15:08,433 --> 00:15:12,500
+For a two-week sprint, this meeting takes about four hours.
+
+207
+00:15:12,767 --> 00:15:14,700
+Two numbers help you plan.
+
+208
+00:15:14,967 --> 00:15:22,733
+Capacity is the time available. Four people, times ten days, times about six useful hours a day, minus leave.
+
+209
+00:15:23,000 --> 00:15:27,533
+If one person takes two days off, that's two hundred and twenty eight hours.
+
+210
+00:15:27,800 --> 00:15:30,900
+Velocity is how much the team usually finishes.
+
+211
+00:15:31,167 --> 00:15:38,067
+If the last three sprints finished twenty four, twenty eight, and twenty six points, the average is twenty six.
+
+212
+00:15:38,333 --> 00:15:42,900
+So plan for around twenty six points. Never plan for one hundred percent.
+
+213
+00:15:43,167 --> 00:15:45,867
+Leave some room for surprises.
+
+214
+00:15:46,133 --> 00:15:49,867
+The sprint goal should describe a result, not a list of tasks.
+
+215
+00:15:50,133 --> 00:15:53,400
+A weak goal: build the code feature and fix bugs.
+
+216
+00:15:53,667 --> 00:15:58,333
+A strong goal: new candidates can register and log in within two minutes.
+
+217
+00:15:58,600 --> 00:16:02,267
+That helps the team make good choices during the sprint.
+
+218
+00:16:02,533 --> 00:16:05,533
+Two simple checklists keep everyone honest.
+
+219
+00:16:05,800 --> 00:16:09,967
+The definition of ready says when a story is OK to start.
+
+220
+00:16:10,233 --> 00:16:14,000
+And the definition of done says when it's truly finished.
+
+221
+00:16:14,267 --> 00:16:18,800
+Chapter eleven. Running the sprint, reviewing it, and improving.
+
+222
+00:16:19,067 --> 00:16:21,700
+Every day, the team meets for fifteen minutes.
+
+223
+00:16:21,967 --> 00:16:24,500
+Each person answers three questions.
+
+224
+00:16:24,767 --> 00:16:29,367
+What did I finish? What am I working on now? And is anything blocking me?
+
+225
+00:16:29,633 --> 00:16:34,533
+It's not a status report for the boss. It's the team helping itself.
+
+226
+00:16:34,800 --> 00:16:38,333
+Work moves across a board, like sticky notes on a wall.
+
+227
+00:16:38,600 --> 00:16:45,333
+From to do, to in progress, to code review, where another engineer checks it, and finally to done.
+
+228
+00:16:45,600 --> 00:16:49,167
+A burndown chart shows how much work is left, day by day.
+
+229
+00:16:49,433 --> 00:16:51,567
+It should go down towards zero.
+
+230
+00:16:51,833 --> 00:16:54,167
+A steady downward slope is ideal.
+
+231
+00:16:54,433 --> 00:16:59,000
+A flat line for a few days is a warning. Something is probably blocked.
+
+232
+00:16:59,267 --> 00:17:03,267
+A sudden drop means a big piece of work just finished.
+
+233
+00:17:03,533 --> 00:17:06,333
+At the end of the sprint, there are two meetings.
+
+234
+00:17:06,600 --> 00:17:12,733
+The sprint review is about the product. Show the finished work to stakeholders, and gather feedback.
+
+235
+00:17:13,000 --> 00:17:17,100
+The retrospective is about how the team worked. It's team only.
+
+236
+00:17:17,367 --> 00:17:20,567
+What went well, what didn't, and one thing to change.
+
+237
+00:17:20,833 --> 00:17:25,400
+Anything unfinished goes back to the backlog, to be prioritised again.
+
+238
+00:17:25,667 --> 00:17:28,000
+You never stretch the sprint.
+
+239
+00:17:28,267 --> 00:17:35,000
+In HirePlus's first sprint, resume upload slipped, because the team was waiting on another piece of work.
+
+240
+00:17:35,267 --> 00:17:41,267
+So in the retro, they agreed: from now on, list these dependencies before a sprint starts.
+
+241
+00:17:41,533 --> 00:17:53,233
+In another course example, a food startup that adopted daily check-ins, two-week sprints, and a strict definition of done, cut its bugs by forty percent in three sprints.
+
+242
+00:17:53,500 --> 00:17:57,100
+Chapter twelve. Putting it all together in Jira.
+
+243
+00:17:57,367 --> 00:18:04,767
+Jira is a popular online tool where teams keep their backlog, plan sprints, and move work across a board.
+
+244
+00:18:05,033 --> 00:18:08,333
+Remember the course tip: process first, tool second.
+
+245
+00:18:08,600 --> 00:18:11,833
+Jira only helps if you understand Scrum.
+
+246
+00:18:12,100 --> 00:18:14,567
+Here's how the course sets up HirePlus.
+
+247
+00:18:14,833 --> 00:18:16,833
+Sign up for a free account.
+
+248
+00:18:17,100 --> 00:18:21,333
+Create a space using the Scrum template. Call it HirePlus Demo.
+
+249
+00:18:21,600 --> 00:18:24,900
+Set up the statuses, and add a code review step.
+
+250
+00:18:25,167 --> 00:18:30,533
+Create three epics: recruiter login, applicant login, and applicant profile.
+
+251
+00:18:30,800 --> 00:18:36,400
+Then add stories, each with acceptance criteria, and link them to their epic.
+
+252
+00:18:36,667 --> 00:18:38,267
+Now run the sprint.
+
+253
+00:18:38,533 --> 00:18:42,900
+Create a sprint, and drag stories into it, within the team's velocity.
+
+254
+00:18:43,167 --> 00:18:48,433
+Start it with a clear goal: recruiters and applicants can create accounts and log in.
+
+255
+00:18:48,700 --> 00:18:51,233
+Move cards across the board every day.
+
+256
+00:18:51,500 --> 00:18:53,767
+Keep an eye on the burndown chart.
+
+257
+00:18:54,033 --> 00:18:58,567
+Finally, complete the sprint, hold a retro, and plan sprint two.
+
+258
+00:18:58,833 --> 00:19:00,167
+Let's recap.
+
+259
+00:19:00,433 --> 00:19:03,867
+A project has limits. Pick the right way of working.
+
+260
+00:19:04,133 --> 00:19:07,567
+Agile builds in small steps, and Scrum gives it a rhythm.
+
+261
+00:19:07,833 --> 00:19:20,167
+A roadmap orders the work, prioritising decides what comes first, user stories make it clear, estimates make it realistic, and sprints get it done, a little better each time.
+
+262
+00:19:20,433 --> 00:19:25,733
+That's Agile, made simple. Small steps, real feedback, and always improving.
+
+263
+00:19:26,000 --> 00:19:28,067
+Thanks for watching!
