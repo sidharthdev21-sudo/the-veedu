@@ -46,6 +46,13 @@ export const Wordmark: React.FC<{ scale?: number; draw?: number }> = ({ scale = 
   </div>
 );
 
+/** Wrap every "The Veedu" in a string in terracotta. */
+export const veeduify = (text: React.ReactNode, weight = 700): React.ReactNode => {
+  if (typeof text !== "string" || !text.includes("The Veedu")) return text;
+  const parts = text.split("The Veedu");
+  return parts.flatMap((p, i) => (i === 0 ? [p] : [<span key={i} style={{ color: C.terracotta, fontWeight: weight }}>The Veedu</span>, p]));
+};
+
 /** Inline "The Veedu" text — always terracotta. */
 export const Veedu: React.FC<{ weight?: number }> = ({ weight = 700 }) => (
   <span style={{ color: C.terracotta, fontWeight: weight }}>The Veedu</span>
@@ -162,10 +169,10 @@ export const FrameworkHeader: React.FC<{ title: string; why?: string; kicker?: s
           {kicker.toUpperCase()}
         </div>
       ) : null}
-      <div style={{ fontFamily: serif, fontWeight: 600, fontSize: T.heading, color: C.ink, lineHeight: 1.08, ...reveal(frame, 2, 18) }}>{title}</div>
+      <div style={{ fontFamily: serif, fontWeight: 600, fontSize: T.heading, color: C.ink, lineHeight: 1.08, ...reveal(frame, 2, 18) }}>{veeduify(title)}</div>
       {why ? (
         <div style={{ fontFamily: sans, fontSize: T.body, color: MUTED, marginTop: 6, ...reveal(frame, 8, 18) }}>
-          <span style={{ color: C.teal, fontWeight: 700 }}>Why: </span>{why}
+          <span style={{ color: C.teal, fontWeight: 700 }}>Why: </span>{veeduify(why)}
         </div>
       ) : null}
     </div>
@@ -187,7 +194,7 @@ export const SoWhatBand: React.FC<{ text: React.ReactNode; at: number }> = ({ te
       opacity: p, translate: `${(1 - p) * -30}px 0px`,
     }}>
       <span style={{ fontWeight: 800, color: C.terracotta }}>So what for The Veedu: </span>
-      {text}
+      {veeduify(text)}
     </div>
   );
 };

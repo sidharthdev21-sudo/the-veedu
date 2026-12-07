@@ -49,10 +49,10 @@ export type MapPoint = { label: string; x: number; y: number; r: number; kind: "
 
 export const TwoByTwoMap: React.FC<{
   width: number; height: number; points: MapPoint[]; xAxis: [string, string]; yAxis: [string, string];
-  start: number; stagger?: number; glowAt?: number; glowLabel?: string;
-}> = ({ width, height, points, xAxis, yAxis, start, stagger = 8, glowAt, glowLabel }) => {
+  start: number; stagger?: number; glowAt?: number; glowLabel?: string; glowRect?: [number, number, number, number]; // x0,y0,x1,y1 in 0–10
+}> = ({ width, height, points, xAxis, yAxis, start, stagger = 8, glowAt, glowLabel, glowRect = [5, 5, 10, 10] }) => {
   const frame = useCurrentFrame();
-  const padL = 70, padB = 56, padT = 10, padR = 10;
+  const padL = 10, padB = 56, padT = 10, padR = 10;
   const pw = width - padL - padR, ph = height - padT - padB;
   const X = (v: number) => padL + (v / 10) * pw;
   const Y = (v: number) => padT + ph - (v / 10) * ph;
@@ -62,10 +62,10 @@ export const TwoByTwoMap: React.FC<{
   return (
     <svg width={width} height={height} style={{ overflow: "visible", fontFamily: sans }}>
       {/* whitespace quadrant */}
-      <rect x={X(5)} y={Y(10)} width={pw / 2} height={ph / 2} rx={18}
-        fill={alpha(C.gold, 0.2 * glow)} stroke={alpha(C.gold, 0.9 * glow)} strokeWidth={3} strokeDasharray="10 8" />
+      <rect x={X(glowRect[0])} y={Y(glowRect[3])} width={X(glowRect[2]) - X(glowRect[0])} height={Y(glowRect[1]) - Y(glowRect[3])} rx={18}
+        fill={alpha(C.gold, 0.24 * glow)} stroke={alpha(C.gold, 0.95 * glow)} strokeWidth={3} strokeDasharray="10 8" />
       {glowLabel ? (
-        <text x={X(5) + 20} y={Y(10) + 42} fontSize={T.small} fontWeight={800} fill={C.ink} opacity={glow}>{glowLabel}</text>
+        <text x={X(glowRect[0]) - 16} y={(Y(glowRect[3]) + Y(glowRect[1])) / 2 + 10} textAnchor="end" fontSize={T.small} fontWeight={800} fill={C.ink} opacity={glow}>{glowLabel}</text>
       ) : null}
       {/* axes */}
       <g opacity={axisP} stroke={C.mist} strokeWidth={2}>
@@ -76,8 +76,8 @@ export const TwoByTwoMap: React.FC<{
       <g opacity={axisP} fontSize={T.small} fill={MUTED} fontWeight={600}>
         <text x={X(0)} y={height - 10}>← {xAxis[0]}</text>
         <text x={X(10)} y={height - 10} textAnchor="end">{xAxis[1]} →</text>
-        <text transform={`translate(${padL - 22} ${Y(0)}) rotate(-90)`}>← {yAxis[0]}</text>
-        <text transform={`translate(${padL - 22} ${Y(10)}) rotate(-90)`} textAnchor="end">{yAxis[1]} →</text>
+        <text x={X(0) + 16} y={Y(0) - 16}>↓ {yAxis[0]}</text>
+        <text x={X(0) + 16} y={Y(10) + 38}>↑ {yAxis[1]}</text>
       </g>
       {points.map((p, i) => {
         const at = p.kind === "veedu" ? (glowAt ?? start) + 20 : start + i * stagger;

@@ -98,3 +98,22 @@ export const SCRIPT: SceneScript[] = [
 ];
 
 export const wordCount = (s: string) => (s.trim() ? s.trim().split(/\s+/).length : 0);
+
+// ---------------------------------------------------------------------------
+// Reel cut (9:16, 60–90 s). Same numbers, shorter lines.
+// ---------------------------------------------------------------------------
+export const REEL_SCRIPT: SceneScript[] = [
+  { n: 1, key: "r-hook", title: "Hook", minSec: 8,
+    vo: "Twenty-five point nine million visits to Kerala last year. A record. Yet verified homestays are hard to find." },
+  { n: 2, key: "r-pulse", title: "Market pulse", minSec: 12, ring: "Market",
+    vo: "Demand is growing: twenty-five million domestic visits, and eight hundred thousand from abroad. Ernakulam, home to Kochi, is the gateway." },
+  { n: 3, key: "r-sizing", title: "TAM / SAM / SOM", minSec: 14, ring: "Market",
+    vo: "Kerala homestays are a five hundred and fifty to seven hundred crore market. Year one is small: two point four crore in bookings. So we win one cluster first." },
+  { n: 4, key: "r-map", title: "Positioning map", minSec: 12, ring: "Competitors",
+    vo: "Map the players, and one corner is empty: Kerala-only, authentic and bookable." },
+  { n: 5, key: "r-canvas", title: "Strategy canvas", minSec: 12, ring: "Competitors",
+    vo: "The Veedu gives up breadth to win on trust, Kerala curation, local experiences and real help for hosts." },
+  { n: 6, key: "r-beach", title: "Beachhead", minSec: 11, ring: "So what",
+    vo: "We start in Ernakulam: Kochi, Fort Kochi, Cherai and the islands. Every home is checked in person." },
+  { n: 7, key: "r-cta", title: "CTA", minSec: 6, vo: "The Veedu. Your home in Kerala." },
+];

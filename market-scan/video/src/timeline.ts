@@ -2,7 +2,7 @@
 // Rule (brief §5): duration = VO words ÷ 2.5 words/s + 1.5 s, never below the scene minimum.
 // When public/voiceover/scene-NN.mp3 exists, the audio length wins (see Root.tsx calculateMetadata).
 import { FPS } from "./theme";
-import { SCRIPT, wordCount } from "./script";
+import { SCRIPT, SceneScript, wordCount } from "./script";
 
 export const WORDS_PER_SEC = 2.5;
 export const VO_LEAD_IN = 12; // frames before the VO starts in each scene
@@ -14,8 +14,8 @@ export const sceneFramesFromWords = (vo: string, minSec: number) =>
   Math.ceil(Math.max(minSec, wordCount(vo) / WORDS_PER_SEC + 1.5) * FPS);
 
 // audio: optional map of scene number → audio duration in seconds
-export const buildTimeline = (audio: Record<number, number> = {}): SceneTiming[] =>
-  SCRIPT.map((s) => {
+export const buildTimeline = (audio: Record<number, number> = {}, script: SceneScript[] = SCRIPT): SceneTiming[] =>
+  script.map((s) => {
     const a = audio[s.n];
     if (a) {
       const voFrames = Math.ceil(a * FPS);

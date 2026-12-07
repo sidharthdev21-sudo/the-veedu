@@ -1,6 +1,6 @@
 // Caption cues built from the VO script: sentence by sentence, long sentences split
 // into one-line chunks, timed by word count across each scene's VO window.
-import { SCRIPT, wordCount } from "./script";
+import { SCRIPT, SceneScript, wordCount } from "./script";
 import { SceneTiming, VO_LEAD_IN } from "./timeline";
 
 export type Cue = { text: string; startFrame: number; endFrame: number };
@@ -52,11 +52,11 @@ export const sceneCues = (vo: string, voFrames: number): Cue[] => {
 };
 
 /** All cues in absolute frames across the full timeline. */
-export const allCues = (timeline: SceneTiming[]): Cue[] => {
+export const allCues = (timeline: SceneTiming[], script: SceneScript[] = SCRIPT): Cue[] => {
   let offset = 0;
   const out: Cue[] = [];
   timeline.forEach((t, i) => {
-    sceneCues(SCRIPT[i].vo, t.voFrames).forEach((c) =>
+    sceneCues(script[i].vo, t.voFrames).forEach((c) =>
       out.push({ text: c.text, startFrame: c.startFrame + offset, endFrame: c.endFrame + offset }),
     );
     offset += t.durationInFrames;

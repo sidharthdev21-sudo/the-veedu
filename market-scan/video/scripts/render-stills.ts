@@ -4,9 +4,11 @@ import path from "path";
 import { bundle } from "@remotion/bundler";
 import { renderStill, selectComposition } from "@remotion/renderer";
 import { buildTimeline } from "../src/timeline";
+import { REEL_SCRIPT } from "../src/script";
 
 const main = async () => {
-  const t = buildTimeline();
+  const id = process.env.COMP ?? "VeeduMarketScan";
+  const t = id === "VeeduMarketScanReel" ? buildTimeline({}, REEL_SCRIPT) : buildTimeline();
   let acc = 0;
   const starts = t.map((s) => { const a = acc; acc += s.durationInFrames; return a; });
   const jobs: { n: number; frame: number }[] = [];
@@ -17,10 +19,9 @@ const main = async () => {
   const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
   const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE ?? null;
   const chromeMode = browserExecutable ? "chrome-for-testing" : "headless-shell";
-  const id = process.env.COMP ?? "VeeduMarketScan";
   const composition = await selectComposition({ serveUrl, id, inputProps: { showCaptions: true }, browserExecutable, chromeMode });
   for (const j of jobs) {
-    const output = `out/stills/s${String(j.n).padStart(2, "0")}-f${j.frame}.png`;
+    const output = `out/stills/${id === "VeeduMarketScanReel" ? "reel-" : ""}s${String(j.n).padStart(2, "0")}-f${j.frame}.png`;
     await renderStill({ composition, serveUrl, frame: j.frame, output, scale: +(process.env.SCALE ?? 0.5), browserExecutable, chromeMode, inputProps: { showCaptions: true } });
     console.log(output);
   }

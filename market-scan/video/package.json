@@ -1,7 +1,7 @@
 {
-  "name": "video",
+  "name": "veedu-market-scan",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "The Veedu: Kerala Homestay Market Scan (Remotion explainer video)",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -24,13 +24,20 @@
     "@types/web": "0.0.166",
     "eslint": "10.15.0",
     "prettier": "3.8.1",
+    "tsx": "^4.23.15",
     "typescript": "5.9.3"
   },
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "render": "remotion render VeeduMarketScan out/veedu-market-scan.mp4 --codec=h264 --crf=18",
+    "render:reel": "remotion render VeeduMarketScanReel out/veedu-market-scan-reel.mp4 --codec=h264 --crf=18",
+    "render:thumb": "remotion still VeeduThumbnail out/thumbnail.png",
+    "docs": "tsx scripts/export-docs.ts",
+    "frames": "tsx scripts/scene-frames.ts",
+    "stills": "tsx scripts/render-stills.ts"
   },
   "allowScripts": {
     "esbuild": false

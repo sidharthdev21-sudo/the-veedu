@@ -3,6 +3,10 @@ import { interpolate, useCurrentFrame } from "remotion";
 import { C, T, W, alpha, sans } from "../theme";
 import type { Cue } from "../captions";
 
+// "The Veedu" is always terracotta (~3.7:1 on the dark caption box; fine for large bold text).
+const withVeedu = (t: string) =>
+  t.split("The Veedu").flatMap((p, i) => (i === 0 ? [p] : [<span key={i} style={{ color: C.terracotta, fontWeight: 800 }}>The Veedu</span>, p]));
+
 // Burned-in captions, one cue at a time, anchored to the bottom of the safe area.
 export const Captions: React.FC<{ cues: Cue[]; bottom: number; width?: number; fontSize?: number }> = ({
   cues, bottom, width = 1560, fontSize = T.body + 2,
@@ -19,7 +23,7 @@ export const Captions: React.FC<{ cues: Cue[]; bottom: number; width?: number; f
         maxWidth: Math.min(width, W - 192), background: alpha(C.ink, 0.86), color: C.cream, fontFamily: sans,
         fontWeight: 600, fontSize, lineHeight: 1.3, padding: "10px 26px", borderRadius: 12, textAlign: "center",
       }}>
-        {cue.text}
+        {withVeedu(cue.text)}
       </div>
     </div>
   );
