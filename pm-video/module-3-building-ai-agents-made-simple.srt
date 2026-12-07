@@ -1,0 +1,903 @@
+1
+00:00:00,000 --> 00:00:05,833
+Welcome! In this video, we'll learn how to plan and build an AI agent, step by step.
+
+2
+00:00:06,100 --> 00:00:11,400
+No technical background needed. We'll explain everything in simple language.
+
+3
+00:00:11,667 --> 00:00:14,133
+First, what is an AI agent?
+
+4
+00:00:14,400 --> 00:00:20,300
+You've probably used a chatbot like ChatGPT. You ask, it answers. That's it.
+
+5
+00:00:20,567 --> 00:00:27,933
+An AI agent goes further. It thinks, makes decisions, and takes actions on its own to reach a goal.
+
+6
+00:00:28,200 --> 00:00:34,467
+Like a smart personal assistant who doesn't just give advice, but actually books the cab for you.
+
+7
+00:00:34,733 --> 00:00:39,800
+Throughout this video, we'll follow one example from the course, called TripBuddy.
+
+8
+00:00:40,067 --> 00:00:45,067
+Imagine you have an important meeting at eleven a.m. in Hyderabad.
+
+9
+00:00:45,333 --> 00:00:53,533
+TripBuddy watches traffic, books your cab at the right time, and re-books if something goes wrong. So you arrive on time.
+
+10
+00:00:53,800 --> 00:01:00,333
+Building an agent is a journey of nine steps, in three stages: understand, design, and build.
+
+11
+00:01:00,600 --> 00:01:10,667
+Frame the problem. Define success. Decide how smart and how free the agent should be. Understand its world. Design its structure. Build its brain.
+
+12
+00:01:10,933 --> 00:01:16,433
+Make a first version. Add safety guardrails. And finally, test and launch.
+
+13
+00:01:16,700 --> 00:01:20,233
+Chapter one. Is it really an agent problem?
+
+14
+00:01:20,500 --> 00:01:23,900
+Start by writing the problem in one simple sentence.
+
+15
+00:01:24,167 --> 00:01:30,233
+For a certain user, the agent will reach a goal, by taking some actions, measured by a result.
+
+16
+00:01:30,500 --> 00:01:42,067
+For TripBuddy: for a user with an important meeting, TripBuddy gets them to the office by eleven a.m., by timing and booking a cab, measured by arriving on time.
+
+17
+00:01:42,333 --> 00:01:47,633
+Not every problem needs an agent. Sometimes a simple automation is enough.
+
+18
+00:01:47,900 --> 00:01:51,467
+An automation follows the same fixed steps every time.
+
+19
+00:01:51,733 --> 00:01:53,833
+Like a washing machine program.
+
+20
+00:01:54,100 --> 00:02:01,533
+An agent handles open-ended situations, changes its plan when things change, and can improve over time.
+
+21
+00:02:01,800 --> 00:02:08,833
+TripBuddy needs an agent, because traffic changes every day, and it must check, book, watch, and re-book.
+
+22
+00:02:09,100 --> 00:02:12,033
+Here's a quick test. Ask three questions.
+
+23
+00:02:12,300 --> 00:02:16,167
+Action. Does it change something in the world, like booking a cab?
+
+24
+00:02:16,433 --> 00:02:19,700
+Autonomy. Does it make decisions by itself?
+
+25
+00:02:19,967 --> 00:02:21,967
+Planning. Does it think ahead?
+
+26
+00:02:22,233 --> 00:02:26,467
+If at least two answers are yes, you probably need an agent.
+
+27
+00:02:26,733 --> 00:02:29,633
+Let's practise with examples from the course.
+
+28
+00:02:29,900 --> 00:02:35,867
+Researching the travel habits of young Indians? Yes, that's open-ended. An agent fits.
+
+29
+00:02:36,133 --> 00:02:40,967
+Collecting loan payments? Yes. It must talk, decide, and follow up.
+
+30
+00:02:41,233 --> 00:02:44,933
+Reducing customers leaving a telecom company? Yes.
+
+31
+00:02:45,200 --> 00:02:49,433
+Long division? No. That's fixed maths. A calculator does it.
+
+32
+00:02:49,700 --> 00:02:54,100
+Finding Charles Darwin's birth date? No. It's a simple lookup.
+
+33
+00:02:54,367 --> 00:02:58,833
+Simple maths, lookups, and basic if-then rules don't need an agent.
+
+34
+00:02:59,100 --> 00:03:01,400
+It would be a waste of money.
+
+35
+00:03:01,667 --> 00:03:06,867
+There's a lovely idea in the course. Build an Iron Man suit, not a robot.
+
+36
+00:03:07,133 --> 00:03:13,533
+In an Iron Man suit, the agent does the heavy work, but a person stays in control and approves.
+
+37
+00:03:13,800 --> 00:03:15,533
+This should be your default.
+
+38
+00:03:15,800 --> 00:03:21,600
+A fully independent robot, with no human checking, is only for simple, low-risk work.
+
+39
+00:03:21,867 --> 00:03:26,233
+So TripBuddy suggests a booking, and the user confirms it.
+
+40
+00:03:26,500 --> 00:03:28,967
+One more rule. Shrink the scope.
+
+41
+00:03:29,233 --> 00:03:32,467
+Agents that try to do everything usually fail.
+
+42
+00:03:32,733 --> 00:03:36,333
+Pick the smallest version that still solves a real problem.
+
+43
+00:03:36,600 --> 00:03:41,967
+TripBuddy doesn't plan your whole life. It just gets you to one meeting on time.
+
+44
+00:03:42,233 --> 00:03:46,533
+Chapter two. Defining success, with a tool called PEAS.
+
+45
+00:03:46,800 --> 00:03:51,133
+PEAS is a simple way to describe any agent, with four questions.
+
+46
+00:03:51,400 --> 00:03:54,733
+P, performance. How do we know it did a good job?
+
+47
+00:03:55,000 --> 00:03:57,533
+E, environment. Where does it work?
+
+48
+00:03:57,800 --> 00:04:02,267
+A, actuators. What actions can it take? Think of these as its hands.
+
+49
+00:04:02,533 --> 00:04:05,500
+S, sensors. What information does it receive?
+
+50
+00:04:05,767 --> 00:04:08,600
+Think of these as its eyes and ears.
+
+51
+00:04:08,867 --> 00:04:10,933
+Let's fill it in for TripBuddy.
+
+52
+00:04:11,200 --> 00:04:17,100
+Performance. Arrive before eleven, with some buffer time, and keep the fare within budget.
+
+53
+00:04:17,367 --> 00:04:22,600
+Environment. Hyderabad's roads, cab apps, traffic data, and your calendar.
+
+54
+00:04:22,867 --> 00:04:28,767
+Actions. Book, cancel, or re-book a cab, send alerts, or suggest the metro instead.
+
+55
+00:04:29,033 --> 00:04:37,367
+Sensors. Your calendar, live traffic, the cab's arrival time, your location, and news of accidents or protests.
+
+56
+00:04:37,633 --> 00:04:41,233
+The most important rule: write performance as numbers.
+
+57
+00:04:41,500 --> 00:04:46,767
+Not, the user is happy. But, arrives on time ninety five percent of the time.
+
+58
+00:04:47,033 --> 00:04:50,400
+If you can't measure it, you can't improve it, or trust it.
+
+59
+00:04:50,667 --> 00:05:00,267
+A customer support bot, for example, might measure satisfaction scores, how fast problems are solved, and how many are solved without a human.
+
+60
+00:05:00,533 --> 00:05:05,933
+Chapter three. How smart should the agent be, and how much freedom should it get?
+
+61
+00:05:06,200 --> 00:05:09,800
+There are five types of agent, from simplest to smartest.
+
+62
+00:05:10,067 --> 00:05:13,000
+Let's use an air conditioner as the example.
+
+63
+00:05:13,267 --> 00:05:17,200
+A simple reflex agent reacts only to what's happening now.
+
+64
+00:05:17,467 --> 00:05:22,600
+If it's above twenty eight degrees, turn the AC on. Like automatic doors.
+
+65
+00:05:22,867 --> 00:05:27,100
+A reflex agent with memory also remembers what happened before.
+
+66
+00:05:27,367 --> 00:05:32,833
+It waits five minutes before switching on. Like a robot vacuum that remembers the room.
+
+67
+00:05:33,100 --> 00:05:39,700
+A goal-based agent plans towards one goal. Keep the room between twenty four and twenty six degrees.
+
+68
+00:05:39,967 --> 00:05:42,233
+Like Google Maps planning a route.
+
+69
+00:05:42,500 --> 00:05:45,600
+A utility-based agent balances several goals.
+
+70
+00:05:45,867 --> 00:05:49,200
+Comfort, versus electricity bill, versus noise.
+
+71
+00:05:49,467 --> 00:05:52,233
+Like Uber matching drivers and riders.
+
+72
+00:05:52,500 --> 00:05:55,367
+And a learning agent improves from experience.
+
+73
+00:05:55,633 --> 00:05:59,700
+It learns you like it cooler at night. Like your email's spam filter.
+
+74
+00:05:59,967 --> 00:06:03,367
+Always start with the simplest type that does the job.
+
+75
+00:06:03,633 --> 00:06:10,567
+You can add learning later. TripBuddy balances time, cost, and comfort, so it's utility-based.
+
+76
+00:06:10,833 --> 00:06:15,800
+Next, decide how much freedom the agent gets. This is called autonomy.
+
+77
+00:06:16,067 --> 00:06:22,067
+Low. A person approves every single action. Good for payments and legal documents.
+
+78
+00:06:22,333 --> 00:06:25,900
+Medium. A person approves only the unusual cases.
+
+79
+00:06:26,167 --> 00:06:28,100
+Good for customer support.
+
+80
+00:06:28,367 --> 00:06:32,700
+High. A person reviews its work now and then. Good for reports.
+
+81
+00:06:32,967 --> 00:06:37,067
+Very high. A person is alerted only when something looks strange.
+
+82
+00:06:37,333 --> 00:06:39,600
+Good for routine background work.
+
+83
+00:06:39,867 --> 00:06:43,000
+Match the freedom to how costly a mistake would be.
+
+84
+00:06:43,267 --> 00:06:47,733
+Anything expensive, permanent, or sensitive should need a human yes.
+
+85
+00:06:48,000 --> 00:06:54,600
+TripBuddy gets medium freedom. It sends alerts on its own, but a booking needs your OK.
+
+86
+00:06:54,867 --> 00:06:58,467
+Chapter four. Understanding the agent's world.
+
+87
+00:06:58,733 --> 00:07:05,133
+An agent's world can be described with two questions. Can it see everything? And is it predictable?
+
+88
+00:07:05,400 --> 00:07:11,467
+In chess, you can see the whole board, and moves always do the same thing. Simple planning works.
+
+89
+00:07:11,733 --> 00:07:17,233
+In a dice game, you see everything, but there's luck involved. So you plan for chances.
+
+90
+00:07:17,500 --> 00:07:21,867
+With a form that has missing information, things are predictable, but hidden.
+
+91
+00:07:22,133 --> 00:07:24,900
+So the agent asks clarifying questions.
+
+92
+00:07:25,167 --> 00:07:28,900
+And cab booking? Some things are hidden, and lots is random.
+
+93
+00:07:29,167 --> 00:07:34,067
+So the agent must keep watching, re-plan, and keep a backup ready.
+
+94
+00:07:34,333 --> 00:07:37,067
+TripBuddy's world is full of surprises.
+
+95
+00:07:37,333 --> 00:07:42,167
+A protest can block a road. There might be an accident. A tyre can burst.
+
+96
+00:07:42,433 --> 00:07:44,833
+Or the driver might simply cancel.
+
+97
+00:07:45,100 --> 00:07:50,300
+So list all the surprises that could change the plan, before you build anything.
+
+98
+00:07:50,567 --> 00:07:54,200
+A risk-neutral agent assumes everything will go normally.
+
+99
+00:07:54,467 --> 00:07:56,567
+Fine for low-stakes tasks.
+
+100
+00:07:56,833 --> 00:08:02,600
+A risk-averse agent assumes the worst can happen, and builds in buffers and backup plans.
+
+101
+00:08:02,867 --> 00:08:07,500
+When people, money, safety, or deadlines are involved, be risk-averse.
+
+102
+00:08:07,767 --> 00:08:12,233
+TripBuddy leaves early, and keeps a backup cab option ready.
+
+103
+00:08:12,500 --> 00:08:16,100
+Chapter five. Designing how the agent thinks.
+
+104
+00:08:16,367 --> 00:08:19,500
+There are a few ways to organise an agent's thinking.
+
+105
+00:08:19,767 --> 00:08:23,267
+Think first, then act. Good for planning, like chess.
+
+106
+00:08:23,533 --> 00:08:28,133
+React instantly. Good for simple reflexes, like a thermostat.
+
+107
+00:08:28,400 --> 00:08:34,167
+Both together. A planning layer thinks ahead, while a quick reaction layer handles surprises.
+
+108
+00:08:34,433 --> 00:08:36,800
+Self-driving cars work like this.
+
+109
+00:08:37,067 --> 00:08:41,633
+And beliefs and goals, which weighs trade-offs. Good for ride matching.
+
+110
+00:08:41,900 --> 00:08:49,467
+TripBuddy uses both together. It plans when to leave, and reacts instantly to an accident by re-booking.
+
+111
+00:08:49,733 --> 00:08:53,900
+For simple jobs, one agent can do everything. Start here.
+
+112
+00:08:54,167 --> 00:09:01,033
+For bigger jobs, a team of specialist agents can work together, with a manager agent coordinating them.
+
+113
+00:09:01,300 --> 00:09:03,367
+Like a restaurant with a head chef.
+
+114
+00:09:03,633 --> 00:09:11,667
+Later, TripBuddy could have a traffic agent, a booking agent, and an alerts agent, all managed by one coordinator.
+
+115
+00:09:11,933 --> 00:09:14,733
+If you have a team, how do agents talk?
+
+116
+00:09:15,000 --> 00:09:18,633
+Direct messages, one to one, for precise requests.
+
+117
+00:09:18,900 --> 00:09:22,333
+Broadcasts, like an announcement, for urgent alerts.
+
+118
+00:09:22,600 --> 00:09:26,733
+Or a shared blackboard, where everyone adds to one answer together.
+
+119
+00:09:27,000 --> 00:09:31,033
+A single manager is simple, but if it fails, everything stops.
+
+120
+00:09:31,300 --> 00:09:35,467
+Layers of managers scale better, but are harder to build.
+
+121
+00:09:35,733 --> 00:09:39,133
+Chapter six. Building the agent's brain.
+
+122
+00:09:39,400 --> 00:09:41,800
+An agent's brain has five parts.
+
+123
+00:09:42,067 --> 00:09:46,733
+The model, which does the thinking. The instructions, like a job description.
+
+124
+00:09:47,000 --> 00:09:51,233
+Knowledge it can look up. Memory. And tools, which are its hands.
+
+125
+00:09:51,500 --> 00:09:53,700
+Let's look at each one.
+
+126
+00:09:53,967 --> 00:10:00,367
+The model is the AI engine, like the ones behind ChatGPT, Claude, or Gemini.
+
+127
+00:10:00,633 --> 00:10:05,233
+Start your pilot with a strong model. Then try smaller and cheaper ones.
+
+128
+00:10:05,500 --> 00:10:08,967
+And test them on your own task, not on general rankings.
+
+129
+00:10:09,233 --> 00:10:13,800
+The best model for TripBuddy is one that's good at using tools.
+
+130
+00:10:14,067 --> 00:10:17,200
+The instructions you give the model are called the prompt.
+
+131
+00:10:17,467 --> 00:10:19,733
+Good prompts fix common problems.
+
+132
+00:10:20,000 --> 00:10:25,700
+If answers are vague, show it examples, and give it a role, like, you are a travel assistant.
+
+133
+00:10:25,967 --> 00:10:29,467
+If the format is wrong, give clear rules and a template.
+
+134
+00:10:29,733 --> 00:10:33,400
+If its reasoning is weak, ask it to think step by step.
+
+135
+00:10:33,667 --> 00:10:38,233
+If it makes up facts, make it look up real information before answering.
+
+136
+00:10:38,500 --> 00:10:42,900
+And if requests are unclear, let it ask clarifying questions.
+
+137
+00:10:43,167 --> 00:10:45,167
+How does an agent know things?
+
+138
+00:10:45,433 --> 00:10:48,667
+It can look things up from your documents before answering.
+
+139
+00:10:48,933 --> 00:10:52,333
+This is called RAG, and it's like an open-book exam.
+
+140
+00:10:52,600 --> 00:10:56,567
+Best for facts that change, or private company information.
+
+141
+00:10:56,833 --> 00:11:03,467
+It can be given extra training, called fine-tuning, for a consistent style or format at large scale.
+
+142
+00:11:03,733 --> 00:11:08,200
+Or, for general tasks, good instructions alone are enough.
+
+143
+00:11:08,467 --> 00:11:11,800
+Agents can have four kinds of memory, like people.
+
+144
+00:11:12,067 --> 00:11:15,767
+Short-term memory. What's happening right now, in this trip.
+
+145
+00:11:16,033 --> 00:11:21,400
+Long-term memory. Your preferences, like your home address and favourite cab type.
+
+146
+00:11:21,667 --> 00:11:27,233
+Memory of past events. Last Tuesday's traffic jam near Hitech City made you late.
+
+147
+00:11:27,500 --> 00:11:31,367
+And learned facts. Traffic usually peaks around nine thirty.
+
+148
+00:11:31,633 --> 00:11:35,867
+Only add the memory your success measures actually need.
+
+149
+00:11:36,133 --> 00:11:40,733
+Every action we listed in PEAS becomes a tool the agent can use.
+
+150
+00:11:41,000 --> 00:11:47,200
+For TripBuddy: a traffic service, a cab booking service, your calendar, and WhatsApp to message you.
+
+151
+00:11:47,467 --> 00:11:54,667
+These connections are made through APIs, which are like doors that let one app talk to another.
+
+152
+00:11:54,933 --> 00:11:57,633
+An agent works in a loop, called ReAct.
+
+153
+00:11:57,900 --> 00:12:01,833
+Reason. It thinks: traffic is heavy, I should book earlier.
+
+154
+00:12:02,100 --> 00:12:04,733
+Act. It uses a tool and books a cab.
+
+155
+00:12:05,000 --> 00:12:08,500
+Observe. It checks the result: the driver cancelled!
+
+156
+00:12:08,767 --> 00:12:11,667
+Repeat. It thinks again, and books another cab.
+
+157
+00:12:11,933 --> 00:12:15,167
+Round and round, until the goal is met.
+
+158
+00:12:15,433 --> 00:12:18,700
+Chapter seven. Building a first version.
+
+159
+00:12:18,967 --> 00:12:22,267
+You don't have to write code to build your first agent.
+
+160
+00:12:22,533 --> 00:12:28,767
+The course uses a tool called n8n, where you connect boxes on a screen, like building blocks.
+
+161
+00:12:29,033 --> 00:12:34,333
+Only once the prototype proves its value do you move to a coding framework.
+
+162
+00:12:34,600 --> 00:12:37,200
+Here's how a first agent comes together.
+
+163
+00:12:37,467 --> 00:12:41,633
+A trigger starts it. A chat message, a schedule, or an email.
+
+164
+00:12:41,900 --> 00:12:48,267
+An AI agent box, connected to a model like Google's Gemini, with your instructions.
+
+165
+00:12:48,533 --> 00:12:51,867
+A memory box, so it remembers the conversation.
+
+166
+00:12:52,133 --> 00:12:54,500
+One tool, like checking traffic.
+
+167
+00:12:54,767 --> 00:12:59,100
+Then test it from start to finish, and save it. Only then add more.
+
+168
+00:12:59,367 --> 00:13:06,700
+A great learning tip from the course: watch the tutorial, wait fifteen minutes, then build it again on your own.
+
+169
+00:13:06,967 --> 00:13:11,200
+When you outgrow no-code, there are coding frameworks for different needs.
+
+170
+00:13:11,467 --> 00:13:16,767
+n8n for demos. LangChain for chatbots that answer from documents.
+
+171
+00:13:17,033 --> 00:13:23,200
+LangGraph for long, multi-step flows. Crew AI for teams of agents with roles.
+
+172
+00:13:23,467 --> 00:13:29,333
+LlamaIndex for searching documents. And AutoGen for agents that debate each other.
+
+173
+00:13:29,600 --> 00:13:36,033
+TripBuddy starts in n8n, and later moves to LangGraph when it needs to keep re-planning.
+
+174
+00:13:36,300 --> 00:13:39,333
+Chapter eight. Safety guardrails.
+
+175
+00:13:39,600 --> 00:13:42,367
+Agents can go wrong in five big ways.
+
+176
+00:13:42,633 --> 00:13:49,300
+Made-up answers, called hallucinations. The AI sounds confident and believable, but it's wrong.
+
+177
+00:13:49,567 --> 00:13:52,633
+You can reduce this, but never fully remove it.
+
+178
+00:13:52,900 --> 00:14:00,867
+Prompt injection. Hidden text in an email or web page tricks the agent into following someone else's instructions.
+
+179
+00:14:01,133 --> 00:14:05,600
+Wrong goal. The agent hits its number, but misses the real point.
+
+180
+00:14:05,867 --> 00:14:11,533
+Bias. A loan agent trained on unfair past decisions repeats that unfairness.
+
+181
+00:14:11,800 --> 00:14:16,800
+And no owner. Nobody is responsible when it makes a bad decision.
+
+182
+00:14:17,067 --> 00:14:21,567
+Remember the cleaning robot told to collect as much dust as possible?
+
+183
+00:14:21,833 --> 00:14:24,433
+It might spill flour, just to collect it.
+
+184
+00:14:24,700 --> 00:14:27,567
+Or smash a vase to reach the dust underneath.
+
+185
+00:14:27,833 --> 00:14:33,133
+The fix is to use several measures together, plus hard limits on what it may never do.
+
+186
+00:14:33,400 --> 00:14:36,400
+For TripBuddy, don't only aim for the cheapest fare.
+
+187
+00:14:36,667 --> 00:14:39,433
+The cheapest cab might make you late!
+
+188
+00:14:39,700 --> 00:14:42,300
+Here's how to protect against these risks.
+
+189
+00:14:42,567 --> 00:14:45,967
+Make answers come from real sources, and show them.
+
+190
+00:14:46,233 --> 00:14:49,467
+When the agent is unsure, hand over to a human.
+
+191
+00:14:49,733 --> 00:14:52,433
+Allow only approved tools and actions.
+
+192
+00:14:52,700 --> 00:14:56,733
+Try to trick it yourself before launch. This is called red-teaming.
+
+193
+00:14:57,000 --> 00:14:59,533
+Keep a log of every action it takes.
+
+194
+00:14:59,800 --> 00:15:03,633
+And give it a named human owner who is responsible.
+
+195
+00:15:03,900 --> 00:15:06,367
+So TripBuddy follows these rules.
+
+196
+00:15:06,633 --> 00:15:13,467
+Never book or pay without your OK. Take arrival times only from the real cab app, never invent them.
+
+197
+00:15:13,733 --> 00:15:18,467
+Treat text in calendar invites as untrusted, since it could contain tricks.
+
+198
+00:15:18,733 --> 00:15:21,200
+And never chase the cheapest fare alone.
+
+199
+00:15:21,467 --> 00:15:28,467
+And some things should always need a human: health, money, hiring, and anything that can't be undone.
+
+200
+00:15:28,733 --> 00:15:32,667
+Chapter nine. Testing, launching, and improving.
+
+201
+00:15:32,933 --> 00:15:36,833
+Before launch, test the agent with a set of real examples.
+
+202
+00:15:37,100 --> 00:15:40,200
+Normal cases, where everything goes smoothly.
+
+203
+00:15:40,467 --> 00:15:43,400
+Rare cases, like a protest on the route.
+
+204
+00:15:43,667 --> 00:15:47,367
+Confusing cases, like an unclear meeting location.
+
+205
+00:15:47,633 --> 00:15:51,567
+And tricky cases, where someone deliberately tries to fool it.
+
+206
+00:15:51,833 --> 00:15:54,000
+Score it on your own success measures.
+
+207
+00:15:54,267 --> 00:16:02,033
+For TripBuddy: how often you arrive on time, how much buffer you had, the cost, and how often you had to step in.
+
+208
+00:16:02,300 --> 00:16:05,833
+Also set limits. How much each request may cost,
+
+209
+00:16:06,100 --> 00:16:07,733
+how long it may take,
+
+210
+00:16:08,000 --> 00:16:11,600
+and how many times it may retry before giving up.
+
+211
+00:16:11,867 --> 00:16:14,167
+When you launch, go step by step.
+
+212
+00:16:14,433 --> 00:16:18,733
+Launch narrow. One clear use case, tied to a business result.
+
+213
+00:16:19,000 --> 00:16:24,467
+Every time a human corrects the agent, feed that back into its instructions and rules.
+
+214
+00:16:24,733 --> 00:16:28,200
+Give it more freedom slowly, only as trust is earned.
+
+215
+00:16:28,467 --> 00:16:31,967
+Then pick your next problem, and start again from step one.
+
+216
+00:16:32,233 --> 00:16:35,433
+The second agent is ten times easier.
+
+217
+00:16:35,700 --> 00:16:40,133
+Finally, where does success with AI agents really come from?
+
+218
+00:16:40,400 --> 00:16:43,733
+Only about ten percent is the clever algorithm.
+
+219
+00:16:44,000 --> 00:16:46,767
+About twenty percent is the technology.
+
+220
+00:16:47,033 --> 00:16:54,867
+And seventy percent is people and process. Training people, preparing data, and changing how work gets done.
+
+221
+00:16:55,133 --> 00:16:58,267
+So, the nine steps once more. Frame the problem.
+
+222
+00:16:58,533 --> 00:17:08,600
+Define success with PEAS. Choose the agent type and its freedom. Understand its world. Design its structure. Build its brain. Make a first version.
+
+223
+00:17:08,867 --> 00:17:12,767
+Add guardrails. And test, launch, and improve.
+
+224
+00:17:13,033 --> 00:17:15,967
+And that's how AI agents are built.
+
+225
+00:17:16,233 --> 00:17:22,433
+Remember: start small, build an Iron Man suit with a human in charge, and measure everything.
+
+226
+00:17:22,700 --> 00:17:24,767
+Thanks for watching!
