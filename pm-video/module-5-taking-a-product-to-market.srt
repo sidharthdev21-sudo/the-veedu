@@ -1,0 +1,1207 @@
+1
+00:00:00,000 --> 00:00:06,200
+Welcome! You've built a great product. Now, how do you get people to know it, trust it, and buy it?
+
+2
+00:00:06,467 --> 00:00:09,700
+That's what this video is about. No background needed.
+
+3
+00:00:09,967 --> 00:00:13,300
+We'll keep it simple, with real examples.
+
+4
+00:00:13,567 --> 00:00:16,200
+Picture the best chocolate cake in the world.
+
+5
+00:00:16,467 --> 00:00:25,700
+Now imagine selling it in a neighbourhood full of diabetics, at a price higher than a restaurant meal, only on weekdays when everyone is at work.
+
+6
+00:00:25,967 --> 00:00:32,500
+Great product. No sales. Taking a product to market is about avoiding exactly this.
+
+7
+00:00:32,767 --> 00:00:34,233
+Here's our journey.
+
+8
+00:00:34,500 --> 00:00:48,800
+We'll plan who to sell to, promote it, build a brand, use search and social media, understand how people buy, grow fast, protect our ideas, get the product to people, serve them well, and finally, set the right price.
+
+9
+00:00:49,067 --> 00:00:52,167
+Chapter one. The go-to-market plan.
+
+10
+00:00:52,433 --> 00:00:57,233
+A go-to-market plan, or G.T.M. plan, answers three questions.
+
+11
+00:00:57,500 --> 00:00:58,833
+What will we sell?
+
+12
+00:00:59,100 --> 00:01:00,833
+Who will we sell it to?
+
+13
+00:01:01,100 --> 00:01:02,933
+And how will we reach them?
+
+14
+00:01:03,200 --> 00:01:08,733
+Every later decision, about price, promotion and shops, comes from these answers.
+
+15
+00:01:09,000 --> 00:01:13,033
+There are five steps, like building a house from the foundation up.
+
+16
+00:01:13,300 --> 00:01:17,800
+Study the situation. Split the market into groups. Pick a target group.
+
+17
+00:01:18,067 --> 00:01:23,967
+Decide how you want to be seen. Then plan the product, price, place and promotion.
+
+18
+00:01:24,233 --> 00:01:30,000
+Like a doctor's check-up, study the situation before acting. We use the 5Cs.
+
+19
+00:01:30,267 --> 00:01:33,333
+Company. What are we good at, and what are we missing?
+
+20
+00:01:33,600 --> 00:01:36,733
+Customers. What do they need, and what annoys them?
+
+21
+00:01:37,000 --> 00:01:39,800
+Competitors. Who else solves this problem?
+
+22
+00:01:40,067 --> 00:01:42,967
+Collaborators. Which partners can fill our gaps?
+
+23
+00:01:43,233 --> 00:01:51,267
+Hero and Honda teamed up, one with Indian shops, the other with technology, and became the world's biggest two-wheeler maker.
+
+24
+00:01:51,533 --> 00:01:57,300
+And context. Outside forces like laws, the economy, and technology.
+
+25
+00:01:57,567 --> 00:02:00,133
+Here's why studying customers matters.
+
+26
+00:02:00,400 --> 00:02:07,200
+Blockbuster, the video rental giant, earned a lot of money from late fees, and saw them as a strength.
+
+27
+00:02:07,467 --> 00:02:11,367
+Netflix saw them as something customers hated, and removed them.
+
+28
+00:02:11,633 --> 00:02:18,433
+Blockbuster turned down buying Netflix for fifty million dollars, and went bankrupt ten years later.
+
+29
+00:02:18,700 --> 00:02:21,800
+If you try to sell to everyone, you sell to no one.
+
+30
+00:02:22,067 --> 00:02:24,233
+So split the market into groups.
+
+31
+00:02:24,500 --> 00:02:25,967
+By where they live.
+
+32
+00:02:26,233 --> 00:02:29,467
+By who they are: age, income, and so on.
+
+33
+00:02:29,733 --> 00:02:32,733
+By how they behave, like how often they buy.
+
+34
+00:02:33,000 --> 00:02:36,900
+And by what they value. This last one is the most powerful.
+
+35
+00:02:37,167 --> 00:02:39,733
+A thirty five year old woman tells you little.
+
+36
+00:02:40,000 --> 00:02:45,900
+A busy working mother who values convenience over price tells you almost everything.
+
+37
+00:02:46,167 --> 00:02:49,467
+Next, pick which group to target. Ask two things.
+
+38
+00:02:49,733 --> 00:02:53,567
+How big is the opportunity? And are we strong enough to win it?
+
+39
+00:02:53,833 --> 00:02:57,400
+A big opportunity where we're weak is tempting, but risky.
+
+40
+00:02:57,667 --> 00:03:01,400
+A big opportunity where we're strong is the ideal target.
+
+41
+00:03:01,667 --> 00:03:03,900
+Small, and we're weak? Skip it.
+
+42
+00:03:04,167 --> 00:03:07,000
+Small, but we're strong? A niche.
+
+43
+00:03:07,267 --> 00:03:13,600
+In China, a company called Pinduoduo noticed that half of mobile users had never shopped online.
+
+44
+00:03:13,867 --> 00:03:17,533
+They lived in smaller cities, and liked buying in groups.
+
+45
+00:03:17,800 --> 00:03:20,733
+Its founder knew how to make apps feel like games.
+
+46
+00:03:21,000 --> 00:03:24,767
+Invite friends, spin a wheel, unlock bigger discounts.
+
+47
+00:03:25,033 --> 00:03:31,767
+Real opportunity, plus a unique strength. Pinduoduo later became worth more than Alibaba.
+
+48
+00:03:32,033 --> 00:03:37,967
+Finally, positioning. It's what customers believe about you, compared with the alternatives.
+
+49
+00:03:38,233 --> 00:03:41,700
+Volvo means safety. Amazon means convenience.
+
+50
+00:03:41,967 --> 00:03:45,600
+That comes from making the same choices, again and again.
+
+51
+00:03:45,867 --> 00:03:54,533
+Paytm Mall tried to win with cashback alone. It attracted bargain hunters, and when the cashback stopped, so did the customers.
+
+52
+00:03:54,800 --> 00:03:59,033
+Chapter two. Promoting your product, with the 7Ms.
+
+53
+00:03:59,300 --> 00:04:01,333
+Marketing has changed a lot.
+
+54
+00:04:01,600 --> 00:04:06,767
+Traditional marketing, like TV and billboards, is like shouting through a megaphone.
+
+55
+00:04:07,033 --> 00:04:09,233
+You speak, but you can't hear back.
+
+56
+00:04:09,500 --> 00:04:17,767
+Digital is like a WhatsApp group. You can target exactly who sees it, measure who clicked and bought, and change it in real time.
+
+57
+00:04:18,033 --> 00:04:22,633
+But the basics, who you're talking to and what you say, stay the same.
+
+58
+00:04:22,900 --> 00:04:27,167
+Think of the 7Ms like a pilot's checklist before take-off.
+
+59
+00:04:27,433 --> 00:04:32,900
+Mission. What's the one goal? Building the brand, sales, leads, or keeping customers.
+
+60
+00:04:33,167 --> 00:04:35,967
+Market. Who exactly are we talking to?
+
+61
+00:04:36,233 --> 00:04:42,500
+Media. Where will we reach them? Our website, social media, search ads, or even billboards.
+
+62
+00:04:42,767 --> 00:04:44,700
+Message. What will we say?
+
+63
+00:04:44,967 --> 00:04:47,067
+Money. How much will we spend?
+
+64
+00:04:47,333 --> 00:04:51,567
+Moment. When will it run? A Diwali sale runs in October.
+
+65
+00:04:51,833 --> 00:04:54,633
+Metrics. How will we know it worked?
+
+66
+00:04:54,900 --> 00:05:00,200
+A great trick is to write a persona, a description of one realistic customer.
+
+67
+00:05:00,467 --> 00:05:10,633
+For example, Priya, twenty seven, a marketing executive in Mumbai, who orders food online often, values convenience, and follows food influencers.
+
+68
+00:05:10,900 --> 00:05:15,133
+Now write your message for Priya, not for urban millennials.
+
+69
+00:05:15,400 --> 00:05:19,267
+The best way to set a budget is to work backwards from your goal.
+
+70
+00:05:19,533 --> 00:05:23,500
+Say you want one thousand sales, and two percent of visitors buy.
+
+71
+00:05:23,767 --> 00:05:26,033
+You need fifty thousand visitors.
+
+72
+00:05:26,300 --> 00:05:30,500
+If each click costs ten rupees, your budget is five lakh rupees.
+
+73
+00:05:30,767 --> 00:05:33,300
+Easy to explain to your boss.
+
+74
+00:05:33,567 --> 00:05:35,367
+Avoid three mistakes.
+
+75
+00:05:35,633 --> 00:05:39,367
+Trying to build the brand and drive sales in the same campaign.
+
+76
+00:05:39,633 --> 00:05:41,433
+You'll usually do neither.
+
+77
+00:05:41,700 --> 00:05:46,267
+Being on every channel with a small budget. Own two or three instead.
+
+78
+00:05:46,533 --> 00:05:54,267
+And celebrating vanity numbers. Ten thousand likes with zero sales isn't success, if your goal was sales.
+
+79
+00:05:54,533 --> 00:05:57,000
+Chapter three. Branding.
+
+80
+00:05:57,267 --> 00:06:01,267
+Most people think branding means a logo, colours and a tagline.
+
+81
+00:06:01,533 --> 00:06:03,467
+Those are only the surface.
+
+82
+00:06:03,733 --> 00:06:08,533
+A brand is the feeling and trust that come to mind when someone hears your name.
+
+83
+00:06:08,800 --> 00:06:12,500
+Hear Apple, and you feel something before you think of any product.
+
+84
+00:06:12,767 --> 00:06:17,933
+Its real goal is to make you different, and meaningful, so people choose you.
+
+85
+00:06:18,200 --> 00:06:24,667
+Here's a thought experiment. Imagine you run Coca-Cola, and you get one of two pieces of bad news.
+
+86
+00:06:24,933 --> 00:06:27,800
+A fire destroyed your biggest warehouses.
+
+87
+00:06:28,067 --> 00:06:31,133
+Or every customer forgot Coca-Cola exists.
+
+88
+00:06:31,400 --> 00:06:34,800
+The second is far worse. Warehouses can be rebuilt.
+
+89
+00:06:35,067 --> 00:06:41,433
+Trust takes decades, and it's built by keeping the same promise, everywhere, year after year.
+
+90
+00:06:41,700 --> 00:06:43,733
+Brands stand out in two ways.
+
+91
+00:06:44,000 --> 00:06:46,433
+Functional, meaning something you can measure.
+
+92
+00:06:46,700 --> 00:06:49,067
+People choose Volvo for safety.
+
+93
+00:06:49,333 --> 00:06:56,167
+Symbolic, meaning feelings and status. You can't put a number on what a Louis Vuitton bag says about you.
+
+94
+00:06:56,433 --> 00:07:01,633
+The extra value a name adds, beyond the product itself, is called brand equity.
+
+95
+00:07:01,900 --> 00:07:04,600
+It's why people happily pay more.
+
+96
+00:07:04,867 --> 00:07:11,667
+A tool called Kapferer's brand identity prism describes a brand with six parts. Let's use Apple.
+
+97
+00:07:11,933 --> 00:07:15,667
+Physique. How it looks. Clean design and the bitten apple.
+
+98
+00:07:15,933 --> 00:07:20,333
+Personality. If Apple were a person: innovative, cool, simple.
+
+99
+00:07:20,600 --> 00:07:26,033
+Relationship. How it treats customers: empowering them, with a loyal community.
+
+100
+00:07:26,300 --> 00:07:29,900
+Culture. Its values: challenging the status quo.
+
+101
+00:07:30,167 --> 00:07:35,300
+Reflection. How others see a typical Apple user: creative and tech-savvy.
+
+102
+00:07:35,567 --> 00:07:39,933
+Self-image. How users see themselves: I think differently.
+
+103
+00:07:40,200 --> 00:07:42,500
+Great brands start from the inside.
+
+104
+00:07:42,767 --> 00:07:45,600
+Advertising makes promises to customers.
+
+105
+00:07:45,867 --> 00:07:49,200
+Training and culture prepare employees to keep them.
+
+106
+00:07:49,467 --> 00:07:53,900
+And employees deliver those promises, in every real interaction.
+
+107
+00:07:54,167 --> 00:07:57,200
+Unhappy employees can't deliver a happy brand.
+
+108
+00:07:57,467 --> 00:08:00,333
+Treat them as your first customers.
+
+109
+00:08:00,600 --> 00:08:04,300
+Chapter four. Getting found on search engines.
+
+110
+00:08:04,567 --> 00:08:07,967
+Before you attract visitors, build your digital shopfronts.
+
+111
+00:08:08,233 --> 00:08:11,167
+Like hoardings, these are places you own online.
+
+112
+00:08:11,433 --> 00:08:15,133
+Let's use Atomberg, which makes energy-saving fans.
+
+113
+00:08:15,400 --> 00:08:16,733
+A website.
+
+114
+00:08:17,000 --> 00:08:20,333
+Its own online store, so it pays no commission.
+
+115
+00:08:20,600 --> 00:08:23,033
+Listings on Amazon and Flipkart.
+
+116
+00:08:23,300 --> 00:08:25,300
+And social media pages.
+
+117
+00:08:25,567 --> 00:08:31,400
+Why have your own store as well as Amazon? On Amazon, your rivals sit right beside you.
+
+118
+00:08:31,667 --> 00:08:34,967
+On your site, every sale is all yours.
+
+119
+00:08:35,233 --> 00:08:38,900
+A keyword is whatever someone types into a search engine.
+
+120
+00:08:39,167 --> 00:08:44,767
+Short, broad searches like best ceiling fan bring lots of people who are just looking.
+
+121
+00:08:45,033 --> 00:08:46,933
+Then they get more specific.
+
+122
+00:08:47,200 --> 00:08:54,133
+Long, specific searches, like Atomberg versus Orient, bring fewer people, but they're close to deciding.
+
+123
+00:08:54,400 --> 00:08:57,800
+And then, ready to buy. You need both kinds.
+
+124
+00:08:58,067 --> 00:09:00,600
+There are two ways to get found on Google.
+
+125
+00:09:00,867 --> 00:09:08,900
+S.E.O., search engine optimisation, gets you higher in the free results. It's like farming. Slow, but it lasts.
+
+126
+00:09:09,167 --> 00:09:12,367
+It took Atomberg about five years to reach the top.
+
+127
+00:09:12,633 --> 00:09:17,333
+S.E.M., search engine marketing, means paying for ads at the top.
+
+128
+00:09:17,600 --> 00:09:20,800
+It's instant, and you pay only when someone clicks.
+
+129
+00:09:21,067 --> 00:09:27,433
+The smart move is both. Run ads for sales now, while S.E.O. grows in the background.
+
+130
+00:09:27,700 --> 00:09:33,200
+Google trusts sites that show real experience, expertise, authority and trust.
+
+131
+00:09:33,467 --> 00:09:37,100
+Use keywords naturally. Stuffing them gets you punished.
+
+132
+00:09:37,367 --> 00:09:39,567
+Get links from trusted websites.
+
+133
+00:09:39,833 --> 00:09:44,200
+List every store on Google Maps, so fan shop near me finds you.
+
+134
+00:09:44,467 --> 00:09:47,700
+And write content as questions and answers.
+
+135
+00:09:47,967 --> 00:09:55,933
+Something new is happening. Many people now ask A.I. assistants like ChatGPT instead of searching Google.
+
+136
+00:09:56,200 --> 00:10:03,267
+G.E.O., generative engine optimisation, means getting your brand into those A.I. answers.
+
+137
+00:10:03,533 --> 00:10:07,167
+Write clear questions and answers, with facts and sources.
+
+138
+00:10:07,433 --> 00:10:13,400
+For example: Atomberg fans use twenty eight watts, compared with the usual seventy five.
+
+139
+00:10:13,667 --> 00:10:17,767
+Google still handles most searches, so keep doing both.
+
+140
+00:10:18,033 --> 00:10:22,333
+Chapter five. Growing with social media and influencers.
+
+141
+00:10:22,600 --> 00:10:26,033
+When Atomberg led the fan market, it asked, what next?
+
+142
+00:10:26,300 --> 00:10:28,800
+The Ansoff matrix shows four paths.
+
+143
+00:10:29,067 --> 00:10:33,300
+Sell more of the same fans to the same customers. The safest.
+
+144
+00:10:33,567 --> 00:10:38,267
+Make new products for existing customers, like water filters and geysers.
+
+145
+00:10:38,533 --> 00:10:43,400
+Its mixer grinder struggled though, because it cost three times more than rivals.
+
+146
+00:10:43,667 --> 00:10:48,367
+Take the same fans to new customers, by moving into offline shops.
+
+147
+00:10:48,633 --> 00:10:53,533
+Or something totally new, for totally new customers. The riskiest.
+
+148
+00:10:53,800 --> 00:11:02,000
+Now a case from the course. Curatio sold Tedibar baby products only through doctors, who recommended them to parents.
+
+149
+00:11:02,267 --> 00:11:10,400
+When COVID stopped sales reps from visiting doctors, Curatio had to reach mothers directly, online, for the first time.
+
+150
+00:11:10,667 --> 00:11:17,433
+It moved step by step: first make people aware, then get them to try it, then make them buy again.
+
+151
+00:11:17,700 --> 00:11:21,400
+How you persuade depends on how carefully people decide.
+
+152
+00:11:21,667 --> 00:11:26,067
+For big, careful decisions, like baby products, give facts and proof.
+
+153
+00:11:26,333 --> 00:11:29,100
+Ingredients, tests, doctors' advice.
+
+154
+00:11:29,367 --> 00:11:34,200
+For small, quick decisions, like chocolate, use emotion, music and humour.
+
+155
+00:11:34,467 --> 00:11:38,233
+And don't guess which picture works. Curatio tested four.
+
+156
+00:11:38,500 --> 00:11:41,700
+The winner showed a mother and baby together.
+
+157
+00:11:41,967 --> 00:11:44,567
+Who should promote you? Compare the maths.
+
+158
+00:11:44,833 --> 00:11:52,200
+A mega influencer with ten lakh followers might cost fifteen lakh rupees, for about ten thousand likes and comments.
+
+159
+00:11:52,467 --> 00:11:54,867
+That's a hundred and fifty rupees each.
+
+160
+00:11:55,133 --> 00:12:04,000
+A small creator with five thousand followers might cost two thousand rupees, for four hundred interactions. Just five rupees each.
+
+161
+00:12:04,267 --> 00:12:08,933
+Small creators are cheaper, more trusted, and their followers engage more.
+
+162
+00:12:09,200 --> 00:12:13,867
+Curatio chose about a hundred mothers with small followings.
+
+163
+00:12:14,133 --> 00:12:21,867
+Then something odd happened. Likes peaked around ten p.m., when mothers scroll after the baby sleeps. That made sense.
+
+164
+00:12:22,133 --> 00:12:25,567
+But there was a second spike every night at two a.m.
+
+165
+00:12:25,833 --> 00:12:34,567
+Curatio paid per like and comment. So the influencers had formed a WhatsApp group, and were liking each other's posts at night, to earn more.
+
+166
+00:12:34,833 --> 00:12:38,467
+Always investigate numbers that look too good.
+
+167
+00:12:38,733 --> 00:12:42,100
+Chapter six. How people decide to buy.
+
+168
+00:12:42,367 --> 00:12:46,133
+People buy through a journey with five stages, called AIDAS.
+
+169
+00:12:46,400 --> 00:12:48,867
+Attention. They notice a product.
+
+170
+00:12:49,133 --> 00:12:51,700
+Interest. They learn more and compare.
+
+171
+00:12:51,967 --> 00:12:54,600
+Desire. They decide, I want this one.
+
+172
+00:12:54,867 --> 00:12:56,500
+Action. They buy.
+
+173
+00:12:56,767 --> 00:13:01,833
+Satisfaction. A good experience brings them back, and makes them recommend you.
+
+174
+00:13:02,100 --> 00:13:07,067
+A common mistake is showing buy now ads to people who've only just noticed you.
+
+175
+00:13:07,333 --> 00:13:09,900
+Match your message to their stage.
+
+176
+00:13:10,167 --> 00:13:16,033
+Why do people buy? A psychologist named Maslow arranged human needs like a pyramid.
+
+177
+00:13:16,300 --> 00:13:22,433
+At the bottom are basics, like food. Then safety, belonging, status, and at the top, growth.
+
+178
+00:13:22,700 --> 00:13:27,800
+The same product can speak to different levels, depending on who you're talking to.
+
+179
+00:13:28,067 --> 00:13:34,333
+A simple tool called F.A.B. turns a boring spec sheet into a story. Take a phone.
+
+180
+00:13:34,600 --> 00:13:38,967
+The feature is what it has. A five thousand milli-amp-hour battery.
+
+181
+00:13:39,233 --> 00:13:43,067
+The advantage is what that lets you do. It lasts all day.
+
+182
+00:13:43,333 --> 00:13:49,300
+The benefit is how it changes your life. You can run your business from anywhere, without worrying.
+
+183
+00:13:49,567 --> 00:13:55,000
+Most brands talk about features. The ones that win hearts talk about benefits.
+
+184
+00:13:55,267 --> 00:13:58,933
+Every purchase is shaped by three things in the buyer's head.
+
+185
+00:13:59,200 --> 00:14:01,933
+Motivation. What need is pushing them?
+
+186
+00:14:02,200 --> 00:14:08,167
+Perception. What do they believe about you? A better product can lose to one that just seems better.
+
+187
+00:14:08,433 --> 00:14:16,000
+And memory. Jingles, logos, and rewards like loyalty points build memories that bring people back.
+
+188
+00:14:16,267 --> 00:14:19,100
+Chapter seven. Growing fast.
+
+189
+00:14:19,367 --> 00:14:25,967
+Our example is VoiceGen, an A.I. app that helps people practise speech therapy every day.
+
+190
+00:14:26,233 --> 00:14:33,167
+It helps stroke survivors, children with autism, and people who stammer, in Hindi and regional languages.
+
+191
+00:14:33,433 --> 00:14:38,033
+But it's new, and nobody knows it. How does it earn trust and grow?
+
+192
+00:14:38,300 --> 00:14:41,633
+A new company is like a stranger at a job interview.
+
+193
+00:14:41,900 --> 00:14:45,433
+So it shows its credentials. This is called signaling.
+
+194
+00:14:45,700 --> 00:14:55,100
+VoiceGen added respected doctors as advisors, partnered with hospitals, shared honest early results, and got endorsements from experts.
+
+195
+00:14:55,367 --> 00:15:00,067
+This isn't pretending. It just helps people see your real value.
+
+196
+00:15:00,333 --> 00:15:01,833
+How should you launch?
+
+197
+00:15:02,100 --> 00:15:07,533
+A big bang launch goes everywhere at once. Fast, but everyone sees your mistakes.
+
+198
+00:15:07,800 --> 00:15:12,367
+A soft launch starts small. VoiceGen began with just six hospitals.
+
+199
+00:15:12,633 --> 00:15:15,733
+First impressions stick, so get it right.
+
+200
+00:15:16,000 --> 00:15:19,733
+A growth hack is a clever, cheap trick to get your first users.
+
+201
+00:15:20,000 --> 00:15:24,967
+Dropbox gave free storage for inviting friends. Jio gave free data.
+
+202
+00:15:25,233 --> 00:15:28,900
+A growth loop is a cycle where every user brings the next one.
+
+203
+00:15:29,167 --> 00:15:32,933
+VoiceGen showed doctors a dashboard of patients improving.
+
+204
+00:15:33,200 --> 00:15:36,833
+When doctors shared it, new patients asked, what tool is that?
+
+205
+00:15:37,100 --> 00:15:39,633
+The doctors became the marketing team.
+
+206
+00:15:39,900 --> 00:15:44,600
+A hack gets someone through the door. A loop makes them tell ten friends.
+
+207
+00:15:44,867 --> 00:15:48,700
+Hyper-scaling means users grow much faster than costs.
+
+208
+00:15:48,967 --> 00:15:55,833
+VoiceGen gave free licences to speech therapy colleges, so every new graduate already knows the tool.
+
+209
+00:15:56,100 --> 00:16:01,933
+Finally, build a moat, like the water around a castle, so rich copycats can't catch you.
+
+210
+00:16:02,200 --> 00:16:09,467
+VoiceGen's moats are its own clinical data, and how hard it is to support many Indian languages.
+
+211
+00:16:09,733 --> 00:16:13,633
+Chapter eight. Protecting your ideas, and the planet.
+
+212
+00:16:13,900 --> 00:16:21,567
+Your ideas are valuable, and easy to copy. The law gives four kinds of protection, called intellectual property.
+
+213
+00:16:21,833 --> 00:16:24,767
+A patent protects an invention for twenty years.
+
+214
+00:16:25,033 --> 00:16:28,633
+Whoever files first wins, so file before you launch.
+
+215
+00:16:28,900 --> 00:16:33,633
+Copyright protects creative work, like designs, code and content.
+
+216
+00:16:33,900 --> 00:16:36,600
+A trademark protects your name and logo.
+
+217
+00:16:36,867 --> 00:16:42,967
+And a trade secret, like Coca-Cola's recipe, is protected simply by keeping it secret.
+
+218
+00:16:43,233 --> 00:16:50,100
+One more warning. Free, open-source code isn't free for anything. Always read its licence.
+
+219
+00:16:50,367 --> 00:16:55,767
+Sustainability means meeting today's needs without harming future generations.
+
+220
+00:16:56,033 --> 00:16:59,867
+It balances three things: people, planet and profit.
+
+221
+00:17:00,133 --> 00:17:07,400
+And it's good business. It saves costs, attracts talent and investors, and builds loyal customers.
+
+222
+00:17:07,667 --> 00:17:16,333
+Here's the key idea. About seventy five to eighty percent of a product's environmental impact is decided when it's designed.
+
+223
+00:17:16,600 --> 00:17:21,833
+So sustainability isn't a final checkbox. It's a day one decision.
+
+224
+00:17:22,100 --> 00:17:24,567
+Use the 6Rs when designing.
+
+225
+00:17:24,833 --> 00:17:29,267
+Reduce, reuse, recycle, repair, refurbish, and rethink.
+
+226
+00:17:29,533 --> 00:17:34,733
+Which is greener, a plastic or a bamboo toothbrush? Most people say bamboo.
+
+227
+00:17:35,000 --> 00:17:41,967
+But a careful study found eighty six percent of the bamboo brush's carbon came from coal-powered factories.
+
+228
+00:17:42,233 --> 00:17:50,433
+The best design was a lasting handle with a replaceable head, since only the bristles wear out. Don't assume. Measure.
+
+229
+00:17:50,700 --> 00:17:54,300
+Chapter nine. Getting the product to customers.
+
+230
+00:17:54,567 --> 00:17:59,600
+A biscuit made in Pune is useless if the customer is in a Bihar village.
+
+231
+00:17:59,867 --> 00:18:03,200
+The path between them is called a distribution channel.
+
+232
+00:18:03,467 --> 00:18:06,733
+You can sell directly, through your own shops or website.
+
+233
+00:18:07,000 --> 00:18:10,900
+You keep more profit and control, but it costs more to run.
+
+234
+00:18:11,167 --> 00:18:14,433
+Or indirectly, through distributors and shopkeepers.
+
+235
+00:18:14,700 --> 00:18:18,767
+You reach far and fast, but give away some profit and control.
+
+236
+00:18:19,033 --> 00:18:26,400
+Many brands do both. Lenskart has its own stores, its own website, and sells on marketplaces.
+
+237
+00:18:26,667 --> 00:18:28,967
+How many shops should sell your product?
+
+238
+00:18:29,233 --> 00:18:33,133
+Cheap, everyday items, like toothpaste, should be everywhere.
+
+239
+00:18:33,400 --> 00:18:37,467
+Things people compare, like TVs, go to selected shops.
+
+240
+00:18:37,733 --> 00:18:42,733
+And luxury, like Rolex, goes to very few, to protect its image.
+
+241
+00:18:43,000 --> 00:18:49,067
+When selling to businesses, about eighty percent of revenue often comes from twenty percent of clients.
+
+242
+00:18:49,333 --> 00:18:51,433
+So keeping them matters most.
+
+243
+00:18:51,700 --> 00:18:55,700
+Farmers look after existing clients, and grow those accounts.
+
+244
+00:18:55,967 --> 00:18:58,167
+Hunters go after new clients.
+
+245
+00:18:58,433 --> 00:19:00,900
+Good sales teams need both.
+
+246
+00:19:01,167 --> 00:19:05,067
+Partners have their own interests. Watch for three problems.
+
+247
+00:19:05,333 --> 00:19:09,733
+Before signing, you can't fully judge a partner. Check them carefully.
+
+248
+00:19:10,000 --> 00:19:13,933
+After signing, they might take your promotion money and not promote.
+
+249
+00:19:14,200 --> 00:19:16,500
+Use mystery shoppers and audits.
+
+250
+00:19:16,767 --> 00:19:23,533
+And free-riding. One shop spends time explaining your product, then the customer buys it cheaper elsewhere.
+
+251
+00:19:23,800 --> 00:19:26,200
+Separate territories help.
+
+252
+00:19:26,467 --> 00:19:29,367
+Chapter ten. Customer service.
+
+253
+00:19:29,633 --> 00:19:36,033
+A customer ordered baby items from a quick delivery app, promised in ten minutes. It took an hour.
+
+254
+00:19:36,300 --> 00:19:41,067
+The tracking kept changing, and every support agent made her repeat her story.
+
+255
+00:19:41,333 --> 00:19:46,933
+A refund doesn't fix this. Technology, delivery and support all failed together.
+
+256
+00:19:47,200 --> 00:19:50,367
+Customer service is everyone's job.
+
+257
+00:19:50,633 --> 00:19:53,533
+Customers hire products to get a job done.
+
+258
+00:19:53,800 --> 00:19:57,667
+Starbucks doesn't just sell coffee. It sells a place to relax.
+
+259
+00:19:57,933 --> 00:20:00,567
+Ola sells peace of mind getting around.
+
+260
+00:20:00,833 --> 00:20:05,833
+Understand the real job, and you can design better service from the start.
+
+261
+00:20:06,100 --> 00:20:08,367
+Service happens in three moments.
+
+262
+00:20:08,633 --> 00:20:12,067
+Before buying, people research online and read reviews.
+
+263
+00:20:12,333 --> 00:20:15,167
+Good content and reviews are service too.
+
+264
+00:20:15,433 --> 00:20:19,600
+Then the experience itself, where every team must keep the promise.
+
+265
+00:20:19,867 --> 00:20:23,100
+After buying, people often wonder, did I choose right?
+
+266
+00:20:23,367 --> 00:20:26,767
+Follow-ups and helpful content reassure them.
+
+267
+00:20:27,033 --> 00:20:34,300
+Every customer has a zone of tolerance. It's the range between what they hope for, and the minimum they'll accept.
+
+268
+00:20:34,567 --> 00:20:36,767
+Below the minimum, they complain.
+
+269
+00:20:37,033 --> 00:20:39,467
+Inside the zone, they're satisfied.
+
+270
+00:20:39,733 --> 00:20:41,900
+Above their hopes, they're delighted.
+
+271
+00:20:42,167 --> 00:20:47,533
+But be careful. Deliver in six minutes once, and they'll expect six minutes every time.
+
+272
+00:20:47,800 --> 00:20:52,267
+Aim for steady reliability, with the odd pleasant surprise.
+
+273
+00:20:52,533 --> 00:20:54,767
+To measure service, use RATER.
+
+274
+00:20:55,033 --> 00:20:59,933
+Reliability, assurance, tangibles, empathy, and responsiveness.
+
+275
+00:21:00,200 --> 00:21:02,900
+Chapter eleven. Pricing.
+
+276
+00:21:03,167 --> 00:21:09,333
+Price isn't just money. It's everything a customer gives up: money, time, effort, and risk.
+
+277
+00:21:09,600 --> 00:21:14,233
+And pricing is special. Product, promotion and shops all cost money.
+
+278
+00:21:14,500 --> 00:21:17,967
+Price is the only part that brings money in.
+
+279
+00:21:18,233 --> 00:21:20,533
+There are three ways to set a price.
+
+280
+00:21:20,800 --> 00:21:24,333
+Value-based. Price on what customers believe it's worth.
+
+281
+00:21:24,600 --> 00:21:30,833
+Ray-Ban sunglasses cost about sixteen hundred rupees to make, and sell for sixteen thousand.
+
+282
+00:21:31,100 --> 00:21:36,767
+Cost-based. Add a margin to your cost. Simple, but you may leave money on the table.
+
+283
+00:21:37,033 --> 00:21:42,833
+Competition-based. Price below rivals, like Jio, or above them, like the iPhone.
+
+284
+00:21:43,100 --> 00:21:48,667
+Start from the customer where you can. And keep price consistent with your positioning.
+
+285
+00:21:48,933 --> 00:21:53,633
+Anchoring means showing a high price first, so the real price feels like a deal.
+
+286
+00:21:53,900 --> 00:21:59,600
+A fifteen thousand rupee wedding cake makes the forty five hundred rupee one feel affordable.
+
+287
+00:21:59,867 --> 00:22:03,300
+Some shops, like D-Mart, keep fair prices every day.
+
+288
+00:22:03,567 --> 00:22:09,967
+Others run big sales, which create urgency, but teach customers to wait for discounts.
+
+289
+00:22:10,233 --> 00:22:15,433
+Price elasticity asks, if the price changes, how much does demand change?
+
+290
+00:22:15,700 --> 00:22:21,833
+For petrol and medicines, people buy anyway. Demand barely moves. Don't discount these.
+
+291
+00:22:22,100 --> 00:22:25,267
+For pizza or holidays, there are many choices.
+
+292
+00:22:25,533 --> 00:22:28,533
+A discount can bring many more buyers.
+
+293
+00:22:28,800 --> 00:22:32,167
+For a brand new product, there are two classic moves.
+
+294
+00:22:32,433 --> 00:22:35,833
+Skimming means starting high, then lowering over time.
+
+295
+00:22:36,100 --> 00:22:43,300
+The first iPhone dropped from five hundred and ninety nine dollars to one ninety nine, winning new buyers each time.
+
+296
+00:22:43,567 --> 00:22:51,433
+Penetration means starting low to win the market fast, like Jio's almost free data. You need deep pockets.
+
+297
+00:22:51,700 --> 00:22:53,033
+Let's recap.
+
+298
+00:22:53,300 --> 00:22:56,333
+Know who you're selling to. Promote with a clear goal.
+
+299
+00:22:56,600 --> 00:23:00,300
+Build trust through your brand. Get found on search and social.
+
+300
+00:23:00,567 --> 00:23:10,333
+Understand how people decide. Grow smartly, protect your ideas and the planet, get the product to people, serve them well, and price it right.
+
+301
+00:23:10,600 --> 00:23:15,833
+A great product deserves the right customers, the right message, and the right price.
+
+302
+00:23:16,100 --> 00:23:18,167
+Thanks for watching!
