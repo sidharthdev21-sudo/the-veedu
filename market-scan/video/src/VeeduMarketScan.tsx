@@ -8,9 +8,12 @@ import { allCues } from "./captions";
 import { SceneTiming, VO_LEAD_IN, buildTimeline, totalFrames } from "./timeline";
 import { SCENES } from "./scenes";
 import { SAFE } from "./theme";
+import { WireframeScene, wireframeFor } from "./design/Wireframe";
 
 export type VeeduProps = {
   showCaptions: boolean;
+  /** Gate 1: render every scene as a grey low-fidelity wireframe (no colour, no motion). */
+  wireframe?: boolean;
   timeline?: SceneTiming[];
   voFiles?: Record<number, string>;
   music?: string | null;
@@ -50,7 +53,7 @@ const Music: React.FC<{ src: string; voWindows: [number, number][] }> = ({ src, 
   return <Audio src={staticFile(src)} loop volume={(duck ? 0.05 : 0.12) * fade} />;
 };
 
-export const VeeduMarketScan: React.FC<VeeduProps> = ({ showCaptions, timeline: tl, voFiles = {}, music }) => {
+export const VeeduMarketScan: React.FC<VeeduProps> = ({ showCaptions, wireframe = false, timeline: tl, voFiles = {}, music }) => {
   const timeline = tl ?? buildTimeline();
   const cues = allCues(timeline);
   let acc = 0;
@@ -67,14 +70,14 @@ export const VeeduMarketScan: React.FC<VeeduProps> = ({ showCaptions, timeline: 
           const Scene = SCENES[i];
           return (
             <Series.Sequence key={t.key} name={`${String(t.n).padStart(2, "0")} ${t.key}`} durationInFrames={t.durationInFrames}>
-              <Scene dur={t.durationInFrames} />
+              {wireframe ? <WireframeScene w={wireframeFor(t.n)} /> : <Scene dur={t.durationInFrames} />}
               {voFiles[t.n] ? <Audio src={staticFile(voFiles[t.n])} from={VO_LEAD_IN} /> : null}
             </Series.Sequence>
           );
         })}
       </Series>
       {music ? <Music src={music} voWindows={Object.keys(voFiles).length ? voWindows : []} /> : null}
-      {showCaptions ? <Captions cues={cues} bottom={SAFE} /> : null}
+      {showCaptions && !wireframe ? <Captions cues={cues} bottom={SAFE} /> : null}
     </AbsoluteFill>
   );
 };
