@@ -54,6 +54,8 @@ npm run docs
 
 ## Add your voiceover
 
+The main video ships with a **synthetic placeholder voiceover** in `video/public/voiceover/` (Piper TTS, a CC BY-SA 4.0 British voice; credited in `SOURCES.md`). To regenerate it after editing the script, run `bash scripts/make-voiceover.sh` from `video/` (needs Python 3, ffmpeg and internet access to GitHub). To use your own voice, replace those files:
+
 1. Record one file per scene, named `scene-01.mp3` … `scene-21.mp3` (reel: `reel-01.mp3` … `reel-07.mp3`). Read from `voiceover/script.md`.
 2. Put them in `video/public/voiceover/`.
 3. Reopen Studio or render. Each scene's length now follows its audio (via `calculateMetadata`), and the captions stretch to match.

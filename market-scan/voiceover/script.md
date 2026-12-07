@@ -1,6 +1,6 @@
 # The Veedu: Kerala Homestay Market Scan · Voiceover script
 
-Plain spoken English, ~150 words/min. 759 words in total; runtime 6:36 without recorded audio.
+Plain spoken English, ~150 words/min. 759 words in total; runtime 6:42 without recorded audio.
 
 **Recording tips:** record one file per scene as `video/public/voiceover/scene-NN.mp3` (e.g. `scene-01.mp3`). Scene lengths then follow your audio automatically. No need to pad with silence: the video adds a short lead-in before each file and ~1.5 s of stillness after it. Reel files: reel-01.mp3 … reel-07.mp3.
 
@@ -8,13 +8,13 @@ Edit the text in `video/src/script.ts` (this file is generated from it by `npx t
 
 ## Scene 1: Hook
 
-Target: 8.7 s · 18 words
+Target: 9.0 s · 18 words
 
 > Twenty-five point nine million visits to Kerala last year. A record. Yet verified homestays are hard to find.
 
 ## Scene 2: Meet The Veedu
 
-Target: 12.0 s · 25 words
+Target: 12.6 s · 25 words
 
 > Meet The Veedu. Veedu means home in Malayalam. It is a homestay platform made only for Kerala: verified, owner-hosted homes, with local experiences built in.
 
@@ -26,7 +26,7 @@ Target: 10.0 s · 20 words
 
 ## Scene 4: Market pulse
 
-Target: 20.0 s · 46 words
+Target: 22.2 s · 46 words
 
 > Start with demand. Kerala had twenty-five million domestic visits in 2025, up almost thirteen percent. Foreign visits grew eleven percent, but remain below 2019. Tourism earned over fifty thousand crore. And Ernakulam, home to Kochi, is the gateway: second for Indian visitors, first for foreign ones.
 
@@ -62,7 +62,7 @@ Target: 28.0 s · 53 words
 
 ## Scene 10: Competitive landscape
 
-Target: 18.0 s · 37 words
+Target: 18.5 s · 37 words
 
 > Who else is in the game? Global and Indian travel sites, premium villa brands, the government directory, host associations and travel agents. But no Kerala-only platform dominates. The real competitor is fragmentation: Instagram, WhatsApp and generic sites.
 
@@ -92,7 +92,7 @@ Target: 26.0 s · 47 words
 
 ## Scene 15: SWOT
 
-Target: 20.0 s · 46 words
+Target: 22.1 s · 46 words
 
 > Now, the mirror. Strengths: a Kochi-based founder, a live prototype and a Kerala-only focus. Weaknesses: no inventory, no reviews and no brand yet. Opportunities: record demand, and thousands of hosts with no online presence. Threats: big platforms copying us, guests booking hosts directly, and the weather.
 
@@ -122,7 +122,7 @@ Target: 14.0 s · 26 words
 
 ## Scene 20: Outro
 
-Target: 7.0 s · 13 words
+Target: 7.5 s · 13 words
 
 > The Veedu. Your home in Kerala. See the live prototype at the link.
 

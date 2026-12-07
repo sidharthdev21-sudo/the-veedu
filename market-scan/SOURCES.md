@@ -35,3 +35,7 @@ Shown on screen in Scene 21. Status of every number is in `video/src/data/market
 - Gulf News figures (receipts, GCC visitors) were given in the brief as verified; not re-fetched in this pass.
 - AirROI, Onmanorama (Dec 2025) and Kerala HATS figures came from search-result summaries; the pages could not be opened from the build environment.
 - "Secondary research" = a ChatGPT-compiled market overview (Dec 2026); its unconfirmed figures are tagged on screen.
+
+## Audio
+
+- Placeholder voiceover (main video): synthetic speech from the Piper TTS voice "en_GB southern_english_female (low)", trained on the OpenSLR 83 corpus (CC BY-SA 4.0, http://www.openslr.org/83/). Made with `video/scripts/make-voiceover.sh`. Replace it with your own recording.

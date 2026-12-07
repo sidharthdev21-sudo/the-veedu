@@ -1,6 +1,7 @@
 // Scene timing. Edit minSec / vo in script.ts; durations follow automatically.
 // Rule (brief §5): duration = VO words ÷ 2.5 words/s + 1.5 s, never below the scene minimum.
-// When public/voiceover/scene-NN.mp3 exists, the audio length wins (see Root.tsx calculateMetadata).
+// When public/voiceover/scene-NN.mp3 exists, the audio length replaces the word estimate,
+// still never below the scene minimum (see VeeduMarketScan.tsx calculateMetadata).
 import { FPS } from "./theme";
 import { SCRIPT, SceneScript, wordCount } from "./script";
 
@@ -19,7 +20,8 @@ export const buildTimeline = (audio: Record<number, number> = {}, script: SceneS
     const a = audio[s.n];
     if (a) {
       const voFrames = Math.ceil(a * FPS);
-      return { key: s.key, n: s.n, durationInFrames: VO_LEAD_IN + voFrames + TAIL_STILL + 15, voFrames, audioSec: a };
+      const durationInFrames = Math.max(Math.ceil(s.minSec * FPS), VO_LEAD_IN + voFrames + TAIL_STILL + 15);
+      return { key: s.key, n: s.n, durationInFrames, voFrames, audioSec: a };
     }
     const durationInFrames = sceneFramesFromWords(s.vo, s.minSec);
     const natural = Math.ceil((wordCount(s.vo) / WORDS_PER_SEC) * FPS);

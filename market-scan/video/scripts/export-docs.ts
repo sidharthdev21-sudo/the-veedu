@@ -7,10 +7,23 @@ import { buildTimeline, totalFrames } from "../src/timeline";
 import { allCues } from "../src/captions";
 import { SOURCES } from "../src/scenes/s17-21";
 import { FPS } from "../src/theme";
+import { ALL_FORMATS, FilePathSource, Input } from "mediabunny";
 
 const root = path.resolve(__dirname, "..");
 const top = path.resolve(root, "..");
-const timeline = buildTimeline();
+// Voiceover files in public/voiceover/ set scene lengths, exactly as in the video.
+const voDurations = async () => {
+  const audio: Record<number, number> = {};
+  for (const s of SCRIPT) {
+    const f = path.join(root, "public", "voiceover", `scene-${String(s.n).padStart(2, "0")}.mp3`);
+    if (fs.existsSync(f)) audio[s.n] = await new Input({ formats: ALL_FORMATS, source: new FilePathSource(f) }).computeDuration();
+  }
+  return audio;
+};
+
+const main = async () => {
+const audio = await voDurations();
+const timeline = buildTimeline(audio);
 
 // ---- SRT ----
 const ts = (frame: number) => {
@@ -60,6 +73,11 @@ src += [
 src += `\n\n## Notes\n\n- Gulf News figures (receipts, GCC visitors) were given in the brief as verified; not re-fetched in this pass.\n`;
 src += `- AirROI, Onmanorama (Dec 2025) and Kerala HATS figures came from search-result summaries; the pages could not be opened from the build environment.\n`;
 src += `- "Secondary research" = a ChatGPT-compiled market overview (Dec 2026); its unconfirmed figures are tagged on screen.\n`;
+src += `\n## Audio\n\n- Placeholder voiceover (main video): synthetic speech from the Piper TTS voice "en_GB southern_english_female (low)", trained on the OpenSLR 83 corpus (CC BY-SA 4.0, http://www.openslr.org/83/). Made with \`video/scripts/make-voiceover.sh\`. Replace it with your own recording.\n`;
 fs.writeFileSync(path.join(top, "SOURCES.md"), src);
 
 console.log(`srt cues: ${allCues(timeline).length}, words: ${words}, runtime: ${total.toFixed(1)} s`);
+console.log(`voiceover files used: ${Object.keys(audio).length}`);
+};
+
+main();
