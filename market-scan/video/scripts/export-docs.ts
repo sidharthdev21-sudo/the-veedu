@@ -29,7 +29,7 @@ const words = SCRIPT.reduce((a, s) => a + wordCount(s.vo), 0);
 let md = `# The Veedu: Kerala Homestay Market Scan · Voiceover script\n\n`;
 md += `Plain spoken English, ~150 words/min. ${words} words in total; runtime ${Math.floor(total / 60)}:${String(Math.round(total % 60)).padStart(2, "0")} without recorded audio.\n\n`;
 md += `**Recording tips:** record one file per scene as \`video/public/voiceover/scene-NN.mp3\` (e.g. \`scene-01.mp3\`). `;
-md += `Scene lengths then follow your audio automatically. Leave ~0.5 s of silence at the start; the video adds ~1.5 s of stillness after you stop.\n\n`;
+md += `Scene lengths then follow your audio automatically. No need to pad with silence: the video adds a short lead-in before each file and ~1.5 s of stillness after it. Reel files: reel-01.mp3 … reel-07.mp3.\n\n`;
 md += `Edit the text in \`video/src/script.ts\` (this file is generated from it by \`npx tsx scripts/export-docs.ts\`).\n\n`;
 SCRIPT.forEach((s, i) => {
   md += `## Scene ${s.n}: ${s.title}\n\n`;

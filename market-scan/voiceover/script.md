@@ -2,7 +2,7 @@
 
 Plain spoken English, ~150 words/min. 759 words in total; runtime 6:36 without recorded audio.
 
-**Recording tips:** record one file per scene as `video/public/voiceover/scene-NN.mp3` (e.g. `scene-01.mp3`). Scene lengths then follow your audio automatically. Leave ~0.5 s of silence at the start; the video adds ~1.5 s of stillness after you stop.
+**Recording tips:** record one file per scene as `video/public/voiceover/scene-NN.mp3` (e.g. `scene-01.mp3`). Scene lengths then follow your audio automatically. No need to pad with silence: the video adds a short lead-in before each file and ~1.5 s of stillness after it. Reel files: reel-01.mp3 … reel-07.mp3.
 
 Edit the text in `video/src/script.ts` (this file is generated from it by `npx tsx scripts/export-docs.ts`).
 
