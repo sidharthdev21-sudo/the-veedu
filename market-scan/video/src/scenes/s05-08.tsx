@@ -177,7 +177,7 @@ export const etop = (() => {
 const OTTag: React.FC<{ ot: OT }> = ({ ot }) => {
   const bg = ot === "O" ? C.green : ot === "T" ? threat : C.mist;
   return (
-    <span style={{ fontFamily: sans, fontSize: T.small, fontWeight: 800, color: "#FFFFFF", background: bg, borderRadius: 8, padding: "2px 12px", whiteSpace: "nowrap" }}>
+    <span style={{ fontFamily: sans, fontSize: T.small, fontWeight: 800, color: C.white, background: bg, borderRadius: 8, padding: "2px 12px", whiteSpace: "nowrap" }}>
       {ot === "O" ? "Opportunity" : ot === "T" ? "Threat" : "O / T"}
     </span>
   );
@@ -211,7 +211,7 @@ export const S07Pestel: React.FC<SceneProps> = ({ dur }) => {
             return (
               <div key={p.key} style={{
                 height: 74, boxSizing: "border-box", borderRadius: 14, display: "flex", alignItems: "center", gap: 14, padding: "0 18px",
-                background: on ? C.teal : "#FFFFFF", border: `2px solid ${on ? C.teal : alpha(C.mist, 0.8)}`,
+                background: on ? C.teal : C.white, border: `2px solid ${on ? C.teal : alpha(C.mist, 0.8)}`,
                 ...reveal(frame, 6 + i * 4, 14, 10), filter: seen ? undefined : "opacity(0.45)",
               }}>
                 <span style={{ fontFamily: serif, fontSize: 40, fontWeight: 700, width: 54, color: on ? C.cream : C.teal }}>{p.key}</span>
@@ -261,7 +261,7 @@ export const S07Pestel: React.FC<SceneProps> = ({ dur }) => {
                   { k: "Threats", v: etop.T, c: threat },
                 ].map((b) => (
                   <div key={b.k} style={{ width: `${(b.v / total) * 100}%`, background: b.c, display: "flex", alignItems: "center", justifyContent: "center",
-                    fontFamily: sans, fontSize: T.small, fontWeight: 800, color: "#FFFFFF", whiteSpace: "nowrap", overflow: "hidden" }}>
+                    fontFamily: sans, fontSize: T.small, fontWeight: 800, color: C.white, whiteSpace: "nowrap", overflow: "hidden" }}>
                     {b.k} {b.v}
                   </div>
                 ))}
@@ -287,7 +287,7 @@ const ForceCard: React.FC<{ f: Force; center?: boolean; w: number }> = ({ f: fo,
   return (
     <div style={{
       position: "absolute", left: fo.x, top: fo.y, width: w, height: 160, boxSizing: "border-box", borderRadius: 16,
-      background: center ? C.teal : "#FFFFFF", border: `2px solid ${center ? C.teal : alpha(C.mist, 0.8)}`, padding: "12px 20px",
+      background: center ? C.teal : C.white, border: `2px solid ${center ? C.teal : alpha(C.mist, 0.8)}`, padding: "12px 20px",
       fontFamily: sans, color: center ? C.cream : C.ink, ...reveal(frame, fo.at, 18),
     }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>

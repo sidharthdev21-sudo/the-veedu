@@ -79,9 +79,9 @@ export const CANVAS = [
 ];
 
 const ERRC: { k: string; items: string[]; color: string; bg: string }[] = [
-  { k: "Eliminate", color: C.ink, bg: "#FFFFFF", items: ["Hotel and resort inventory", "Flights and package clutter"] },
-  { k: "Reduce", color: C.gold, bg: "#FFFFFF", items: ["Host commission vs OTAs (validate 10–15%)", "Geographic breadth: one cluster first"] },
-  { k: "Raise", color: C.green, bg: "#FFFFFF", items: ["Verification and trust", "Host support", "Local knowledge"] },
+  { k: "Eliminate", color: C.ink, bg: C.white, items: ["Hotel and resort inventory", "Flights and package clutter"] },
+  { k: "Reduce", color: C.gold, bg: C.white, items: ["Host commission vs OTAs (validate 10–15%)", "Geographic breadth: one cluster first"] },
+  { k: "Raise", color: C.green, bg: C.white, items: ["Verification and trust", "Host support", "Local knowledge"] },
   { k: "Create", color: C.terracotta, bg: alpha(C.terracotta, 0.06), items: [
     "“Kerala Certified Homestay” badge tied to state classification",
     "Stay + experience bundles (cooking, canoe, Kathakali)",
@@ -157,7 +157,7 @@ export const S15Swot: React.FC<SceneProps> = ({ dur }) => {
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18, height: 600 }}>
         {SWOT.map((q, i) => (
           <div key={q.k} style={{
-            position: "relative", borderRadius: 16, padding: "14px 26px", background: "#FFFFFF", border: `2px solid ${alpha(C.mist, 0.8)}`,
+            position: "relative", borderRadius: 16, padding: "14px 26px", background: C.white, border: `2px solid ${alpha(C.mist, 0.8)}`,
             borderLeft: `10px solid ${q.c}`, fontFamily: sans, ...reveal(frame, 20 + i * 30, 18),
           }}>
             <div style={{ display: "flex", alignItems: "baseline", gap: 14 }}>
@@ -196,7 +196,7 @@ export const S16Tows: React.FC<SceneProps> = ({ dur }) => {
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18, height: 600 }}>
         {TOWS.map((q, i) => (
           <div key={q.k} style={{
-            borderRadius: 16, padding: "20px 28px", background: q.k === "SO" ? C.teal : "#FFFFFF",
+            borderRadius: 16, padding: "20px 28px", background: q.k === "SO" ? C.teal : C.white,
             color: q.k === "SO" ? C.cream : C.ink, border: `2px solid ${q.k === "SO" ? C.teal : alpha(C.mist, 0.8)}`,
             fontFamily: sans, ...reveal(frame, 20 + i * 40, 20),
           }}>

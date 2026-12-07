@@ -112,7 +112,7 @@ export const Chip: React.FC<{ children: React.ReactNode; tone?: "teal" | "veedu"
   children, tone = "plain", style,
 }) => {
   const tones = {
-    plain: { bg: "#FFFFFF", fg: C.ink, bd: alpha(C.mist, 0.9) },
+    plain: { bg: C.white, fg: C.ink, bd: alpha(C.mist, 0.9) },
     teal: { bg: C.teal, fg: C.cream, bd: C.teal },
     veedu: { bg: C.terracotta, fg: C.cream, bd: C.terracotta },
     gold: { bg: alpha(C.gold, 0.16), fg: C.ink, bd: C.gold },
@@ -188,7 +188,7 @@ export const SoWhatBand: React.FC<{ text: React.ReactNode; at: number }> = ({ te
   return (
     <div style={{
       position: "absolute", left: SAFE, top: L.soWhatTop, width: CONTENT_W, boxSizing: "border-box",
-      borderLeft: `10px solid ${C.terracotta}`, background: "#FFFFFF", borderRadius: "0 14px 14px 0",
+      borderLeft: `10px solid ${C.terracotta}`, background: C.white, borderRadius: "0 14px 14px 0",
       padding: "14px 28px", fontFamily: sans, fontSize: T.body, lineHeight: 1.25, color: C.ink,
       boxShadow: `0 6px 24px ${alpha(C.ink, 0.06)}`,
       opacity: p, translate: `${(1 - p) * -30}px 0px`,

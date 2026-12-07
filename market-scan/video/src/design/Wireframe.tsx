@@ -2,10 +2,10 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { WIREFRAMES, WireScene, Box } from "./wireframes";
-import { zone } from "./tokens";
+import { zone, color, wireframeGrey } from "./tokens";
 import { sans } from "../theme";
 
-const G = { bg: "#EDEDEA", deepBg: "#3B3D3C", box: "#D3D4D0", boxDeep: "#5A5D5B", line: "#8E918D", text: "#3A3C3B", textDeep: "#E4E5E2" };
+const G = wireframeGrey;
 
 const BoxView: React.FC<{ b: Box; deep?: boolean }> = ({ b, deep }) => {
   const kind = b.kind ?? "box";
@@ -31,8 +31,8 @@ export const WireframeScene: React.FC<{ w: WireScene }> = ({ w }) => {
   return (
     <AbsoluteFill style={{ background: deep ? G.deepBg : G.bg }}>
       {/* zone guides and safe margins */}
-      {guides.map((y, i) => <div key={i} style={{ position: "absolute", left: 0, right: 0, top: y, borderTop: `1px dashed ${deep ? "#6b6e6c" : "#c2c4bf"}` }} />)}
-      {[96, 1824].map((x) => <div key={x} style={{ position: "absolute", top: 0, bottom: 0, left: x, borderLeft: `1px dashed ${deep ? "#6b6e6c" : "#c2c4bf"}` }} />)}
+      {guides.map((y, i) => <div key={i} style={{ position: "absolute", left: 0, right: 0, top: y, borderTop: `1px dashed ${deep ? G.guideDeep : G.guide}` }} />)}
+      {[96, 1824].map((x) => <div key={x} style={{ position: "absolute", top: 0, bottom: 0, left: x, borderLeft: `1px dashed ${deep ? G.guideDeep : G.guide}` }} />)}
       <div style={{ position: "absolute", left: 96, top: 34, fontFamily: sans, fontWeight: 800, fontSize: 24, color: deep ? G.textDeep : G.text }}>
         {w.id.toUpperCase()} · {w.template} · {w.name}
       </div>
@@ -61,7 +61,7 @@ export const sheetSize = () => {
   return { width: Math.round(SHEET.cols * tileW + (SHEET.cols + 1) * SHEET.gap), height: Math.round(rows * (tileH + SHEET.label) + (rows + 1) * SHEET.gap) };
 };
 export const LofiContactSheet: React.FC = () => (
-  <AbsoluteFill style={{ background: "#F7F1E3" }}>
+  <AbsoluteFill style={{ background: color.cream }}>
     {WIREFRAMES.map((w, i) => {
       const c = i % SHEET.cols;
       const r = Math.floor(i / SHEET.cols);
@@ -69,8 +69,8 @@ export const LofiContactSheet: React.FC = () => (
       const y = SHEET.gap + r * (tileH + SHEET.label + SHEET.gap);
       return (
         <div key={w.id} style={{ position: "absolute", left: x, top: y, width: tileW }}>
-          <div style={{ height: SHEET.label, fontFamily: sans, fontWeight: 800, fontSize: 22, color: "#1E2A2A" }}>{w.id.toUpperCase()} · {w.name}</div>
-          <div style={{ width: tileW, height: tileH, overflow: "hidden", position: "relative", border: "1px solid #c2c4bf" }}>
+          <div style={{ height: SHEET.label, fontFamily: sans, fontWeight: 800, fontSize: 22, color: color.ink }}>{w.id.toUpperCase()} · {w.name}</div>
+          <div style={{ width: tileW, height: tileH, overflow: "hidden", position: "relative", border: `1px solid ${G.guide}` }}>
             <div style={{ width: 1920, height: 1080, transform: `scale(${SHEET.scale})`, transformOrigin: "0 0", position: "absolute" }}><WireframeScene w={w} /></div>
           </div>
         </div>

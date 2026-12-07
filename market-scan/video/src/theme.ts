@@ -1,16 +1,19 @@
+import { color } from "./design/tokens";
 import { loadFont as loadFraunces } from "@remotion/google-fonts/Fraunces";
 import { loadFont as loadManrope } from "@remotion/google-fonts/Manrope";
 import { loadFont as loadManjari } from "@remotion/google-fonts/Manjari";
 
 // ---- Palette: use nothing else ----
+// Legacy palette for the reel and old thumbnail: every value comes from design/tokens.ts.
 export const C = {
-  teal: "#0E5E5A", // Backwater Teal (primary)
-  green: "#2F7D4F", // Monsoon Green (opportunity)
-  terracotta: "#C8643B", // Laterite Terracotta (The Veedu, always)
-  gold: "#C9A227", // Kasavu Gold (dividers, highlights)
-  cream: "#F7F1E3", // Coconut Cream (background)
-  ink: "#1E2A2A", // Ink (text)
-  mist: "#9AA9A6", // Mist (secondary text, gridlines)
+  teal: color.teal,
+  green: color.green,
+  terracotta: color.terracotta,
+  gold: color.gold,
+  cream: color.cream,
+  ink: color.ink,
+  mist: color.mist,
+  white: color.surface,
 } as const;
 
 export const threat = "rgba(200,100,59,0.7)"; // Terracotta @ 70%

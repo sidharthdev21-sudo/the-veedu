@@ -125,7 +125,7 @@ const StatCard: React.FC<{ at: number; label: string; children: React.ReactNode;
   const frame = useCurrentFrame();
   return (
     <div style={{
-      width: 414, height: 250, boxSizing: "border-box", background: "#FFFFFF", borderRadius: 18, padding: "20px 26px",
+      width: 414, height: 250, boxSizing: "border-box", background: C.white, borderRadius: 18, padding: "20px 26px",
       borderTop: `6px solid ${accent}`, display: "flex", flexDirection: "column", justifyContent: "space-between", fontFamily: sans,
       boxShadow: `0 6px 24px ${alpha(C.ink, 0.05)}`, ...reveal(frame, at, 18),
     }}>

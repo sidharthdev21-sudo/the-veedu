@@ -22,7 +22,7 @@ export const Thumbnail: React.FC = () => (
       </div>
       <div style={{ fontFamily: sans, fontSize: T.small, fontWeight: 700, color: C.teal, marginTop: 30 }}>Product case study by Sid</div>
     </div>
-    <div style={{ position: "absolute", left: 880, top: 170, padding: 28, background: "#FFFFFF", borderRadius: 24, boxShadow: `0 10px 40px ${alpha(C.ink, 0.08)}` }}>
+    <div style={{ position: "absolute", left: 880, top: 170, padding: 28, background: C.white, borderRadius: 24, boxShadow: `0 10px 40px ${alpha(C.ink, 0.08)}` }}>
         <TwoByTwoMap width={880} height={640} points={COMPACT_POSITIONS} start={-400} glowAt={-300} glowRect={[7.5, 7.9, 10, 10]}
           xAxis={["Generic", "Kerala-specialised"]} yAxis={["Transactional", "Authentic home"]} />
     </div>

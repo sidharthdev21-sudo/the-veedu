@@ -2,7 +2,7 @@
 // why-this-framework line, mini route, content zone, So-what band, caption zone and wave line.
 // Every colour, size and timing comes from design/tokens.ts.
 import React, { createContext, useContext } from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
 import { color, type, zone, motion, STOPS, stopOf, grid } from "../design/tokens";
 import { RouteMap, SoWhatBand, text, EASE } from "../design/components";
 import { VoCue, spokenAt } from "../vo";
@@ -41,14 +41,53 @@ export const Wave: React.FC<{ tone?: "light" | "dark" }> = ({ tone = "light" }) 
   );
 };
 
-/** Gate 2: plain fade in / out at scene edges (the water wipe arrives at Gate 3). */
+const LAST_SCENE = 21;
+const chapterOf = (n: number) => stopOf(n);
+const chapterName = (n: number) => {
+  const s = chapterOf(n);
+  return s === 0 ? "Departure" : s === 8 ? "Arrival" : `Stop ${s} · ${STOPS[s - 1].name}`;
+};
+
+/** Water wipe (design brief 6.7): a teal band with wavy edges and a boat on its leading edge sweeps
+ *  left to right across a chapter change, half at the end of the old scene, half at the start of the new one. */
+const WaterBand: React.FC<{ p: number; label: string }> = ({ p, label }) => {
+  const W = 1920, E = 90; // edge depth
+  const left = -W - 2 * E + p * (2 * W + 4 * E); // p 0 → off-screen left, 0.5 → covering, 1 → off-screen right
+  const right = left + W + 2 * E;
+  const seg = 1080 / 6;
+  // smooth scalloped edges: right edge top → bottom, left edge bottom → top
+  const rightEdge = Array.from({ length: 6 }, (_, i) => `Q ${right - (i % 2 ? 0 : E)} ${(i + 0.5) * seg} ${right - E / 2} ${(i + 1) * seg}`).join(" ");
+  const leftEdge = Array.from({ length: 6 }, (_, i) => `Q ${left + (i % 2 ? E : 0)} ${1080 - (i + 0.5) * seg} ${left + E / 2} ${1080 - (i + 1) * seg}`).join(" ");
+  const cover = interpolate(Math.abs(p - 0.5), [0, 0.12], [1, 0], clamp);
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+        <path d={`M ${left + E / 2} 0 L ${right - E / 2} 0 ${rightEdge} L ${left + E / 2} 1080 ${leftEdge} Z`} fill={color.teal} />
+        <g transform={`translate(${right - E / 2 - 60}, 500) scale(1.6)`}><path d="M0 14 H72 L60 30 H12 Z" fill={color.cream} /><path d="M36 14 V-10 L56 10 H36" fill={color.gold} /></g>
+      </svg>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: cover }}>
+        <div style={text(type.h1, { color: color.cream })}>{label}</div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+/** Scene edges: soft fades inside a chapter, the water wipe across chapters. */
 export const SceneFade: React.FC<{ children: React.ReactNode; bg: string }> = ({ children, bg }) => {
   const frame = useCurrentFrame();
-  const { dur } = useScene();
-  const o = interpolate(frame, [0, motion.exit, dur - motion.exit, dur], [0, 1, 1, 0], clamp);
+  const { dur, n } = useScene();
+  const wipeIn = n > 1 && chapterOf(n) !== chapterOf(n - 1);
+  const wipeOut = n < LAST_SCENE && chapterOf(n + 1) !== chapterOf(n);
+  const OUT = 15;
+  const inO = wipeIn ? 1 : interpolate(frame, [0, motion.exit], [0, 1], clamp);
+  const outO = wipeOut ? 1 : interpolate(frame, [dur - motion.exit, dur], [1, 0], clamp);
+  const pIn = interpolate(frame, [0, motion.waterWipe], [0.5, 1], { ...clamp, easing: EASE });
+  const pOut = interpolate(frame, [dur - OUT, dur], [0, 0.5], { ...clamp, easing: Easing.in(Easing.cubic) });
   return (
     <AbsoluteFill style={{ background: bg }}>
-      <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>
+      <AbsoluteFill style={{ opacity: Math.min(inO, outO) }}>{children}</AbsoluteFill>
+      {wipeIn && frame < motion.waterWipe ? <WaterBand p={pIn} label={chapterName(n)} /> : null}
+      {wipeOut && frame >= dur - OUT ? <WaterBand p={pOut} label={chapterName(n + 1)} /> : null}
     </AbsoluteFill>
   );
 };
@@ -79,7 +118,7 @@ export const MiniRoute: React.FC<{ n: number }> = ({ n }) => {
   return (
     <div style={{ position: "absolute", left: 1920 - grid.margin - zone.miniRoute.w, top: zone.header.top }}>
       <RouteMap variant="mini" current={cur} boatFrom={prev !== cur ? prev : cur} glide={glide} />
-      <div style={text(type.meta, { color: color.mistText, textAlign: "right", marginTop: 4, fontWeight: 600 })}>
+      <div style={text(type.table, { color: color.mistText, textAlign: "right", marginTop: 2, fontWeight: 600, whiteSpace: "nowrap" })}>
         {cur >= 1 && cur <= 7 ? `Stop ${cur} of 7 · ${STOPS[cur - 1].name}` : ""}
       </div>
     </div>

@@ -37,7 +37,7 @@ export const BeachheadMap: React.FC = () => {
   const river = `M ${P(10.185, 76.43).join(" ")} Q ${P(10.12, 76.33).join(" ")} ${P(10.1, 76.27).join(" ")} T ${P(10.14, 76.19).join(" ")}`;
   const lake = `M ${P(9.995, 76.3).join(" ")} Q ${P(9.96, 76.32).join(" ")} ${P(9.93, 76.335).join(" ")}`;
   return (
-    <svg width={MAP_W} height={MAP_H} style={{ overflow: "hidden", borderRadius: 18, background: "#FFFFFF", border: `2px solid ${alpha(C.mist, 0.7)}` }}>
+    <svg width={MAP_W} height={MAP_H} style={{ overflow: "hidden", borderRadius: 18, background: C.white, border: `2px solid ${alpha(C.mist, 0.7)}` }}>
       <path d={sea} fill={alpha(C.teal, 0.12)} opacity={prog(frame, 6, 20)} />
       <path d={river} fill="none" stroke={alpha(C.teal, 0.45)} strokeWidth={6} strokeLinecap="round" opacity={prog(frame, 14, 20)} />
       <path d={lake} fill="none" stroke={alpha(C.teal, 0.45)} strokeWidth={10} strokeLinecap="round" opacity={prog(frame, 14, 20)} />
@@ -52,7 +52,7 @@ export const BeachheadMap: React.FC = () => {
             {p.airport ? (
               <rect x={x - 11} y={y - 11 - (1 - s) * 20} width={22} height={22} rx={4} fill={C.ink} />
             ) : (
-              <circle cx={x} cy={y - (1 - s) * 20} r={11} fill={C.teal} stroke="#FFFFFF" strokeWidth={3} />
+              <circle cx={x} cy={y - (1 - s) * 20} r={11} fill={C.teal} stroke={C.white} strokeWidth={3} />
             )}
             <text x={x + p.dx} y={y + p.dy} textAnchor={p.anchor} fontFamily={sans} fontSize={T.small} fontWeight={700} fill={C.ink}>{p.name}</text>
           </g>
@@ -125,11 +125,11 @@ export const S18Kpi: React.FC<SceneProps> = ({ dur }) => {
           </div>
         </div>
         <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 20 }}>
-          <div style={{ borderRadius: 16, padding: "18px 24px", background: "#FFFFFF", borderLeft: `10px solid ${C.green}`, fontFamily: sans, ...reveal(frame, cardsAt, 20) }}>
+          <div style={{ borderRadius: 16, padding: "18px 24px", background: C.white, borderLeft: `10px solid ${C.green}`, fontFamily: sans, ...reveal(frame, cardsAt, 20) }}>
             <div style={{ fontFamily: serif, fontSize: 44, fontWeight: 700, color: C.green }}>Go</div>
             <div style={{ fontSize: T.small, lineHeight: 1.32, color: C.ink }}>≥50 hosts and ≥200 bookings within 3 months of beta; commission revenue &gt; CAC by month 6.</div>
           </div>
-          <div style={{ borderRadius: 16, padding: "18px 24px", background: "#FFFFFF", borderLeft: `10px solid ${threat}`, fontFamily: sans, ...reveal(frame, cardsAt + 30, 20) }}>
+          <div style={{ borderRadius: 16, padding: "18px 24px", background: C.white, borderLeft: `10px solid ${threat}`, fontFamily: sans, ...reveal(frame, cardsAt + 30, 20) }}>
             <div style={{ fontFamily: serif, fontSize: 44, fontWeight: 700, color: C.terracotta }}>No-Go / pivot</div>
             <div style={{ fontSize: T.small, lineHeight: 1.32, color: C.ink }}>&lt;20 hosts or &lt;50 bookings in 3 months → pivot to a B2B booking engine for Kerala homestays.</div>
           </div>

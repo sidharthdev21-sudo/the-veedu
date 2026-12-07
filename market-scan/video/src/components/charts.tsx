@@ -216,7 +216,7 @@ export const TreeDiagram: React.FC<{ nodes: TreeNode[]; width: number; height: n
       </svg>
       {nodes.map((n) => {
         const tone = n.tone ?? "plain";
-        const bg = tone === "teal" ? C.teal : tone === "gold" ? alpha(C.gold, 0.18) : tone === "veedu" ? C.terracotta : "#FFFFFF";
+        const bg = tone === "teal" ? C.teal : tone === "gold" ? alpha(C.gold, 0.18) : tone === "veedu" ? C.terracotta : C.white;
         const fg = tone === "teal" || tone === "veedu" ? C.cream : C.ink;
         return (
           <div key={n.id} style={{
@@ -250,7 +250,7 @@ export const TileGrid: React.FC<{
         return (
           <div key={i} style={{
             position: "absolute", left: (i % cols) * (tw + gap), top: Math.floor(i / cols) * (th + gap), width: tw, height: th,
-            boxSizing: "border-box", borderRadius: 16, background: "#FFFFFF",
+            boxSizing: "border-box", borderRadius: 16, background: C.white,
             border: `2px solid ${focused ? C.teal : alpha(C.mist, 0.8)}`,
             ...reveal(frame, starts[i] ?? 0, 18, 16), ...(tileStyle ? tileStyle(i, focused) : {}),
           }}>{t}</div>

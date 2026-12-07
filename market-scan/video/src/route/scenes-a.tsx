@@ -92,6 +92,7 @@ export const S03Route: React.FC = () => {
   const beat = useBeat();
   const block = useBlock();
   const e = useEnter();
+  const p = useProg();
   const beats = STOP_WORDS.map((w, i) => beat(w, 60 + i * 30));
   const lit = beats.filter((b) => frame >= b).length;
   const qAt = block(1, 360);
@@ -99,7 +100,7 @@ export const S03Route: React.FC = () => {
     <SceneFade bg={color.cream}>
       <Header eyebrow="Departure · The Backwater Route" finding="Seven stops, one question" why="scan from the outside in: the market, the forces, then ourselves" />
       <div style={{ position: "absolute", left: grid.margin, top: 320, ...e(4) }}>
-        <RouteMap variant="full" current={Math.max(0, Math.min(lit, 7))} boatFrom={0} glide={0} lit={lit} />
+        <RouteMap variant="full" current={Math.max(0, Math.min(lit, 7))} boatFrom={Math.max(0, lit - 1)} glide={lit ? p(beats[lit - 1], motion.boatGlide) : 1} lit={lit} />
       </div>
       <div style={{ position: "absolute", left: grid.margin, right: grid.margin, top: 784, height: 80, display: "flex", alignItems: "center", justifyContent: "center", gap: 16,
         background: color.terra10, borderRadius: 12, ...e(qAt) }}>

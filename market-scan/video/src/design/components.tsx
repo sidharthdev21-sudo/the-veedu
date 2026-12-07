@@ -44,7 +44,7 @@ export const OTTag: React.FC<{ kind: "O" | "T" | "OT" }> = ({ kind }) => {
   const fg = o ? color.greenDeep : t ? color.terraDeep : color.ink;
   const bg = o ? color.green10 : t ? color.terra10 : color.teal10;
   return (
-    <span style={text(type.meta, { fontWeight: 800, color: fg, background: bg, borderRadius: radius.chip, padding: "4px 12px", display: "inline-block" })}>
+    <span style={text(type.table, { fontWeight: 800, color: fg, background: bg, borderRadius: radius.chip, padding: "0 12px", display: "inline-block" })}>
       {o ? "O ▲" : t ? "T ▼" : "O ▲ / T ▼"}
     </span>
   );
@@ -52,7 +52,7 @@ export const OTTag: React.FC<{ kind: "O" | "T" | "OT" }> = ({ kind }) => {
 
 /** ●●● High · ●●○ Med · ●○○ Low, with the word for screen readers and SRT. */
 export const ImpactDots: React.FC<{ level: 1 | 2 | 3 }> = ({ level }) => (
-  <span style={text(type.meta, { fontWeight: 700, color: color.ink, display: "inline-flex", gap: 8, alignItems: "center" })} aria-label={`Impact ${["low", "medium", "high"][level - 1]}`}>
+  <span style={text(type.table, { fontWeight: 700, color: color.ink, display: "inline-flex", gap: 8, alignItems: "center" })} aria-label={`Impact ${["low", "medium", "high"][level - 1]}`}>
     <span style={{ letterSpacing: 2 }}>{"●".repeat(level)}{"○".repeat(3 - level)}</span>
     {["Low", "Med", "High"][level - 1]}
   </span>

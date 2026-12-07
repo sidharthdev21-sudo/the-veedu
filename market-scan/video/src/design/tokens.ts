@@ -23,6 +23,12 @@ export const color = {
 } as const;
 export type ColorToken = keyof typeof color;
 
+/** Gate 1 wireframe greys (low-fidelity stills only, deliberately colourless). */
+export const wireframeGrey = {
+  bg: "#EDEDEA", deepBg: "#3B3D3C", box: "#D3D4D0", boxDeep: "#5A5D5B", line: "#8E918D", text: "#3A3C3B", textDeep: "#E4E5E2",
+  guide: "#C2C4BF", guideDeep: "#6B6E6C",
+} as const;
+
 // Text / background pairs the design relies on, with the minimum ratio each must meet.
 // scripts/style-guide.ts computes the real ratios and fails if any pair falls short.
 export const contrastPairs: { fg: ColorToken; bg: ColorToken; min: number; use: string }[] = [

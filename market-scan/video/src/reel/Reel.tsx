@@ -46,7 +46,7 @@ const ReelFrame: React.FC<{ dur: number; title?: string; soWhat?: React.ReactNod
       {soWhat ? (
         <div style={{
           position: "absolute", left: RSAFE, top: 1500, width: CW, boxSizing: "border-box", borderLeft: `10px solid ${C.terracotta}`,
-          background: "#FFFFFF", borderRadius: "0 14px 14px 0", padding: "18px 26px", fontFamily: sans, fontSize: T.body, lineHeight: 1.3, color: C.ink,
+          background: C.white, borderRadius: "0 14px 14px 0", padding: "18px 26px", fontFamily: sans, fontSize: T.body, lineHeight: 1.3, color: C.ink,
           opacity: sw, translate: `${(1 - sw) * -30}px 0px`,
         }}>
           <span style={{ fontWeight: 800, color: C.terracotta }}>So what: </span>{soWhat}
@@ -87,7 +87,7 @@ const Card: React.FC<{ at: number; label: string; sub: string; tag: string; acce
   const frame = useCurrentFrame();
   return (
     <div style={{
-      width: 434, height: 300, boxSizing: "border-box", background: "#FFFFFF", borderRadius: 18, padding: "22px 24px", borderTop: `6px solid ${accent}`,
+      width: 434, height: 300, boxSizing: "border-box", background: C.white, borderRadius: 18, padding: "22px 24px", borderTop: `6px solid ${accent}`,
       display: "flex", flexDirection: "column", justifyContent: "space-between", fontFamily: sans, ...reveal(frame, at, 18),
     }}>
       <div style={{ fontSize: T.small, fontWeight: 700, color: MUTED }}>{label}</div>

@@ -35,7 +35,7 @@ export const S09Customers: React.FC<SceneProps> = ({ dur }) => {
         return (
           <div key={p.name} style={{
             display: "flex", alignItems: "center", height: rh, marginTop: i === 4 ? gap + 5 : gap, borderRadius: 14, boxSizing: "border-box",
-            background: p.host ? C.teal : "#FFFFFF", border: `2px solid ${p.host ? C.teal : alpha(C.mist, 0.7)}`, color: fg, fontFamily: sans,
+            background: p.host ? C.teal : C.white, border: `2px solid ${p.host ? C.teal : alpha(C.mist, 0.7)}`, color: fg, fontFamily: sans,
             ...reveal(frame, 24 + i * 22, 18),
           }}>
             <div style={{ width: cols[0], padding: "0 20px", boxSizing: "border-box", fontFamily: serif, fontSize: T.body, fontWeight: 600, lineHeight: 1.05 }}>{p.name}</div>
@@ -81,7 +81,7 @@ export const S10Landscape: React.FC<SceneProps> = ({ dur }) => {
           <div key={g.title} style={{
             position: "absolute", left: (i % 3) * (tw + gap), top: Math.floor(i / 3) * (th + gap), width: tw, height: th, boxSizing: "border-box",
             borderRadius: 16, padding: "10px 18px", fontFamily: sans,
-            background: g.emph ? alpha(C.gold, 0.12 * ep) : "#FFFFFF",
+            background: g.emph ? alpha(C.gold, 0.12 * ep) : C.white,
             border: `${g.emph ? 3 : 2}px solid ${g.emph && ep > 0.5 ? C.gold : alpha(C.mist, 0.8)}`,
             ...reveal(frame, 20 + i * 12, 18),
           }}>
@@ -167,13 +167,13 @@ const Icon: React.FC<{ m: Mark; light?: boolean }> = ({ m }) => {
     return (
       <svg width={34} height={34} viewBox="0 0 34 34">
         <circle cx={17} cy={17} r={16} fill={C.green} />
-        <path d="M9 17.5 L15 23 L25 11" fill="none" stroke="#FFFFFF" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M9 17.5 L15 23 L25 11" fill="none" stroke={C.white} strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     );
   if (m === "P")
     return (
       <svg width={34} height={34} viewBox="0 0 34 34">
-        <circle cx={17} cy={17} r={15} fill="#FFFFFF" stroke={C.gold} strokeWidth={3} />
+        <circle cx={17} cy={17} r={15} fill={C.white} stroke={C.gold} strokeWidth={3} />
         <path d="M17 2 A15 15 0 0 0 17 32 Z" fill={C.gold} />
       </svg>
     );

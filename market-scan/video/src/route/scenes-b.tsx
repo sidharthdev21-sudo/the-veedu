@@ -40,10 +40,10 @@ export const S07Pestel: React.FC = () => {
           <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
             <span style={text(type.h3, { color: color.teal, width: 56 })}>{x.k}</span>
             <span style={text(type.table, { color: color.ink, fontWeight: 800, flex: 1 })}>{x.name}</span>
+            <ImpactDots level={x.impact} />
             <OTTag kind={x.ot} />
           </div>
-          <div style={text(type.table, { color: color.ink, marginTop: 8, height: 74 })}>{x.point}</div>
-          <ImpactDots level={x.impact} />
+          <div style={text(type.table, { color: color.ink, marginTop: 12 })}>{x.point}</div>
         </Card>
       ))}
       <div style={{ position: "absolute", left: 0, top: 384, width: 1728, display: "flex", alignItems: "center", gap: 16, ...e(net) }}>
@@ -68,10 +68,10 @@ export const S07Pestel: React.FC = () => {
 // ---------------------------------------------------------------------------
 const FORCES = [
   { name: "New entrants", word: "New entrants", level: 3, note: "Easy to build, hard to trust", x: 386, y: 0 },
-  { name: "Host power", word: "Hosts have", level: 3, note: "Medium: hosts list everywhere", x: 0, y: 170 },
-  { name: "Rivalry", word: "rivalry", level: 5, note: "Intense; none built for Kerala", x: 386, y: 170 },
-  { name: "Traveller power", word: "Travellers have", level: 4, note: "High: switching is free", x: 772, y: 170 },
-  { name: "Substitutes", word: "Substitutes", level: 4, note: "Hotels, houseboats, relatives", x: 386, y: 340 },
+  { name: "Host power", word: "Hosts have", level: 3, note: "Medium: hosts list everywhere", x: 0, y: 160 },
+  { name: "Rivalry", word: "rivalry", level: 5, note: "Intense; none built for Kerala", x: 386, y: 160 },
+  { name: "Traveller power", word: "Travellers have", level: 4, note: "High: switching is free", x: 772, y: 160 },
+  { name: "Substitutes", word: "Substitutes", level: 4, note: "Hotels, houseboats, relatives", x: 386, y: 320 },
 ];
 const LEVEL = ["", "Very low", "Low", "Medium", "High", "Very high"];
 
@@ -86,15 +86,15 @@ export const S08Porter: React.FC = () => {
     <FrameworkScene framework="Porter's Five Forces" finding="Win a niche. Don't go head-on." why="how hard is it to make money in this industry?"
       soWhat="win on trust and local supply, not on tech." soWhatAt={verdict + 40}>
       <svg width={1144} height={460} style={{ position: "absolute", left: 0, top: 0 }}>
-        {[[572, 116, 572, 170], [372, 228, 386, 228], [758, 228, 772, 228], [572, 286, 572, 340]].map(([a, b, c, d], i) => (
+        {[[572, 128, 572, 160], [372, 224, 386, 224], [758, 224, 772, 224], [572, 288, 572, 320]].map(([a, b, c, d], i) => (
           <line key={i} x1={a} y1={b} x2={c} y2={d} stroke={color.mist} strokeWidth={3} opacity={p(ats[2] - 20)} />
         ))}
       </svg>
       {FORCES.map((x, i) => (
-        <Card key={x.name} tone={x.name === "Rivalry" ? "teal" : "plain"} style={{ position: "absolute", left: x.x, top: x.y, width: 372, height: 116, padding: "10px 18px", ...e(ats[i]) }}>
+        <Card key={x.name} tone={x.name === "Rivalry" ? "teal" : "plain"} style={{ position: "absolute", left: x.x, top: x.y, width: 372, height: 128, padding: "10px 18px", ...e(ats[i]) }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             <span style={text(type.table, { color: color.ink, fontWeight: 800 })}>{x.name}</span>
-            <span style={text(type.meta, { color: color.ink, fontWeight: 700 })} aria-label={LEVEL[x.level]}>{"●".repeat(x.level)}{"○".repeat(5 - x.level)}</span>
+            <span style={text(type.table, { color: color.ink, fontWeight: 700, letterSpacing: -2 })} aria-label={LEVEL[x.level]}>{"●".repeat(x.level)}{"○".repeat(5 - x.level)}</span>
           </div>
           <div style={text(type.table, { color: color.ink })}>{x.note}</div>
         </Card>
@@ -259,7 +259,7 @@ export const S12Features: React.FC = () => {
       soWhat="combine all three: that's the opening." soWhatAt={block(1, 330)}>
       <div style={{ display: "flex", height: 80, alignItems: "flex-end", paddingBottom: 8, borderBottom: `3px solid ${color.gold}` }}>
         <div style={{ width: lw, ...e(cols) }}>
-          <div style={{ display: "flex", gap: 12, alignItems: "center", ...text(type.meta, { color: color.mistText }) }}>
+          <div style={{ display: "flex", gap: 12, alignItems: "center", ...text(type.table, { color: color.mistText }) }}>
             <Mark m="Y" size={28} />yes <Mark m="P" size={28} />partial <Mark m="N" size={28} />no
           </div>
         </div>
