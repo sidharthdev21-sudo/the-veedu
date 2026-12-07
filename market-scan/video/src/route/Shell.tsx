@@ -1,0 +1,122 @@
+// Backwater Route scene shell (design brief Step 6/7): eyebrow with stop number, H1 finding,
+// why-this-framework line, mini route, content zone, So-what band, caption zone and wave line.
+// Every colour, size and timing comes from design/tokens.ts.
+import React, { createContext, useContext } from "react";
+import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { color, type, zone, motion, STOPS, stopOf, grid } from "../design/tokens";
+import { RouteMap, SoWhatBand, text, EASE } from "../design/components";
+import { VoCue, spokenAt } from "../vo";
+
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+
+// ---------- scene context: duration and voiceover beats ----------
+export type SceneCtx = { n: number; dur: number; lead: number; voEnd: number; cues: VoCue[]; blockStarts: number[] };
+export const Ctx = createContext<SceneCtx>({ n: 0, dur: 300, lead: 12, voEnd: 280, cues: [], blockStarts: [0] });
+export const useScene = () => useContext(Ctx);
+
+/** Frame at which a word is spoken (scene-relative); falls back to `fallback` (a frame). */
+export const useBeat = () => {
+  const s = useScene();
+  return (needle: string, fallback: number, from = 0) => {
+    const t = spokenAt(s.cues, needle, (from - s.lead) / 30);
+    return t === null ? fallback : s.lead + Math.round(t * 30);
+  };
+};
+/** Frame at which long-pause block i starts (scene-relative). */
+export const useBlock = () => {
+  const s = useScene();
+  return (i: number, fallback: number) => (s.blockStarts[i] !== undefined ? s.lead + Math.round(s.blockStarts[i] * 30) : fallback);
+};
+
+// ---------- background, wave, fades ----------
+export const Wave: React.FC<{ tone?: "light" | "dark" }> = ({ tone = "light" }) => {
+  const frame = useCurrentFrame();
+  const y = (zone.wave.top + zone.wave.bottom) / 2;
+  const shift = (frame * 0.6) % 160;
+  const d = Array.from({ length: 16 }, (_, i) => `q 40 ${i % 2 ? 12 : -12} 80 0`).join(" ");
+  return (
+    <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+      <path d={`M ${-160 + shift} ${y} ${d} ${d}`} fill="none" stroke={tone === "light" ? color.mist : color.teal} strokeWidth={3} opacity={0.6} />
+    </svg>
+  );
+};
+
+/** Gate 2: plain fade in / out at scene edges (the water wipe arrives at Gate 3). */
+export const SceneFade: React.FC<{ children: React.ReactNode; bg: string }> = ({ children, bg }) => {
+  const frame = useCurrentFrame();
+  const { dur } = useScene();
+  const o = interpolate(frame, [0, motion.exit, dur - motion.exit, dur], [0, 1, 1, 0], clamp);
+  return (
+    <AbsoluteFill style={{ background: bg }}>
+      <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- header ----------
+const fitH1 = (s: string) => (s.length > 30 ? type.h2 : type.h1);
+
+export const Header: React.FC<{ eyebrow: string; finding: string; why: string; at?: number }> = ({ eyebrow, finding, why, at = 0 }) => {
+  const frame = useCurrentFrame();
+  const o = (d: number) => interpolate(frame, [at + d, at + d + motion.enter.frames], [0, 1], { ...clamp, easing: EASE });
+  const h1 = fitH1(finding);
+  return (
+    <div style={{ position: "absolute", left: grid.margin, top: zone.header.top, width: 1144 }}>
+      <div style={text(type.eyebrow, { color: color.teal, opacity: o(0), whiteSpace: "nowrap" })}>{eyebrow}</div>
+      <div style={text(h1, { color: color.ink, marginTop: h1 === type.h1 ? 12 : 18, whiteSpace: "nowrap", opacity: o(4), transform: `translateY(${(1 - o(4)) * motion.enter.rise}px)` })}>{finding}</div>
+      <div style={text(type.table, { color: color.mistText, marginTop: h1 === type.h1 ? 10 : 16, whiteSpace: "nowrap", opacity: o(10) })}>
+        <span style={{ fontWeight: 700 }}>Why this framework: </span>{why}
+      </div>
+    </div>
+  );
+};
+
+export const MiniRoute: React.FC<{ n: number }> = ({ n }) => {
+  const frame = useCurrentFrame();
+  const cur = stopOf(n);
+  const prev = stopOf(n - 1);
+  const glide = interpolate(frame, [6, 6 + motion.boatGlide], [0, 1], clamp);
+  return (
+    <div style={{ position: "absolute", left: 1920 - grid.margin - zone.miniRoute.w, top: zone.header.top }}>
+      <RouteMap variant="mini" current={cur} boatFrom={prev !== cur ? prev : cur} glide={glide} />
+      <div style={text(type.meta, { color: color.mistText, textAlign: "right", marginTop: 4, fontWeight: 600 })}>
+        {cur >= 1 && cur <= 7 ? `Stop ${cur} of 7 · ${STOPS[cur - 1].name}` : ""}
+      </div>
+    </div>
+  );
+};
+
+// ---------- framework scene ----------
+export type FrameworkProps = {
+  framework: string;
+  finding: string;
+  why: string;
+  soWhat: React.ReactNode;
+  soWhatAt: number;
+  /** Dense scenes (11, 12, 14): content runs to 864 and dims to 35% when the So-what band arrives. */
+  dense?: boolean;
+  children: React.ReactNode;
+};
+
+export const FrameworkScene: React.FC<FrameworkProps> = ({ framework, finding, why, soWhat, soWhatAt, dense, children }) => {
+  const frame = useCurrentFrame();
+  const { n } = useScene();
+  const s = stopOf(n);
+  const eyebrow = `Stop ${s} of 7 · ${STOPS[s - 1].name} · ${framework}`;
+  const dim = dense ? interpolate(frame, [soWhatAt - motion.emphasis, soWhatAt], [1, motion.dimTo], clamp) : 1;
+  const bottom = dense ? zone.contentDense.bottom : zone.content.bottom;
+  return (
+    <SceneFade bg={color.cream}>
+      <Header eyebrow={eyebrow} finding={finding} why={why} />
+      <MiniRoute n={n} />
+      <div style={{ position: "absolute", left: grid.margin, top: zone.content.top, width: 1728, height: bottom - zone.content.top, opacity: dim }}>{children}</div>
+      <SoWhatBand at={soWhatAt}>{soWhat}</SoWhatBand>
+      <Wave />
+    </SceneFade>
+  );
+};
+
+/** Content-zone helper: absolute box in content coordinates (x from the left margin, y from 300). */
+export const Box: React.FC<{ x: number; y: number; w: number; h?: number; style?: React.CSSProperties; children?: React.ReactNode }> = ({ x, y, w, h, style, children }) => (
+  <div style={{ position: "absolute", left: x, top: y, width: w, height: h, ...style }}>{children}</div>
+);

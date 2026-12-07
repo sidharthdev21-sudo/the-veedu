@@ -4,7 +4,7 @@ import fs from "fs";
 import path from "path";
 import { SCRIPT, wordCount } from "../src/script";
 import { buildTimeline, totalFrames } from "../src/timeline";
-import { allCues } from "../src/captions";
+import { allVoCues as allCues } from "../src/vo";
 import { SOURCES } from "../src/scenes/s17-21";
 import { FPS } from "../src/theme";
 import { ALL_FORMATS, FilePathSource, Input } from "mediabunny";
@@ -36,21 +36,18 @@ const srt = allCues(timeline).map((c, i) => `${i + 1}\n${ts(c.startFrame)} --> $
 fs.mkdirSync(path.join(root, "out"), { recursive: true });
 fs.writeFileSync(path.join(root, "out/veedu-market-scan.srt"), srt);
 
-// ---- Voiceover script ----
+// voiceover/script.md is the hand-written source now (read by scripts/sync-vo.ts); it is not overwritten here.
 const total = totalFrames(timeline) / FPS;
 const words = SCRIPT.reduce((a, s) => a + wordCount(s.vo), 0);
-let md = `# The Veedu: Kerala Homestay Market Scan · Voiceover script\n\n`;
-md += `Plain spoken English, ~150 words/min. ${words} words in total; runtime ${Math.floor(total / 60)}:${String(Math.round(total % 60)).padStart(2, "0")} without recorded audio.\n\n`;
-md += `**Recording tips:** record one file per scene as \`video/public/voiceover/scene-NN.mp3\` (e.g. \`scene-01.mp3\`). `;
-md += `Scene lengths then follow your audio automatically. No need to pad with silence: the video adds a short lead-in before each file and ~1.5 s of stillness after it. Reel files: reel-01.mp3 … reel-07.mp3.\n\n`;
-md += `Edit the text in \`video/src/script.ts\` (this file is generated from it by \`npx tsx scripts/export-docs.ts\`).\n\n`;
-SCRIPT.forEach((s, i) => {
-  md += `## Scene ${s.n}: ${s.title}\n\n`;
-  md += `Target: ${(timeline[i].durationInFrames / FPS).toFixed(1)} s · ${wordCount(s.vo)} words\n\n`;
-  md += s.vo ? `> ${s.vo}\n\n` : `> (no voiceover)\n\n`;
-});
-fs.mkdirSync(path.join(top, "voiceover"), { recursive: true });
-fs.writeFileSync(path.join(top, "voiceover/script.md"), md);
+
+// ---- YouTube chapters (match the render) ----
+const CHAPTERS: [number, string][] = [
+  [1, "Intro"], [4, "Stop 1: Size the prize"], [7, "Stop 2: Big forces (PESTEL)"], [8, "Stop 3: The industry (Porter's Five Forces)"],
+  [9, "Stop 4: The customers"], [10, "Stop 5: The competitors"], [15, "Stop 6: Ourselves (SWOT & TOWS)"], [17, "Stop 7: The way forward"], [21, "Sources"],
+];
+const startOf = (n: number) => timeline.filter((t) => t.n < n).reduce((a, t) => a + t.durationInFrames, 0) / FPS;
+const mmss = (sec: number) => `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, "0")}`;
+fs.writeFileSync(path.join(root, "out/chapters.txt"), CHAPTERS.map(([n, t]) => `${mmss(startOf(n))} ${t}`).join("\n") + "\n");
 
 // ---- Sources ----
 let src = `# Sources\n\nShown on screen in Scene 21. Status of every number is in \`video/src/data/market.ts\`.\n\n`;
@@ -73,7 +70,7 @@ src += [
 src += `\n\n## Notes\n\n- Gulf News figures (receipts, GCC visitors) were given in the brief as verified; not re-fetched in this pass.\n`;
 src += `- AirROI, Onmanorama (Dec 2025) and Kerala HATS figures came from search-result summaries; the pages could not be opened from the build environment.\n`;
 src += `- "Secondary research" = a ChatGPT-compiled market overview (Dec 2026); its unconfirmed figures are tagged on screen.\n`;
-src += `\n## Audio\n\n- Placeholder voiceover (main video): synthetic speech from the Piper TTS voice "en_GB southern_english_female (low)", trained on the OpenSLR 83 corpus (CC BY-SA 4.0, http://www.openslr.org/83/). Made with \`video/scripts/make-voiceover.sh\`. Replace it with your own recording.\n`;
+src += `\n## Audio\n\n- Placeholder voiceover (main video): synthetic speech from the Piper TTS voice "en_GB southern_english_female (low)", trained on the OpenSLR 83 corpus (CC BY-SA 4.0, http://www.openslr.org/83/). Made with \`video/scripts/make-voiceover.sh\`. Script: \`voiceover/script.md\`. Replace it with Sid's recording.\n`;
 fs.writeFileSync(path.join(top, "SOURCES.md"), src);
 
 console.log(`srt cues: ${allCues(timeline).length}, words: ${words}, runtime: ${total.toFixed(1)} s`);

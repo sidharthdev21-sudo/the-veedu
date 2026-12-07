@@ -37,6 +37,9 @@
     "render:reel": "remotion render VeeduMarketScanReel out/veedu-market-scan-reel.mp4 --codec=h264 --crf=18",
     "render:thumb": "remotion still VeeduThumbnail out/thumbnail.png",
     "docs": "tsx scripts/export-docs.ts",
+    "vo:sync": "tsx scripts/sync-vo.ts",
+    "vo:tts": "bash scripts/make-voiceover.sh",
+    "animatic": "remotion render VeeduMarketScan out/animatic-540p.mp4 --scale=0.5 --codec=h264 --crf=26",
     "frames": "tsx scripts/scene-frames.ts",
     "stills": "tsx scripts/render-stills.ts"
   },

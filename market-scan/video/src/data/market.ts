@@ -40,6 +40,8 @@ export const facts = {
 
   // ---- Homestay rules (verified) ----
   homestayMaxRooms: { id: 'homestayMaxRooms', label: 'Max rooms', value: 6, unit: 'rooms', source: 'Kerala Tourism homestay guidelines', sourceUrl: 'https://www.keralatourism.org/cls/homestays/guidelines.php', asOf: '2026', status: 'verified' },
+  homestayGrades: { id: 'homestayGrades', label: 'Homestay classification grades', value: 3, unit: 'grades (Silver, Gold, Diamond)', source: 'Kerala Tourism homestay guidelines', sourceUrl: 'https://www.keralatourism.org/cls/homestays/guidelines.php', asOf: '2026', status: 'verified' },
+  ownerOnSite: { id: 'ownerOnSite', label: 'Owner must live on site', value: 1, unit: 'rule', source: 'Kerala Tourism homestay guidelines', sourceUrl: 'https://www.keralatourism.org/cls/homestays/guidelines.php', asOf: '2026', status: 'verified' },
   homestayMaxBeds: { id: 'homestayMaxBeds', label: 'Max beds', value: 12, unit: 'beds', source: 'Kerala Tourism homestay guidelines', asOf: '2026', status: 'verified' },
   homestayFee: { id: 'homestayFee', label: 'Online application fee', value: 3_750, unit: '₹', source: 'Kerala Tourism homestay guidelines', asOf: '2026', status: 'verified' },
   homestayValidity: { id: 'homestayValidity', label: 'Classification validity', value: 3, unit: 'years', source: 'Kerala Tourism homestay guidelines', asOf: '2026', status: 'verified' },

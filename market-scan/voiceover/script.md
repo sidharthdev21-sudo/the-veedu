@@ -1,134 +1,212 @@
-# The Veedu: Kerala Homestay Market Scan · Voiceover script
+# Voiceover Script: The Veedu · Kerala Homestay Market Scan
+**Final narration for the video. Narrator: Sid · Version 1.1 · Dec 2026**
 
-Plain spoken English, ~150 words/min. 759 words in total; runtime 6:42 without recorded audio.
+> This file is the source for the narration, captions and SRT. `npm run vo:sync` reads it into the video. Lines changed after fact-checking are listed in `voiceover/CHANGES.md`.
 
-**Recording tips:** record one file per scene as `video/public/voiceover/scene-NN.mp3` (e.g. `scene-01.mp3`). Scene lengths then follow your audio automatically. No need to pad with silence: the video adds a short lead-in before each file and ~1.5 s of stillness after it. Reel files: reel-01.mp3 … reel-07.mp3.
+| | |
+|---|---|
+| Scenes | 21 (matches the storyboard in `veedu-market-scan-video-prompt.md`) |
+| Spoken words | ≈ 1,015 (count per scene is in each heading) |
+| Pace | ~150 words/min: calm and clear, like explaining to a smart friend |
+| Runtime | ≈ 7 min including pauses and scene holds |
+| Voice | First person ("I"), warm, confident, unhurried. Brand feel: safe · caring · peaceful |
 
-Edit the text in `video/src/script.ts` (this file is generated from it by `npx tsx scripts/export-docs.ts`).
+---
 
-## Scene 1: Hook
+## How to record (exact steps)
 
-Target: 9.0 s · 18 words
+1. **Room:** a quiet room with soft things around (bed, curtains, cupboard of clothes). Fans and AC off.
+2. **Mic:** phone voice recorder or a wired earphone mic is fine. Hold it **15–20 cm** from your mouth, slightly to the side.
+3. **One file per scene.** Wait 1 second before and after you speak. If you stumble, pause and re-read the whole sentence. You'll trim later.
+4. **Name the files** `scene-01.mp3` … `scene-20.mp3` (Scene 21 has no voice) and put them in `video/public/voiceover/`. The video adjusts each scene's length to match its file.
+5. **Optional clean-up** in Audacity (free): Noise Reduction → Normalize (peak −1 dB) → export MP3 at 192 kbps.
+6. **Practise once out loud first.** Read every scene twice before recording it.
 
-> Twenty-five point nine million visits to Kerala last year. A record. Yet verified homestays are hard to find.
+**Markup used below**
 
-## Scene 2: Meet The Veedu
+| Mark | Meaning |
+|---|---|
+| **bold** | Stress this word |
+| ` / ` | Short pause (about half a second) |
+| ` // ` | Longer pause (about one second). Let the point land. |
+| `[ALT]` | Use this line instead only if Claude Code tells you the research changed |
 
-Target: 12.6 s · 25 words
+Numbers are written as digits so captions can copy them directly. Read them naturally: "₹550 to 710 crore" → "five hundred and fifty to seven hundred and ten crore".
 
-> Meet The Veedu. Veedu means home in Malayalam. It is a homestay platform made only for Kerala: verified, owner-hosted homes, with local experiences built in.
+---
 
-## Scene 3: The scanning roadmap
+## DEPARTURE · Intro
 
-Target: 10.0 s · 20 words
+### Scene 1 · Hook (Hook A, the default) · 27 words
+**On screen:** dark backwater scene; "25.9M" counts up; palms fade in.
+> In 2025, Kerala welcomed **25.9 million** tourist visits, / its best year ever. // So why does finding a genuine homestay still mean scrolling Instagram / and trusting WhatsApp forwards?
 
-> Can this idea win? To find out, we scan from the outside in, from the big forces down to ourselves.
+*Delivery:* start bright on the number, then slow down and turn curious on "So why…".
 
-## Scene 4: Market pulse
+### Scene 1 · Hook B (A/B test variant) · 33 words
+**On screen:** the question appears word by word over the roof mark, then "25.9M".
+> Ever tried booking a **real** Kerala homestay? // Not a hotel calling itself one. / A home, with a host. / It's harder than it should be, / even in Kerala's record year of **25.9 million** visits.
 
-Target: 22.2 s · 46 words
+*Delivery:* conversational, as if asking a friend.
 
-> Start with demand. Kerala had twenty-five million domestic visits in 2025, up almost thirteen percent. Foreign visits grew eleven percent, but remain below 2019. Tourism earned over fifty thousand crore. And Ernakulam, home to Kochi, is the gateway: second for Indian visitors, first for foreign ones.
+### Scene 2 · Meet The Veedu · 37 words
+**On screen:** roof mark + "The Veedu / വീട്"; three value chips.
+> This is **The Veedu**. / *Veedu* means **home** in Malayalam. / It's a homestay discovery platform made only for Kerala: / verified, owner-hosted homes, / with the local experiences around them. // Before building further, I asked one question: / **can this win?**
 
-## Scene 5: Seasonality
+*Delivery:* proud but soft. Small pause before "can this win?"
 
-Target: 14.0 s · 29 words
+### Scene 3 · The route · 42 words
+**On screen:** the Backwater Route draws in; the 7 stops light up as you name them.
+> To find out, I scanned the market in **seven stops**. / First, the size of the prize. / Then the big forces, / the industry, / the customers, / the competitors, / ourselves, / and the way forward. // Every stop ends with one question: / **so what for The Veedu?**
 
-> Demand follows the calendar. Winter is peak season. Indian families travel in April and May. In the monsoon, Gulf families arrive to escape the heat, and Ayurveda season begins.
+*Delivery:* list rhythm, an even beat on each stop so the animation can sync.
 
-## Scene 6: TAM / SAM / SOM
+---
 
-Target: 28.0 s · 65 words
+## STOP 1 · Size the prize
 
-> How big is the prize? Two methods give roughly five hundred and fifty to seven hundred crore rupees a year in bookings. Ernakulam is about eighteen percent of that, around one hundred and fifteen crore. A realistic first year is fifty hosts with ten bookings a month: two point four crore in bookings, about thirty-six lakh in revenue. So we win one dense cluster first.
+### Scene 4 · Market pulse · 56 words
+**On screen:** 4 stat cards count up; mini bar of top foreign markets.
+> Demand first. / Domestic visits crossed **25 million** in 2025, / up almost 13%, and 36% above pre-COVID levels. / Foreign visits grew 11%, / though they're still nearly a third below 2019. / Tourism brought the state over **₹50,000 crore**. / And Ernakulam, home to Kochi, / ranks **first** for foreign visitors and second for domestic ones. // Kochi is Kerala's **front door**.
 
-## Scene 7: PESTEL + ETOP
+*Delivery:* brisk and factual; land "front door" warmly.
 
-Target: 40.0 s · 78 words
+### Scene 5 · Seasonality · 45 words
+**On screen:** 12-month strip; monsoon band glows; GCC figure appears.
+> But demand isn't flat. / Winter is peak season, / and summer holidays bring families from other states. / The monsoon used to be quiet. / Now Gulf families come to escape the heat: / around **136,000** visitors from GCC countries in 2025. // That's a way to **fill the off-season**.
 
-> First, the big picture. Politically, the state classifies homestays and promotes responsible tourism, but runs no booking engine. Economically, spending is rising, and platforms take about fifteen percent from hosts. Socially, almost all visitors are domestic, and they want to live like a local. Technology helps: UPI is everywhere, and discovery happens on Reels and Maps. The threats are floods and landslides, and the legal side: homestay rules, tax and data privacy. Overall, the environment leans towards opportunity.
+### Scene 6 · TAM / SAM / SOM · 77 words
+**On screen:** funnel builds tier by tier; both TAM methods side by side; "est." chips.
+> How big is the prize? / I sized it two ways, and both land close together: / roughly **₹550 to 710 crore** a year in Kerala homestay bookings. / Ernakulam gets about 18% of visits, / so the serviceable market is around **₹115 crore**. / A realistic first year? / 50 hosts, 10 bookings a month, ₹4,000 a booking. / That's **₹2.4 crore** in bookings, and about ₹36 lakh in revenue. // The lesson: / don't fight for all of Kerala. / **Win one dense cluster first.**
 
-## Scene 8: Porter's Five Forces
+*Delivery:* slow down on the numbers; give the lesson a full stop.
 
-Target: 32.0 s · 56 words
+---
 
-> Next, the industry. Building a listing site is easy; earning trust is hard. Travellers compare prices in seconds and switch at no cost. Hotels, houseboats, relatives and direct WhatsApp bookings are all substitutes. And the rivals are giants, though none of them specialise in Kerala. The industry is only moderately attractive, so we pick a niche.
+## STOP 2 · Big forces
 
-## Scene 9: Customers
+### Scene 7 · PESTEL · 92 words
+**On screen:** six tiles reveal one per sentence; ETOP bar at the end.
+> Now the big forces, / with **PESTEL**. / **Political:** Kerala already grades homestays silver, gold and diamond: / a ready-made trust layer. / **Economic:** tourism is booming, / but hosts pay online travel agencies around 15%. / **Social:** 97% of visits are domestic, / and travellers want to live like locals. / **Technological:** UPI is everywhere, / and discovery happens on Reels. / **Environmental:** floods and landslides are real risks, / especially in the hills. / **Legal:** the owner must live on site, with six rooms at most. / That limits supply, / but it's also a **promise of authenticity**. // Net result: / more opportunities than threats.
 
-Target: 28.0 s · 53 words
+*Delivery:* say each letter-word (Political, Economic…) as a mini headline, then a short beat.
 
-> Who are we serving? Interstate families who want a safe, authentic stay on a budget. Gulf families escaping the summer heat. International explorers who want to live like a local. Young experience-seekers hunting for something worth posting. And on the other side, hosts who want steady bookings without losing their peace of mind.
+---
 
-## Scene 10: Competitive landscape
+## STOP 3 · The industry
 
-Target: 18.5 s · 37 words
+### Scene 8 · Porter's Five Forces · 65 words
+**On screen:** pentagon; each force's meter fills; verdict badge.
+> Next, the industry, / through **Porter's Five Forces**. / New entrants: building a listing site is easy; / earning trust is hard. / Hosts have medium power: they list everywhere. / Travellers have high power: switching costs nothing. / Substitutes are everywhere: / hotels, houseboats, relatives, / a quick WhatsApp booking. / And rivalry is intense: big budgets, / but no one is built for Kerala. // Verdict: moderately attractive. / **Win a niche. / Don't go head-on.**
 
-> Who else is in the game? Global and Indian travel sites, premium villa brands, the government directory, host associations and travel agents. But no Kerala-only platform dominates. The real competitor is fragmentation: Instagram, WhatsApp and generic sites.
+---
 
-## Scene 11: Competitor matrix
+## STOP 4 · The customers
 
-Target: 26.0 s · 55 words
+### Scene 9 · Segments, personas, JTBD · 72 words
+**On screen:** four guest cards, then the host card.
+> Who are we serving? / Four kinds of guests. / The **interstate family** wants a safe stay within budget. / The **Gulf NRI family** wants space near relatives in the monsoon. / The **international explorer** wants to live like a local, safely. / The **young experience-seeker** wants somewhere offbeat, worth posting. / And on the other side, **the host**: / one to six rooms, / no online presence, / tired of losing 15% or more. // **Trust** for guests. / **Simplicity** for hosts.
 
-> Airbnb has the most Kerala listings, but many are whole apartments, not homes with a host. Booking.com and MakeMyTrip feel like hotel sites. The government portal has the official list, but you cannot book. Instagram is free, but offers no protection. The Veedu starts small, with about twenty curated homes, each one checked in person.
+*Delivery:* a slightly different warmth for each persona, as if you know them.
 
-## Scene 12: Feature benchmark
+---
 
-Target: 16.0 s · 21 words
+## STOP 5 · The competitors
 
-> Line up the features, and a gap appears. Nobody combines verified owner-hosted homes, Kerala curation and real booking in one place.
+### Scene 10 · Landscape map · 34 words
+**On screen:** layers of competitor types fill in; "fragmentation" appears.
+> So who else does this job? / Global travel sites, / Indian ones, / government directories, / host associations, / tour packages, / and the biggest player of all: / Instagram plus WhatsApp. // The real competitor isn't one company. / **It's fragmentation.**
 
-## Scene 13: Positioning map
+`[ALT]` If Claude Code finds real Kerala-only booking sites, add after "host associations,": *"a few small Kerala-only sites,"*
 
-Target: 18.0 s · 19 words
+### Scene 11 · Competitor matrix · 65 words
+**On screen:** table reveals row by row; The Veedu row last.
+> Side by side, / the gaps show. / Airbnb has reach, / but many Kerala listings are whole apartments, not homes with a host. / Booking.com labels hotels as homestays. / MakeMyTrip and OYO lean towards standard rooms. / Kerala Tourism's list has the official stamp, / but you can't book through it. / Instagram is free, / with no protection if things go wrong. // And our own gap: / we start with **zero** inventory.
 
-> Map the players, and the top-right corner is empty: Kerala-specialised, authentic and bookable. That is where The Veedu sits.
+*Delivery:* fair, not dismissive. The honest last line builds credibility, so say it plainly.
 
-## Scene 14: Strategy canvas + ERRC
+### Scene 12 · Feature grid · 26 words
+**On screen:** ✓ / ◐ / ✗ grid; The Veedu column fills last.
+> Feature by feature, / most players tick one or two boxes. / Nobody combines all three: / verified owner-hosted homes, / Kerala curation, / and real online booking. // **That's the opening.**
 
-Target: 26.0 s · 47 words
+### Scene 13 · Positioning map · 48 words
+**On screen:** axes draw; bubbles drop in; empty top-right corner glows; The Veedu lands there.
+> Put it on a map. / Left to right: generic to Kerala-specialised. / Bottom to top: hotel-like to authentic home. / The big platforms sit bottom-left. / The official lists sit top-right, / but they can't take a booking. // The top-right corner, / Kerala-specialised, authentic **and** bookable, / is empty. // **That's where The Veedu goes.**
 
-> The big platforms win on reach and ease. The Veedu deliberately gives up breadth and brand, and raises what they ignore: verified homes, Kerala curation, local experiences and real help for hosts. We eliminate hotel clutter, reduce commission, raise trust, and create a Kerala certified homestay badge.
+*Delivery:* build slowly towards the last line. This is the key moment of the video.
 
-## Scene 15: SWOT
+### Scene 14 · Strategy canvas + ERRC · 67 words
+**On screen:** canvas lines draw; The Veedu line last; then the 4-box ERRC grid.
+> To make the difference deliberate, / I drew a **Blue Ocean strategy canvas**. / The Veedu won't out-spend anyone on inventory or brand. / It scores high where others score low: / verified authenticity, Kerala curation, / local experiences, and host support. // The **ERRC** grid makes it concrete. / **Eliminate** hotel clutter. / **Reduce** commission and geography. / **Raise** trust. / **Create** a Kerala Certified Homestay badge, / stay-plus-experience bundles, / and a monsoon collection for Gulf families.
 
-Target: 22.1 s · 46 words
+---
 
-> Now, the mirror. Strengths: a Kochi-based founder, a live prototype and a Kerala-only focus. Weaknesses: no inventory, no reviews and no brand yet. Opportunities: record demand, and thousands of hosts with no online presence. Threats: big platforms copying us, guests booking hosts directly, and the weather.
+## STOP 6 · Ourselves
 
-## Scene 16: TOWS
+### Scene 15 · SWOT · 49 words
+**On screen:** 2×2 grid fills quadrant by quadrant.
+> Now, looking inward. / **Strengths:** I'm based in Kochi, / there's a live web prototype, / and the focus is sharp. / **Weaknesses:** no inventory, no reviews, no payments yet. / **Opportunities:** record demand, / thousands of homestays not yet officially classified, / and monsoon travel. / **Threats:** deep-pocketed platforms, / guests booking hosts directly, / and climate shocks.
 
-Target: 16.0 s · 32 words
+`[ALT]` If verification changes the classified-homestay numbers, replace "thousands of homestays not yet officially classified" with *"many homestays still operating informally"*.
 
-> Crossing them gives four moves: launch certified homestays in Ernakulam, build a trust layer, prove demand with a WhatsApp concierge, and list only compliant homes, avoiding the hills in the first monsoon.
+### Scene 16 · TOWS · 46 words
+**On screen:** the four strategy boxes appear one by one.
+> TOWS turns that into moves. / Use the official homestay list to launch **Kerala Certified Homestays**. / Hold payment until check-in, / so staying on the platform pays for both sides. / Prove demand with a WhatsApp concierge / before building full payments. // And list only compliant homes, / from day one.
 
-## Scene 17: Right to win + beachhead
+---
 
-Target: 16.0 s · 29 words
+## STOP 7 · The way forward
 
-> Our beachhead is the Ernakulam cluster: Kochi, Fort Kochi, Cherai and the islands, all close to the airport. Every home on The Veedu is owner-hosted and checked in person.
+### Scene 17 · Beachhead · 44 words
+**On screen:** stylised Ernakulam map; pins drop as you name each place; positioning statement.
+> So where do we start? / The **Ernakulam cluster**: / Kochi, / Fort Kochi, / Cherai beach, / North Paravur, / Varapuzha, / and the Kadamakudy islands, / with the airport right there. // For travellers who want an authentic, safe Kerala stay, / The Veedu is the Kerala-only home of verified, owner-hosted stays.
 
-## Scene 18: KPI tree + Go/No-Go
+*Delivery:* name each place with a little affection. They're home.
 
-Target: 20.0 s · 44 words
+### Scene 18 · KPI tree + Go / No-Go · 59 words
+**On screen:** KPI tree branches grow; Go and No-Go cards slide in.
+> How will I know it's working? / Revenue is bookings, / times booking value, / times take rate. / Bookings are visitors times conversion. / Alongside: active hosts, occupancy, acquisition cost, / and a rating above 4.5. // The rule: / **50 hosts and 200 bookings** within three months of beta / means go. / Under 20 hosts or 50 bookings / means pivot, / to a booking engine for homestays.
 
-> How will we know it is working? Revenue is bookings, times booking value, times our take. Go ahead with fifty hosts and two hundred bookings within three months. With fewer than twenty hosts or fifty bookings, we pivot to a booking engine for hosts.
+*Delivery:* crisp and decisive. A PM making a call.
 
-## Scene 19: Key risks
+### Scene 19 · Key risks · 44 words
+**On screen:** five risk → mitigation rows.
+> The main risks, / and my answers. / Too few hosts: / partner with Kerala Tourism and host associations, / and waive early commissions. / Weak demand: target interstate and Gulf travellers. / Giant competitors: own the authenticity niche. / Regulation: list only compliant homes. / Quality: / visit every home **in person**.
 
-Target: 14.0 s · 26 words
+---
 
-> The risks, and our answers. Few hosts: partner with host associations and waive early commissions. Weak demand: target interstate and Gulf families. Quality: visit every home.
+## ARRIVAL · Outro
 
-## Scene 20: Outro
+### Scene 20 · Outro / CTA · 18 words
+**On screen:** dark backwater; roof mark; tagline; URL; "Product case study by Sid".
+> Kerala doesn't need another travel site. // It needs a **trusted way home**. // **The Veedu.** / Your home in Kerala.
 
-Target: 7.5 s · 13 words
+*Delivery:* slowest line in the video. Smile. Leave 2 seconds of silence at the end.
 
-> The Veedu. Your home in Kerala. See the live prototype at the link.
+### Scene 21 · Sources · 0 words
+**On screen:** sources list. **No voiceover:** soft music (if used) or ambient silence, then fade out.
 
-## Scene 21: Sources
+---
 
-Target: 6.0 s · 0 words
+## Numbers spoken in this script (Claude Code: keep in sync with `market.ts`)
 
-> (no voiceover)
+| Scene | Spoken | `market.ts` status |
+|---|---|---|
+| 1, 1B | 25.9 million visits (2025) | verified |
+| 4 | 25 million domestic; +13%; +36% vs pre-COVID | verified |
+| 4 | Foreign +11%; nearly a third below 2019 | verified |
+| 4 | Over ₹50,000 crore receipts | verified |
+| 4 | Ernakulam #1 foreign, #2 domestic | verified |
+| 5 | ~136,000 GCC visitors | verified |
+| 6 | ₹550–710 Cr TAM; 18%; ₹115 Cr SAM; 50 × 10 × ₹4,000; ₹2.4 Cr; ₹36 L | estimate (changed, see CHANGES.md) |
+| 7 | ~15% OTA commission | secondary (approx.; changed, see CHANGES.md) |
+| 7 | 97% domestic | verified (25.06M ÷ 25.88M) |
+| 7 | Six rooms max; owner on site | verified |
+| 9 | 15% or more | secondary (approx.) |
+| 15 | "Thousands" not classified (~6,000 vs ~1,800) | secondary → see [ALT] |
+| 18 | 50 hosts / 200 bookings; 20 / 50; 4.5 rating | targets (Sid's decision rules) |
 
+If any number changes during verification, update the line, log it in `voiceover/CHANGES.md`, and tell Sid before he records.
+
+## YouTube chapter titles (Claude Code adds the timestamps)
+Intro · Stop 1: Size the prize · Stop 2: Big forces (PESTEL) · Stop 3: The industry (Porter's Five Forces) · Stop 4: The customers · Stop 5: The competitors · Stop 6: Ourselves (SWOT & TOWS) · Stop 7: The way forward · Sources

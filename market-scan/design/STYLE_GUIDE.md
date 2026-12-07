@@ -88,7 +88,7 @@ Minimum text size: 28px (meta 24px only for source tags and "est." chips). Malay
 
 ## Captions
 
-Manrope 600 40px, cream on ink pill at 88%, radius 16, padding 12/24. Max 2 lines × ~42 characters, each ≥ 36 frames. Key numbers in gold.
+Manrope 600 40px, cream on ink pill at 88%, radius 16, padding 8/24. Max 2 lines × ~42 characters, each ≥ 36 frames. Key numbers in gold.
 
 ## Backwater Route
 

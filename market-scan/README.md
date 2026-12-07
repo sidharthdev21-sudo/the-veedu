@@ -14,7 +14,8 @@ It works muted: captions are burned in, and every number carries a source tag.
 | `video/out/thumbnail.png` | Thumbnail (positioning map + title) |
 | `video/out/veedu-market-scan.srt` | Captions file |
 | `storyboard.md` | Scene-by-scene plan: duration, on-screen text, VO, visual |
-| `voiceover/script.md` | Voiceover script, one block per scene (generated) |
+| `voiceover/script.md` | Final voiceover script with markup: the source for narration, captions and the SRT |
+| `voiceover/CHANGES.md` | Lines changed after fact-checking (read before recording) |
 | `SOURCES.md` | Every source, with links and caveats (generated) |
 
 ## Preview it
@@ -40,7 +41,8 @@ Remotion Studio opens in your browser. Pick **VeeduMarketScan** (full video), **
 | To change… | Edit |
 |---|---|
 | Any number (visits, fees, occupancy, model inputs) | `video/src/data/market.ts`. TAM/SAM/SOM are recomputed from these inputs automatically. Each entry has `source`, `asOf` and `status` (`verified` / `secondary` / `estimate`). |
-| Voiceover / caption text, scene minimum lengths | `video/src/script.ts` (main video and reel) |
+| Voiceover / caption text | `voiceover/script.md`, then `npm run vo:sync` (main video); `video/src/script.ts` (reel) |
+| Scene minimum lengths | `video/src/script.ts` |
 | Timing rules | `video/src/timeline.ts` (duration = words ÷ 2.5 + 1.5 s, never below the scene minimum) |
 | Colours, fonts, sizes, safe area | `video/src/theme.ts` |
 | A scene's layout or wording | `video/src/scenes/sNN-NN.tsx` (reel: `video/src/reel/Reel.tsx`) |
@@ -54,9 +56,9 @@ npm run docs
 
 ## Add your voiceover
 
-The main video ships with a **synthetic placeholder voiceover** in `video/public/voiceover/` (Piper TTS, a CC BY-SA 4.0 British voice; credited in `SOURCES.md`). To regenerate it after editing the script, run `bash scripts/make-voiceover.sh` from `video/` (needs Python 3, ffmpeg and internet access to GitHub). To use your own voice, replace those files:
+The main video ships with a **synthetic placeholder voiceover** in `video/public/voiceover/` (Piper TTS, a CC BY-SA 4.0 British voice; credited in `SOURCES.md`). To regenerate it after editing `voiceover/script.md`, run `npm run vo:tts` from `video/` (needs Python 3, ffmpeg and internet access to GitHub). To use your own voice, replace those files:
 
-1. Record one file per scene, named `scene-01.mp3` … `scene-21.mp3` (reel: `reel-01.mp3` … `reel-07.mp3`). Read from `voiceover/script.md`.
+1. Record one file per scene, named `scene-01.mp3` … `scene-20.mp3` (Scene 21 has no voice; Hook B is `scene-01b.mp3`; reel: `reel-01.mp3` … `reel-07.mp3`). Read from `voiceover/script.md`.
 2. Put them in `video/public/voiceover/`.
 3. Reopen Studio or render. Each scene's length now follows its audio (via `calculateMetadata`), and the captions stretch to match.
 

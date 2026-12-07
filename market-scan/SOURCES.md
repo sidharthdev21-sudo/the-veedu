@@ -38,4 +38,4 @@ Shown on screen in Scene 21. Status of every number is in `video/src/data/market
 
 ## Audio
 
-- Placeholder voiceover (main video): synthetic speech from the Piper TTS voice "en_GB southern_english_female (low)", trained on the OpenSLR 83 corpus (CC BY-SA 4.0, http://www.openslr.org/83/). Made with `video/scripts/make-voiceover.sh`. Replace it with your own recording.
+- Placeholder voiceover (main video): synthetic speech from the Piper TTS voice "en_GB southern_english_female (low)", trained on the OpenSLR 83 corpus (CC BY-SA 4.0, http://www.openslr.org/83/). Made with `video/scripts/make-voiceover.sh`. Script: `voiceover/script.md`. Replace it with Sid's recording.

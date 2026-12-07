@@ -107,7 +107,7 @@ export const motion = {
 } as const;
 
 // ---- 6.8 Captions ----
-export const captionStyle = { maxLines: 2, maxCharsPerLine: 42, minFrames: 36, pillOpacity: 0.88, padY: 12, padX: 24 } as const;
+export const captionStyle = { maxLines: 2, maxCharsPerLine: 42, minFrames: 36, pillOpacity: 0.88, padY: 8, padX: 24, lineHeight: 1.15 /* two lines + padding = 108px, inside 882–990 */ } as const;
 
 // ---- Step 3: the Backwater Route ----
 export const STOPS = [
