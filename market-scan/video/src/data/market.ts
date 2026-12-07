@@ -1,5 +1,6 @@
 // The Veedu: market scan. Single source of truth for every number on screen.
-// Draft for the Phase 0 checkpoint. Moves to video/src/data/market.ts in Phase 1.
+// Edit a value here and every scene, formula and caption that uses it updates.
+// status: verified = official/press source; secondary = research doc or third-party, unconfirmed; estimate = author model input.
 
 export type Status = 'verified' | 'secondary' | 'estimate';
 
@@ -45,7 +46,7 @@ export const facts = {
 
   // ---- Supply and platforms (secondary unless noted) ----
   airbnbListings: { id: 'airbnbListings', label: 'Airbnb active listings, Kerala', value: 9_547, unit: 'listings', source: 'secondary research', asOf: 'late 2026', status: 'secondary', note: 'Not confirmed; no statewide count found.' },
-  // PROPOSED CHANGE: 37% → 27% and ₹6,272 → ₹5,860 (AirROI "Kerala average", 12 months to Oct 2026).
+  // CHANGED (approved at checkpoint): 37% → 27% and ₹6,272 → ₹5,860 (AirROI "Kerala average", 12 months to Oct 2026).
   airbnbOccupancy: { id: 'airbnbOccupancy', label: 'Airbnb occupancy, Kerala avg', value: 27, unit: '%', source: 'AirROI, 12 mo to Oct 2026', sourceUrl: 'https://www.airroi.com/airbnb-data/india/kerala', asOf: 'Oct 2026', status: 'secondary', note: 'Was 37% in research doc. AirROI market average is 24.8–27%. AirDNA district pages: 23–34%.' },
   airbnbAdr: { id: 'airbnbAdr', label: 'Airbnb ADR, Kerala avg', value: 5_860, unit: '₹/night', source: 'AirROI, 12 mo to Oct 2026', sourceUrl: 'https://www.airroi.com/airbnb-data/india/kerala', asOf: 'Oct 2026', status: 'secondary', note: 'Was ₹6,272 in research doc.' },
   // CHANGED: ~1,735 → "1,200–1,600" (Booking.com's own Kerala homestay pages showed 1,204 and 1,578 on different dates).
@@ -86,5 +87,30 @@ export const sizing = (() => {
   const somRevenueLakh = (somGbv * CR * (f.takeRate.value / 100)) / 1e5;
   return { tamSupply, tamAirbnb, tamLow, tamHigh, tamMid, samShare, sam, somGbv, somShareOfSam: somGbv / sam, somRevenueLakh };
 })();
-// With the proposed inputs: tamSupply ≈ 710, tamAirbnb ≈ 551, SAM share ≈ 18.2%, SAM ≈ 115, SOM ≈ 2.4 Cr (≈2.1% of SAM), revenue ≈ ₹36 L.
+// With these inputs: tamSupply ≈ 710, tamAirbnb ≈ 551, SAM share ≈ 18.2%, SAM ≈ 115, SOM ≈ 2.4 Cr (≈2.1% of SAM), revenue ≈ ₹36 L.
 // With the research-doc inputs (37%, ₹6,272): 972 / 809, SAM ≈ 162.
+
+// Top foreign source markets, 2025 (share of foreign visits, %)
+export const topForeign = [
+  { label: "UK", value: 14.9 },
+  { label: "USA", value: 13.1 },
+  { label: "Oman", value: 7.9 },
+  { label: "Germany", value: 6.0 },
+  { label: "France", value: 5.7 },
+];
+export const topForeignSource = { source: KT25, status: "verified" as Status };
+
+// Domestic share of visits (derived from verified figures)
+export const domesticShare = (facts.domesticVisits.value / facts.totalVisits.value) * 100;
+
+// ---- Formatting helpers ----
+export const fmtInt = (n: number) => Math.round(n).toLocaleString("en-US");
+export const fmtM = (n: number, d = 2) => `${(n / 1e6).toFixed(d)}M`;
+export const fmtCr = (n: number) => `₹${fmtInt(n)} Cr`;
+// Round sizing outputs sensibly: nearest 5 Cr below 1,000, nearest 10 above.
+export const roundCr = (n: number) => (n >= 1000 ? Math.round(n / 10) * 10 : Math.round(n / 5) * 5);
+export const pct = (n: number, d = 0) => `${n.toFixed(d)}%`;
+
+// Source tag text for a fact
+export const tagOf = (fact: Fact) =>
+  fact.status === "secondary" && fact.source === "secondary research" ? "secondary research" : fact.source;
