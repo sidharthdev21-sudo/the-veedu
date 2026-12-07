@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Veedu: product screens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=Manjari:wght@400;700&display=block" rel="stylesheet">
+<style>
+  :root {
+    --teal: #0E5E5A; --green: #2F7D4F; --terra: #C8643B; --gold: #C9A227;
+    --cream: #F7F1E3; --ink: #1E2A2A; --mist: #9AA9A6; --line: #E6DECB; --card: #FFFDF8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Manrope, sans-serif; color: var(--ink); background: #E9E2D2; }
+  .serif { font-family: Fraunces, serif; }
+  .ml { font-family: Manjari, sans-serif; }
+
+  /* Gallery layout (overview image) */
+  .gallery { padding: 64px 72px 72px; }
+  .gallery h1 { font-family: Fraunces, serif; font-weight: 600; font-size: 44px; }
+  .gallery h1 b { color: var(--terra); font-weight: 700; }
+  .gallery .sub { color: #5d6b69; font-size: 18px; margin: 8px 0 40px; }
+  .row { display: flex; gap: 44px; flex-wrap: wrap; }
+  .phone { width: 414px; padding: 12px; background: #1E2A2A; border-radius: 56px; box-shadow: 0 24px 60px rgba(30,42,42,.25); }
+  .caption { margin-top: 18px; font-weight: 700; font-size: 18px; }
+  .caption span { display: block; font-weight: 500; color: #5d6b69; font-size: 15px; margin-top: 4px; }
+
+  /* Screen */
+  .screen { width: 390px; height: 844px; background: var(--cream); border-radius: 44px; overflow: hidden; position: relative; display: flex; flex-direction: column; }
+  .status { height: 50px; display: flex; align-items: center; justify-content: space-between; padding: 6px 30px 0 34px; font-weight: 700; font-size: 16px; flex-shrink: 0; }
+  .status .icons { display: flex; gap: 6px; align-items: center; }
+  .body { flex: 1; overflow: hidden; padding: 0 20px; }
+  .navbar { height: 84px; border-top: 1px solid var(--line); background: var(--card); display: flex; justify-content: space-around; padding-top: 10px; flex-shrink: 0; }
+  .navbar div { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; color: var(--mist); }
+  .navbar div.on { color: var(--teal); }
+
+  .brand { display: flex; align-items: center; gap: 8px; }
+  .brand .name { font-family: Fraunces, serif; font-weight: 700; font-size: 22px; color: var(--terra); line-height: 1; }
+  .brand .ml { color: var(--terra); font-size: 13px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; padding: 8px 0 14px; }
+  .iconbtn { width: 38px; height: 38px; border-radius: 50%; background: var(--card); border: 1px solid var(--line); display: grid; place-items: center; }
+
+  h2 { font-family: Fraunces, serif; font-weight: 600; font-size: 27px; line-height: 1.15; }
+  h3 { font-size: 16px; font-weight: 800; }
+  .muted { color: #5d6b69; }
+  .small { font-size: 13px; }
+  .tiny { font-size: 11.5px; }
+
+  .search { margin: 14px 0 12px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; display: flex; gap: 10px; align-items: center; font-size: 14px; }
+  .chips { display: flex; gap: 8px; overflow: hidden; margin-bottom: 10px; }
+  .chip { white-space: nowrap; padding: 7px 13px; border-radius: 999px; font-size: 13px; font-weight: 700; border: 1px solid var(--line); background: var(--card); }
+  .chip.on { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .chip.soft { background: #EFE6D2; border-color: #EFE6D2; font-weight: 600; }
+
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+  .listing { margin-bottom: 14px; }
+  .listing .art { height: 150px; position: relative; }
+  .listing .info { padding: 12px 14px 14px; }
+  .badge { display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 800; padding: 5px 9px; border-radius: 999px; }
+  .badge.v { background: #E3EFE7; color: var(--green); }
+  .badge.gold { background: #F6EDCB; color: #7c6210; }
+  .onart { position: absolute; left: 12px; top: 12px; display: flex; gap: 6px; }
+  .onart .badge { background: rgba(255,253,248,.95); }
+  .price { font-weight: 800; font-size: 16px; }
+  .price span { font-weight: 500; color: #5d6b69; font-size: 13px; }
+
+  .btn { display: flex; align-items: center; justify-content: center; gap: 8px; height: 52px; border-radius: 16px; font-weight: 800; font-size: 16px; color: #fff; background: var(--terra); }
+  .btn.teal { background: var(--teal); }
+  .btn.green { background: var(--green); }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
+  .sticky { padding: 12px 20px 26px; background: var(--card); border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-shrink: 0; }
+
+  .sec { margin-top: 16px; }
+  .rowx { display: flex; align-items: center; justify-content: space-between; }
+  .divider { height: 1px; background: var(--line); margin: 12px 0; }
+  .avatar { width: 52px; height: 52px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; font-family: Fraunces, serif; font-weight: 700; font-size: 19px; flex-shrink: 0; }
+  .exp { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
+  .exp .ic { width: 40px; height: 40px; border-radius: 12px; background: #EAF2EF; display: grid; place-items: center; flex-shrink: 0; }
+  .check { width: 22px; height: 22px; border-radius: 7px; border: 2px solid var(--mist); flex-shrink: 0; display: grid; place-items: center; }
+  .check.on { background: var(--teal); border-color: var(--teal); }
+  .field { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; }
+  .field label { display: block; font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: #6b7876; margin-bottom: 3px; }
+  .field div { font-weight: 700; font-size: 15px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 10px 12px; }
+  .stat b { display: block; font-family: Fraunces, serif; font-size: 22px; font-weight: 700; }
+  .note { background: #F1EAD8; border-radius: 14px; padding: 11px 13px; font-size: 13px; display: flex; gap: 10px; }
+  .steps { display: flex; flex-direction: column; gap: 0; }
+  .step { display: flex; gap: 12px; }
+  .step .dot { width: 26px; display: flex; flex-direction: column; align-items: center; }
+  .step .dot i { width: 24px; height: 24px; border-radius: 50%; background: var(--teal); color: #fff; font-style: normal; font-weight: 800; font-size: 12px; display: grid; place-items: center; }
+  .step .dot s { flex: 1; width: 2px; background: var(--line); text-decoration: none; min-height: 12px; }
+  .step .t { padding-bottom: 12px; font-size: 14px; }
+  .radio { width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--mist); }
+  .radio.on { border: 6px solid var(--teal); }
+  .bar { height: 8px; border-radius: 99px; background: #E6DECB; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--gold); }
+  .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; font-size: 12.5px; font-weight: 700; }
+  .cal .h { color: var(--mist); font-size: 11px; }
+  .cal span { height: 34px; display: grid; place-items: center; border-radius: 10px; }
+  .cal .bk { background: #D9EAE6; color: var(--teal); }
+  .cal .rq { background: #F6E2D8; color: var(--terra); }
+  .cal .sel { background: var(--teal); color: #fff; }
+  .cal .rng { background: #D9EAE6; color: var(--teal); }
+  .cal .past { color: #c3cbc9; }
+  .tag { font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 6px; }
+  .toggle { display: flex; background: #EFE6D2; border-radius: 999px; padding: 3px; font-size: 12px; font-weight: 800; }
+  .toggle span { padding: 5px 10px; border-radius: 999px; }
+  .toggle .on { background: var(--card); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .cl { display: flex; gap: 11px; align-items: flex-start; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .cl:last-child { border-bottom: 0; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+// ---------- icons (stroke SVGs) ----------
+const I = (d, s = 20, c = "currentColor", w = 2) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ic = {
+  house: '<path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+  bag: '<rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+  bell: '<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
+  shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+  boat: '<path d="M3 15h18l-3 4H6z"/><path d="M12 15V4l6 8h-6"/>',
+  pot: '<path d="M4 10h16v3a8 8 0 0 1-16 0z"/><path d="M8 6c0-1 1-1 1-2M12 6c0-1 1-1 1-2M16 6c0-1 1-1 1-2"/>',
+  palm: '<path d="M12 21V10"/><path d="M12 10C9 6 5 6 3 8c3 0 6 1 9 2zM12 10c3-4 7-4 9-2-3 0-6 1-9 2zM12 10c-1-4 1-7 3-8-1 3-2 5-3 8z"/>',
+  chat: '<path d="M4 5h16v11H9l-5 4z"/>',
+  lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+  cal: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+  wallet: '<rect x="3" y="6" width="18" height="14" rx="2"/><path d="M16 13h2M3 10h18"/>',
+  edit: '<path d="M4 20h4L19 9l-4-4L4 16z"/>',
+  camera: '<rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l2-3h4l2 3"/>',
+  list: '<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
+  pin: '<path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>', minus: '<path d="M5 12h14"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  gift: '<rect x="4" y="9" width="16" height="11" rx="1"/><path d="M12 9v11M3 9h18M12 9c-2-4-6-4-6-1s6 1 6 1zm0 0c2-4 6-4 6-1s-6 1-6 1z"/>',
+};
+
+// ---------- illustration (no photos) ----------
+const art = (v = 0) => {
+  const sky = [["#CFE3DD", "#F7F1E3"], ["#F3D9C4", "#F7F1E3"], ["#D6E6D3", "#F7F1E3"]][v];
+  const water = v === 1 ? "#E7CFA9" : "#8FBDB4";
+  return `<svg width="100%" height="100%" viewBox="0 0 350 150" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="g${v}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient></defs>
+    <rect width="350" height="150" fill="url(#g${v})"/>
+    <circle cx="${v === 1 ? 270 : 70}" cy="42" r="18" fill="#C9A227" opacity=".55"/>
+    <rect y="112" width="350" height="38" fill="${water}" opacity=".75"/>
+    <path d="M0 120 Q 40 114 80 120 T 160 120 T 240 120 T 350 120" stroke="#fff" stroke-width="2" fill="none" opacity=".6"/>
+    <g transform="translate(${v === 2 ? 60 : 150},44)">
+      <path d="M-12 40 L40 6 L92 40 Z" fill="#C8643B"/>
+      <path d="M-4 40 L40 12 L84 40 Z" fill="#A9512F" opacity=".35"/>
+      <rect x="2" y="40" width="76" height="34" fill="#FFFDF8"/>
+      <rect x="32" y="50" width="16" height="24" fill="#0E5E5A"/>
+      <rect x="10" y="48" width="14" height="12" fill="#9AA9A6" opacity=".6"/>
+      <rect x="56" y="48" width="14" height="12" fill="#9AA9A6" opacity=".6"/>
+      <rect x="-2" y="72" width="84" height="4" fill="#1E2A2A" opacity=".25"/>
+    </g>
+    <g stroke="#2F7D4F" stroke-width="3" fill="none" stroke-linecap="round" opacity=".85">
+      <path d="M${v === 2 ? 270 : 40} 112 C ${v === 2 ? 268 : 42} 90 ${v === 2 ? 272 : 38} 70 ${v === 2 ? 276 : 34} 52"/>
+      <path d="M${v === 2 ? 276 : 34} 52 c-14 -6 -26 0 -30 8 M${v === 2 ? 276 : 34} 52 c12 -8 26 -4 30 4 M${v === 2 ? 276 : 34} 52 c-4 -12 2 -22 10 -26 M${v === 2 ? 276 : 34} 52 c-12 -2 -20 6 -22 14"/>
+      <path d="M${v === 2 ? 310 : 300} 112 C ${v === 2 ? 312 : 302} 96 ${v === 2 ? 308 : 298} 82 ${v === 2 ? 312 : 304} 70"/>
+      <path d="M${v === 2 ? 312 : 304} 70 c-12 -4 -22 2 -24 8 M${v === 2 ? 312 : 304} 70 c10 -6 22 -2 24 4 M${v === 2 ? 312 : 304} 70 c-2 -10 2 -18 9 -21"/>
+    </g>
+    ${v === 0 ? '<path d="M210 126 q 20 6 40 0 l-4 5 h-32 z" fill="#1E2A2A" opacity=".55"/>' : ""}
+  </svg>`;
+};
+
+const status = (overlay = false) => `<div class="status" style="${overlay ? "position:absolute;left:0;right:0;top:0;z-index:2" : ""}"><span>9:41</span><span class="icons">
+  <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+  <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 4a10 10 0 0 1 14 0M3.5 6.8a6.5 6.5 0 0 1 9 0M6 9.4a3 3 0 0 1 4 0"/></svg>
+  <svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="17" height="8" rx="2" fill="currentColor"/><rect x="24" y="4" width="1.6" height="4" rx=".8" fill="currentColor" opacity=".5"/></svg>
+</span></div>`;
+
+const brand = `<div class="brand">${I(ic.house, 26, "#C8643B", 2)}<div><div class="name">The Veedu</div><div class="ml">വീട്</div></div></div>`;
+const guestNav = (on) => `<div class="navbar">${[["Explore", ic.search], ["Saved", ic.heart], ["Trips", ic.bag], ["Profile", ic.user]]
+  .map(([l, d]) => `<div class="${l === on ? "on" : ""}">${I(d, 22)}${l}</div>`).join("")}</div>`;
+const hostNav = (on) => `<div class="navbar">${[["Today", ic.house], ["Calendar", ic.cal], ["Payouts", ic.wallet], ["Listing", ic.edit]]
+  .map(([l, d]) => `<div class="${l === on ? "on" : ""}">${I(d, 22)}${l}</div>`).join("")}</div>`;
+const verified = `<span class="badge v">${I(ic.check, 13, "#2F7D4F", 3)} Verified</span>`;
+const gold = `<span class="badge gold">Kerala Tourism · Gold</span>`;
+
+// ---------- screens ----------
+const S = [];
+
+// 1. Explore
+S.push({ id: "01-explore", title: "Explore Ernakulam", sub: "Area browse, verified badges, host-first cards", html: `
+  ${status()}
+  <div class="body">
+    <div class="topbar">${brand}<div class="iconbtn">${I(ic.bell, 19)}</div></div>
+    <h2>Find your home<br>in Kochi</h2>
+    <div class="search">${I(ic.search, 18, "#6b7876")}<div><b>Where in Ernakulam?</b><div class="tiny muted">18–21 Dec · 2 guests</div></div></div>
+    <div class="chips"><span class="chip on">All areas</span><span class="chip">Fort Kochi</span><span class="chip">Cherai beach</span><span class="chip">Kadamakudy</span></div>
+    <div class="chips"><span class="chip soft">🍛 Home-cooked meals</span><span class="chip soft">🛶 Backwaters</span><span class="chip soft">Heritage</span></div>
+    <div class="card listing"><div class="art">${art(0)}<div class="onart">${verified}${gold}</div>
+      <div class="iconbtn" style="position:absolute;right:12px;top:10px;width:34px;height:34px">${I(ic.heart, 17)}</div></div>
+      <div class="info"><div class="rowx"><h3>Mariamma's heritage home</h3><div class="price">₹4,200<span> /night</span></div></div>
+      <div class="small muted" style="margin-top:3px">Fort Kochi · Hosted by Mariamma & Joseph</div>
+      <div class="small" style="margin-top:6px;color:#2F7D4F;font-weight:700">Kerala breakfast included · Canoe trips</div></div></div>
+    <div class="card listing"><div class="art">${art(1)}<div class="onart">${verified}</div></div></div>
+  </div>
+  ${guestNav("Explore")}` });
+
+// 2. Listing detail
+S.push({ id: "02-listing", title: "Host-first listing", sub: "Verification proof, host story, local experiences", html: `
+  <div style="height:250px;position:relative;flex-shrink:0">${art(0)}${status(true)}
+    <div class="iconbtn" style="position:absolute;left:18px;top:58px">${I(ic.back, 19)}</div>
+    <div class="iconbtn" style="position:absolute;right:18px;top:58px">${I(ic.heart, 18)}</div></div>
+  <div class="body" style="padding-top:14px">
+    <div style="display:flex;gap:6px">${verified}${gold}</div>
+    <h2 style="margin-top:8px;font-size:24px">Mariamma's heritage home</h2>
+    <div class="small muted" style="margin-top:3px">${I(ic.pin, 13)} Fort Kochi · 3 rooms · 1920s Kerala house</div>
+    <div class="note" style="margin-top:12px;background:#E3EFE7">${I(ic.shield, 22, "#2F7D4F")}<div><b>Checked in person by The Veedu</b><div class="tiny muted" style="margin-top:2px">Visited 12 Nov 2026 · rooms, safety and kitchen match this page</div></div></div>
+    <div class="sec rowx" style="justify-content:flex-start;gap:12px"><div class="avatar">MJ</div><div><h3>Meet Mariamma & Joseph</h3><div class="small muted">Hosting since 2019 · Malayalam, English</div></div></div>
+    <p class="small" style="margin-top:8px;line-height:1.5">“We've lived in this house for forty years. Stay with us, eat what we eat, and Joseph will take you out on the canals at sunrise.”</p>
+    <h3 class="sec">What you'll do here</h3>
+    <div class="card" style="margin-top:8px">
+      <div class="exp"><div class="ic">${I(ic.boat, 20, "#0E5E5A")}</div><div style="flex:1"><b class="small">Sunrise canoe on the canals</b><div class="tiny muted">With Joseph · 2 hrs</div></div><b class="small">₹800</b></div>
+      <div class="divider" style="margin:0 12px"></div>
+      <div class="exp"><div class="ic">${I(ic.pot, 20, "#0E5E5A")}</div><div style="flex:1"><b class="small">Cook a Kerala lunch</b><div class="tiny muted">In Mariamma's kitchen</div></div><b class="small">₹1,200</b></div>
+    </div>
+  </div>
+  <div class="sticky"><div><div class="price">₹4,200<span> /night</span></div><div class="tiny muted">Breakfast included</div></div><div class="btn" style="flex:1;max-width:190px">Send enquiry</div></div>` });
+
+// 3. Enquiry
+S.push({ id: "03-enquiry", title: "Enquiry, then confirm", sub: "No payment yet; the host replies on WhatsApp", html: `
+  ${status()}
+  <div class="body">
+    <div class="topbar"><div class="iconbtn">${I(ic.back, 19)}</div><b>Send an enquiry</b><div style="width:38px"></div></div>
+    <div class="card" style="display:flex;gap:12px;padding:10px;align-items:center"><div style="width:64px;height:54px;border-radius:12px;overflow:hidden">${art(0)}</div><div><b class="small">Mariamma's heritage home</b><div class="tiny muted">Fort Kochi · ₹4,200/night</div></div></div>
+    <div class="sec card" style="padding:12px 12px 10px">
+      <div class="rowx" style="margin-bottom:8px"><b class="small">December 2026</b><span class="tiny muted">3 nights</span></div>
+      <div class="cal">${["M","T","W","T","F","S","S"].map(d=>`<span class="h" style="height:18px">${d}</span>`).join("")}
+        ${[14,15,16,17].map(d=>`<span>${d}</span>`).join("")}<span class="sel">18</span><span class="rng">19</span><span class="rng">20</span>
+        <span class="sel">21</span>${[22,23,24,25,26,27].map(d=>`<span>${d}</span>`).join("")}</div>
+    </div>
+    <div class="grid2 sec" style="margin-top:10px">
+      <div class="field"><label>Guests</label><div class="rowx">2 adults <span style="display:flex;gap:6px">${I(ic.minus,16,"#6b7876")}${I(ic.plus,16,"#0E5E5A")}</span></div></div>
+      <div class="field"><label>Arriving</label><div>Kochi airport</div></div>
+    </div>
+    <h3 class="sec" style="margin-top:14px;font-size:14px">Add experiences</h3>
+    <div class="rowx" style="margin-top:8px;font-size:14px"><span style="display:flex;gap:10px;align-items:center"><span class="check on">${I(ic.check,14,"#fff",3)}</span>Sunrise canoe · 2 people</span><b>₹1,600</b></div>
+    <div class="rowx" style="margin-top:8px;font-size:14px"><span style="display:flex;gap:10px;align-items:center"><span class="check"></span>Cook a Kerala lunch</span><span class="muted">₹1,200</span></div>
+    <div class="field sec" style="margin-top:12px"><label>Message to Mariamma</label><div style="font-weight:500;font-size:14px">Hi! We're vegetarian and arrive around 2 pm.</div></div>
+    <div class="note" style="margin-top:12px">${I(ic.clock, 18, "#0E5E5A")}<div><b>No payment now.</b> Mariamma usually replies on WhatsApp within 2 hours.</div></div>
+  </div>
+  <div class="sticky"><div class="btn green" style="flex:1">${I(ic.chat, 19, "#fff")} Send on WhatsApp</div></div>` });
+
+// 4. Held payment
+S.push({ id: "04-payment", title: "Protected payment", sub: "Money held until check-in", html: `
+  ${status()}
+  <div class="body">
+    <div class="topbar"><div class="iconbtn">${I(ic.back, 19)}</div><b>Confirm & pay</b><div style="width:38px"></div></div>
+    <div class="note" style="background:#E3EFE7;font-size:14px">${I(ic.check, 20, "#2F7D4F", 3)}<div><b>Mariamma confirmed your stay</b><div class="tiny muted" style="margin-top:2px">18–21 Dec · 2 guests · held for 24 hours</div></div></div>
+    <div class="card sec" style="padding:14px">
+      <div class="rowx small"><span>₹4,200 × 3 nights</span><span>₹12,600</span></div>
+      <div class="rowx small" style="margin-top:8px"><span>Sunrise canoe × 2</span><span>₹1,600</span></div>
+      <div class="rowx small" style="margin-top:8px"><span>Service fee</span><span style="color:#2F7D4F;font-weight:700">₹0</span></div>
+      <div class="divider"></div>
+      <div class="rowx"><b>Total</b><b class="serif" style="font-size:22px">₹14,200</b></div>
+    </div>
+    <h3 class="sec" style="font-size:15px">How your money is protected</h3>
+    <div class="steps" style="margin-top:10px">
+      <div class="step"><div class="dot"><i>1</i><s></s></div><div class="t"><b>You pay now</b><div class="tiny muted">UPI or card, through a secure payment partner</div></div></div>
+      <div class="step"><div class="dot"><i>2</i><s></s></div><div class="t"><b>The Veedu holds it</b><div class="tiny muted">Free cancellation until 11 Dec</div></div></div>
+      <div class="step"><div class="dot"><i style="background:#C9A227">3</i></div><div class="t"><b>Released to Mariamma after check-in</b><div class="tiny muted">Not as described? Tell us within 24 hours</div></div></div>
+    </div>
+    <h3 style="font-size:15px;margin-top:4px">Pay with</h3>
+    <div class="card" style="margin-top:8px">
+      <div class="rowx" style="padding:12px 14px"><span style="display:flex;gap:10px;align-items:center"><span class="radio on"></span><b class="small">UPI</b></span><span class="tiny muted">Any UPI app</span></div>
+      <div class="divider" style="margin:0"></div>
+      <div class="rowx" style="padding:12px 14px"><span style="display:flex;gap:10px;align-items:center"><span class="radio"></span><b class="small">Debit / credit card</b></span></div>
+    </div>
+  </div>
+  <div class="sticky"><div class="btn" style="flex:1">${I(ic.lock, 18, "#fff")} Pay ₹14,200 securely</div></div>` });
+
+// 5. Host dashboard
+S.push({ id: "05-host-today", title: "Host dashboard", sub: "Enquiries, calendar, Malayalam toggle", html: `
+  ${status()}
+  <div class="body">
+    <div class="topbar"><div><div class="tiny muted" style="font-weight:700">HOST</div><h2 style="font-size:24px">Namaskaram,<br>Mariamma</h2></div><div class="toggle"><span class="on">EN</span><span class="ml">മല</span></div></div>
+    <div class="grid3">
+      <div class="stat"><span class="tiny muted">New enquiries</span><b style="color:#C8643B">3</b></div>
+      <div class="stat"><span class="tiny muted">December</span><b>₹38,400</b></div>
+      <div class="stat"><span class="tiny muted">Status</span><b style="font-size:15px;color:#2F7D4F;margin-top:6px">✓ Verified</b></div>
+    </div>
+    <div class="card sec" style="padding:12px">
+      <div class="rowx" style="margin-bottom:8px"><b class="small">This fortnight</b><span class="tiny"><span class="tag" style="background:#D9EAE6;color:#0E5E5A">Booked</span> <span class="tag" style="background:#F6E2D8;color:#C8643B">Request</span></span></div>
+      <div class="cal">${["M","T","W","T","F","S","S"].map(d=>`<span class="h" style="height:18px">${d}</span>`).join("")}
+        <span class="past">7</span><span class="past">8</span><span class="bk">9</span><span class="bk">10</span><span class="bk">11</span><span>12</span><span>13</span>
+        <span class="bk">14</span><span class="bk">15</span><span>16</span><span>17</span><span class="rq">18</span><span class="rq">19</span><span class="rq">20</span></div>
+    </div>
+    <div class="rowx sec"><h3>New enquiries</h3><span class="small" style="color:#0E5E5A;font-weight:800">See all</span></div>
+    <div class="card" style="margin-top:8px;padding:12px">
+      <div class="rowx"><div><b>Ananya R.</b><div class="tiny muted">18–21 Dec · 2 guests · + sunrise canoe</div></div><b class="small">₹14,200</b></div>
+      <div class="small" style="margin-top:6px;background:#F7F1E3;padding:8px 10px;border-radius:10px">“We're vegetarian and arrive around 2 pm.”</div>
+      <div class="grid2" style="margin-top:10px"><div class="btn ghost" style="height:42px;font-size:14px">Decline</div><div class="btn teal" style="height:42px;font-size:14px">${I(ic.chat,16,"#fff")} Accept</div></div>
+    </div>
+    <div class="card" style="margin-top:10px;padding:12px"><div class="rowx"><div><b>Tom & Priya</b><div class="tiny muted">27–30 Dec · 2 guests</div></div><span class="tag" style="background:#F6E2D8;color:#C8643B">Replies in 1h</span></div></div>
+  </div>
+  ${hostNav("Today")}` });
+
+// 6. Payouts
+S.push({ id: "06-host-payouts", title: "Host payouts", sub: "Commission-free first 5 bookings, then ~15%", html: `
+  ${status()}
+  <div class="body">
+    <div class="topbar"><h2 style="font-size:26px">Payouts</h2><div class="iconbtn">${I(ic.info, 19)}</div></div>
+    <div class="card" style="padding:14px;background:#FBF5E2;border-color:#EEDFA9">
+      <div style="display:flex;gap:10px;align-items:center">${I(ic.gift, 22, "#7c6210")}<b>Welcome offer: 0% commission</b></div>
+      <div class="small muted" style="margin:6px 0 10px">On your first 5 bookings. Then a flat 15%.</div>
+      <div class="bar"><i style="width:60%"></i></div><div class="rowx tiny" style="margin-top:6px;font-weight:700"><span>3 of 5 used</span><span class="muted">2 left</span></div>
+    </div>
+    <div class="card sec" style="padding:14px;background:#0E5E5A;color:#fff;border:0">
+      <div class="tiny" style="opacity:.8;font-weight:700">NEXT PAYOUT</div>
+      <div class="serif" style="font-size:32px;font-weight:700;margin-top:2px">₹12,600</div>
+      <div class="small" style="opacity:.85">Releases 19 Dec, after Ananya checks in · to SBI ••4821</div>
+    </div>
+    <div class="rowx sec"><h3>December</h3><span class="small muted">₹38,400 earned</span></div>
+    ${[["Ananya R.","18–21 Dec","12,600","Held"],["Dev & Meera","14–18 Dec","16,800","Paid"],["Lena K.","9–11 Dec","9,000","Paid"]].map(([n,d,a,s])=>`
+      <div class="card" style="margin-top:8px;padding:11px 13px"><div class="rowx"><div><b class="small">${n}</b><div class="tiny muted">${d} · commission ₹0 <span style="color:#7c6210;font-weight:700">welcome</span></div></div>
+      <div style="text-align:right"><b class="small">₹${a}</b><div class="tiny" style="font-weight:800;color:${s==="Paid"?"#2F7D4F":"#C9A227"}">${s}</div></div></div></div>`).join("")}
+  </div>
+  ${hostNav("Payouts")}` });
+
+// 7. Verification visit (ops)
+S.push({ id: "07-ops-verification", title: "Verification visit", sub: "Ops checklist that grants the badge", html: `
+  ${status()}
+  <div class="body">
+    <div class="topbar"><div class="iconbtn">${I(ic.back, 19)}</div><b>Verification visit</b><span class="tag" style="background:#EFE6D2">OPS</span></div>
+    <div class="card" style="display:flex;gap:12px;padding:10px;align-items:center"><div style="width:64px;height:54px;border-radius:12px;overflow:hidden">${art(2)}</div><div><b class="small">Thomas's lakeside home</b><div class="tiny muted">Kadamakudy · visit 7 Dec, 10:30</div></div></div>
+    <div class="rowx sec"><h3>Checklist</h3><span class="small" style="font-weight:800;color:#0E5E5A">6 of 7</span></div>
+    <div class="card" style="margin-top:8px;padding:2px 14px">
+      ${[["Kerala Tourism certificate matches","Gold · valid to Mar 2028",1],["Host ID checked","Aadhaar seen, not stored",1],["Rooms match listing photos","3 rooms",1],["Fire extinguisher & first-aid kit","",1],["Kitchen & water hygiene","",1],["Host lives on site","Owner-hosted",1],["Upload 6 fresh photos","2 of 6 added",0]].map(([t,s,on])=>`
+        <div class="cl"><span class="check ${on?"on":""}">${on?I(ic.check,14,"#fff",3):""}</span><div style="flex:1"><b style="font-weight:700">${t}</b>${s?`<div class="tiny muted">${s}</div>`:""}</div>${!on?I(ic.camera,18,"#0E5E5A"):""}</div>`).join("")}
+    </div>
+    <div class="field sec" style="margin-top:12px"><label>Visitor notes</label><div style="font-weight:500;font-size:14px">Warm host, spotless rooms. Canoe and fishing trips on offer.</div></div>
+  </div>
+  <div class="sticky" style="flex-direction:column;align-items:stretch;gap:6px"><div class="btn teal" style="opacity:.45">${I(ic.shield, 18, "#fff")} Grant Verified badge</div><div class="tiny muted" style="text-align:center">Complete all 7 checks to grant</div></div>` });
+
+// ---------- render ----------
+const mode = new URLSearchParams(location.search).get("mode") || "gallery";
+const root = document.getElementById("root");
+if (mode === "gallery") {
+  root.innerHTML = `<div class="gallery"><h1><b>The Veedu</b> · product screens</h1><div class="sub">Guest app, host app and ops tool, built from the market scan. Sample data; illustrations stand in for photos.</div>
+    <div class="row">${S.map((s) => `<div><div class="phone"><div class="screen" id="${s.id}">${s.html}</div></div><div class="caption">${s.title}<span>${s.sub}</span></div></div>`).join("")}</div></div>`;
+} else {
+  root.innerHTML = `<div style="display:flex;flex-wrap:wrap;gap:20px;padding:20px">${S.map((s) => `<div class="screen" id="${s.id}" style="border-radius:0">${s.html}</div>`).join("")}</div>`;
+}
+document.fonts.ready.then(() => document.body.setAttribute("data-ready", "1"));
+</script>
+</body>
+</html>
