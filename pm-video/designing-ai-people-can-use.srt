@@ -1,0 +1,771 @@
+1
+00:00:00,000 --> 00:00:06,467
+Welcome! This video explains how to design AI products that people actually find helpful.
+
+2
+00:00:06,733 --> 00:00:12,767
+It's based on the People plus AI Guidebook, a free guide made by Google's research team.
+
+3
+00:00:13,033 --> 00:00:15,433
+No tech background needed.
+
+4
+00:00:15,700 --> 00:00:23,000
+AI means software that learns patterns from examples, instead of following rules a person wrote by hand.
+
+5
+00:00:23,267 --> 00:00:30,900
+The guide's big idea is simple. Start with what people need, then decide if, and how, AI can help.
+
+6
+00:00:31,167 --> 00:00:34,633
+The guide has six chapters, and so does this video.
+
+7
+00:00:34,900 --> 00:00:42,167
+What people need. The data behind AI How people picture it working. Trust. Feedback and control.
+
+8
+00:00:42,433 --> 00:00:45,200
+And what to do when things go wrong.
+
+9
+00:00:45,467 --> 00:00:49,833
+The guide uses pretend apps as examples. We'll meet four of them.
+
+10
+00:00:50,100 --> 00:00:53,233
+RUN, a fitness app that suggests running routes.
+
+11
+00:00:53,500 --> 00:00:58,600
+PlantPal. You snap a photo of a plant and it tells you if it's safe for your pet.
+
+12
+00:00:58,867 --> 00:01:02,667
+Plannerific, which helps you plan a birthday party or a wedding.
+
+13
+00:01:02,933 --> 00:01:06,633
+And Develocity, which helps programmers write code.
+
+14
+00:01:06,900 --> 00:01:10,467
+Chapter one. Understanding what people need.
+
+15
+00:01:10,733 --> 00:01:13,433
+Teams usually start in one of two ways.
+
+16
+00:01:13,700 --> 00:01:16,800
+People-first means you begin with a real problem.
+
+17
+00:01:17,067 --> 00:01:20,167
+For example, runners get bored and stop running.
+
+18
+00:01:20,433 --> 00:01:24,767
+Technology-first means you begin with a new ability, and look for a use.
+
+19
+00:01:25,033 --> 00:01:29,500
+Both can work, if you talk to real users and check your guesses.
+
+20
+00:01:29,767 --> 00:01:35,367
+Before adding AI, ask honestly: does it make the experience better, or worse?
+
+21
+00:01:35,633 --> 00:01:39,133
+Think about stakes. A wrong song suggestion is fine.
+
+22
+00:01:39,400 --> 00:01:41,633
+A wrong medicine dose is not.
+
+23
+00:01:41,900 --> 00:01:46,733
+Think about the situation. Some moments feel wrong to hand over to a machine.
+
+24
+00:01:47,000 --> 00:01:53,033
+And think about cost. AI can be far more expensive to run than a simple rule.
+
+25
+00:01:53,300 --> 00:01:55,867
+AI is not always the answer.
+
+26
+00:01:56,133 --> 00:02:06,367
+It shines at personal suggestions, like movies you might like, at predicting things, like how crowded a place will be, and at understanding photos and speech.
+
+27
+00:02:06,633 --> 00:02:18,167
+Simple rules are better when you need the same result every time, like a credit card form, when mistakes are very costly, or when people need a clear reason for a decision.
+
+28
+00:02:18,433 --> 00:02:23,967
+Often one feature needs several AI steps working together. Take PlantPal.
+
+29
+00:02:24,233 --> 00:02:28,333
+First, it separates the plants from everything else in the photo.
+
+30
+00:02:28,600 --> 00:02:31,467
+Then it guesses which plant you're asking about.
+
+31
+00:02:31,733 --> 00:02:34,133
+Next, it identifies the plant.
+
+32
+00:02:34,400 --> 00:02:38,267
+Finally, it judges how likely the plant is to be poisonous.
+
+33
+00:02:38,533 --> 00:02:41,700
+A mistake at any step can spoil the answer.
+
+34
+00:02:41,967 --> 00:02:46,833
+Next, write down exactly what you want the AI to do. Here's RUN.
+
+35
+00:02:47,100 --> 00:02:52,267
+The main goal: suggest a variety of runs, so people don't get bored and quit.
+
+36
+00:02:52,533 --> 00:02:57,100
+The smaller goals: the runner also needs to warm up, and carry water.
+
+37
+00:02:57,367 --> 00:03:04,167
+The unsaid details: people rarely mention their fitness level, their safety, or how much time they have.
+
+38
+00:03:04,433 --> 00:03:08,267
+And the trade-offs. Chasing one goal can hurt another.
+
+39
+00:03:08,533 --> 00:03:13,867
+Here's why that matters. Say RUN is told to keep people engaged, and nothing else.
+
+40
+00:03:14,133 --> 00:03:19,733
+It might learn to suggest prettier, and then riskier and riskier trails, because those get clicks.
+
+41
+00:03:20,000 --> 00:03:24,300
+The AI did what it was told, not what people wanted.
+
+42
+00:03:24,567 --> 00:03:27,033
+There are two ways AI can help.
+
+43
+00:03:27,300 --> 00:03:31,100
+Automation means the AI does the whole job for you.
+
+44
+00:03:31,367 --> 00:03:36,800
+People like this for boring, repetitive tasks, or tasks they can't do themselves.
+
+45
+00:03:37,067 --> 00:03:41,867
+Augmentation means the AI makes you better at a job you still do.
+
+46
+00:03:42,133 --> 00:03:48,900
+People prefer this when they enjoy the task, when they're responsible for the result, or when the stakes are high.
+
+47
+00:03:49,167 --> 00:03:53,900
+A radiologist still double-checks the AI's scan.
+
+48
+00:03:54,167 --> 00:03:57,733
+The guide suggests writing an interaction design policy.
+
+49
+00:03:58,000 --> 00:04:01,100
+Think of it as the rules of play for your AI
+
+50
+00:04:01,367 --> 00:04:02,900
+What should it do well?
+
+51
+00:04:03,167 --> 00:04:06,167
+What must it never do, even if someone asks?
+
+52
+00:04:06,433 --> 00:04:08,700
+When is an answer good enough to show?
+
+53
+00:04:08,967 --> 00:04:16,233
+And who could get hurt, and how? Plannerific's rules, for example, say never guess a guest's gender from their name.
+
+54
+00:04:16,500 --> 00:04:21,800
+No AI is perfect, and people change how they use tools over time.
+
+55
+00:04:22,067 --> 00:04:29,633
+So imagine what could go wrong early, keep watching after launch, and decide up front what you will and won't build.
+
+56
+00:04:29,900 --> 00:04:33,667
+Chapter two. Data, the food AI learns from.
+
+57
+00:04:33,933 --> 00:04:37,833
+AI learns by spotting patterns in lots of examples.
+
+58
+00:04:38,100 --> 00:04:40,167
+A model is simply what it learned.
+
+59
+00:04:40,433 --> 00:04:47,033
+So data is its fuel. Without enough good examples, even the smartest AI will fail.
+
+60
+00:04:47,300 --> 00:04:49,400
+Good data has four qualities.
+
+61
+00:04:49,667 --> 00:04:53,533
+It's accurate. A photo labelled rose really is a rose.
+
+62
+00:04:53,800 --> 00:04:56,167
+It's complete, with no big gaps.
+
+63
+00:04:56,433 --> 00:05:00,467
+It represents everyone who'll use the product, not just one group.
+
+64
+00:05:00,733 --> 00:05:03,467
+Otherwise the AI can be unfair.
+
+65
+00:05:03,733 --> 00:05:07,167
+And it's fresh, because the world keeps changing.
+
+66
+00:05:07,433 --> 00:05:09,633
+Here's how to build your data well.
+
+67
+00:05:09,900 --> 00:05:14,367
+Start from what users need, not just whatever data is lying around.
+
+68
+00:05:14,633 --> 00:05:20,067
+Build a quick prototype and test it with real people before collecting lots of data.
+
+69
+00:05:20,333 --> 00:05:23,900
+When people label examples, give them clear instructions.
+
+70
+00:05:24,167 --> 00:05:26,800
+Try it first with five to ten labellers.
+
+71
+00:05:27,067 --> 00:05:30,567
+And write down where your data came from, like a food label.
+
+72
+00:05:30,833 --> 00:05:33,600
+The guide calls these Data Cards.
+
+73
+00:05:33,867 --> 00:05:41,100
+Labelling isn't always simple. Ask ten people if a joke is offensive, and they may honestly disagree.
+
+74
+00:05:41,367 --> 00:05:47,467
+So choose labellers with the right experience and backgrounds, and explain the task clearly.
+
+75
+00:05:47,733 --> 00:05:52,167
+After launch, the AI can keep learning from how people use it.
+
+76
+00:05:52,433 --> 00:05:59,667
+But that's real people's information. Ask permission, protect it, and let people change their minds.
+
+77
+00:05:59,933 --> 00:06:02,867
+How do you know if the AI is any good?
+
+78
+00:06:03,133 --> 00:06:07,267
+Technical scores, like accuracy on a test, are easy to measure.
+
+79
+00:06:07,533 --> 00:06:11,533
+But start with the real question: did it actually help the person?
+
+80
+00:06:11,800 --> 00:06:17,933
+Every number is only a partial clue, so track a few of them, and test with real users.
+
+81
+00:06:18,200 --> 00:06:20,900
+Chapter three. Mental models.
+
+82
+00:06:21,167 --> 00:06:24,867
+A mental model is your own picture of how something works.
+
+83
+00:06:25,133 --> 00:06:28,000
+You flip a switch and expect the light to come on.
+
+84
+00:06:28,267 --> 00:06:33,267
+With AI, people's pictures are often wrong. Some think it knows everything.
+
+85
+00:06:33,533 --> 00:06:35,767
+Some think it's a person.
+
+86
+00:06:36,033 --> 00:06:39,067
+You shape people's expectations at every stage.
+
+87
+00:06:39,333 --> 00:06:42,733
+Before they even try it, through ads and descriptions.
+
+88
+00:06:43,000 --> 00:06:47,567
+On first use, through a short welcome tour. This is called onboarding.
+
+89
+00:06:47,833 --> 00:06:51,400
+When you add a new feature, introduce it right when it's useful.
+
+90
+00:06:51,667 --> 00:06:53,767
+The guide calls this inboarding.
+
+91
+00:06:54,033 --> 00:06:58,133
+And over time, remind people of things they may forget.
+
+92
+00:06:58,400 --> 00:07:01,133
+When you describe your product, skip the hype.
+
+93
+00:07:01,400 --> 00:07:05,767
+Saying powered by AI magic sets wild expectations.
+
+94
+00:07:06,033 --> 00:07:10,800
+Instead, say the real benefit, like finds plants that are safe for your cat.
+
+95
+00:07:11,067 --> 00:07:14,233
+Then, plainly, what it can and can't do.
+
+96
+00:07:14,500 --> 00:07:17,967
+Some people skip tutorials and learn by tinkering.
+
+97
+00:07:18,233 --> 00:07:24,367
+So keep the welcome short, and offer a safe space to try things, where mistakes don't matter.
+
+98
+00:07:24,633 --> 00:07:28,533
+Chatbots can feel very human, and that can mislead people.
+
+99
+00:07:28,800 --> 00:07:34,100
+When an AI talks like a friend, people may trust it like one, and share too much.
+
+100
+00:07:34,367 --> 00:07:39,433
+So always say clearly that it's an AI, in words anyone can understand.
+
+101
+00:07:39,700 --> 00:07:44,567
+And only give it a human personality if that truly helps the task.
+
+102
+00:07:44,833 --> 00:07:51,733
+Some AI products learn from you over time. Google's Nest thermostat learns the temperatures you like.
+
+103
+00:07:52,000 --> 00:07:58,900
+Tell people up front that it will adapt, how they can teach it, and how to correct it when it gets something wrong.
+
+104
+00:07:59,167 --> 00:08:02,533
+Chapter four. Trust and explanations.
+
+105
+00:08:02,800 --> 00:08:06,200
+Trust is believing something will do what you expect.
+
+106
+00:08:06,467 --> 00:08:10,567
+You trust a familiar tool before a big deadline more than a new one.
+
+107
+00:08:10,833 --> 00:08:15,733
+With AI, the goal isn't maximum trust. It's the right amount.
+
+108
+00:08:16,000 --> 00:08:18,600
+The guide calls these the levers of trust.
+
+109
+00:08:18,867 --> 00:08:21,333
+Competence. It does the job well.
+
+110
+00:08:21,600 --> 00:08:24,933
+Reliability. It keeps working, day after day.
+
+111
+00:08:25,200 --> 00:08:28,433
+Transparency. It shows what it's using and why.
+
+112
+00:08:28,700 --> 00:08:31,500
+And good intent. You feel it's working for you.
+
+113
+00:08:31,767 --> 00:08:34,867
+Being honest about its limits matters too.
+
+114
+00:08:35,133 --> 00:08:37,867
+People can get trust wrong in two directions.
+
+115
+00:08:38,133 --> 00:08:44,900
+Over-trust means following the AI blindly, like driving into a lake because the map said so.
+
+116
+00:08:45,167 --> 00:08:54,700
+Under-trust means ignoring even good advice. The aim is calibrated trust: rely on it when it's good, double-check when it's unsure.
+
+117
+00:08:54,967 --> 00:09:03,033
+First impressions are powerful. If the first answer is brilliant, people may trust everything after it, even when they shouldn't.
+
+118
+00:09:03,300 --> 00:09:08,400
+That's called the halo effect. Help people judge each answer on its own.
+
+119
+00:09:08,667 --> 00:09:14,100
+Explanations help people decide how much to trust an answer. Here are four kinds.
+
+120
+00:09:14,367 --> 00:09:18,433
+Key reasons. This route was suggested because you like hills.
+
+121
+00:09:18,700 --> 00:09:22,833
+Examples. PlantPal can show similar photos it learned from.
+
+122
+00:09:23,100 --> 00:09:26,500
+Why this, not that. It's shorter than your usual route.
+
+123
+00:09:26,767 --> 00:09:32,000
+And data sources. Tell people what information the AI used.
+
+124
+00:09:32,267 --> 00:09:35,333
+When you explain matters as much as what you say.
+
+125
+00:09:35,600 --> 00:09:40,767
+During the welcome tour, PlantPal explains in general how it identifies plants.
+
+126
+00:09:41,033 --> 00:09:46,800
+But when you're looking at a possibly poisonous plant, that's the moment for a specific explanation.
+
+127
+00:09:47,067 --> 00:09:52,600
+And no explanation is needed for the obvious, like a camera fixing the lighting.
+
+128
+00:09:52,867 --> 00:09:56,267
+Trust can be lost through errors or privacy scares.
+
+129
+00:09:56,533 --> 00:10:06,333
+The best response is honest. Admit the mistake, explain what happened, and give people a way forward, including a real human when it matters.
+
+130
+00:10:06,600 --> 00:10:09,767
+Chapter five. Feedback and control.
+
+131
+00:10:10,033 --> 00:10:13,300
+Feedback goes both ways, like a conversation.
+
+132
+00:10:13,567 --> 00:10:16,300
+People tell the AI what they think.
+
+133
+00:10:16,567 --> 00:10:18,567
+The AI adjusts.
+
+134
+00:10:18,833 --> 00:10:20,633
+Then it shows what changed.
+
+135
+00:10:20,900 --> 00:10:24,300
+So people learn how to steer it better next time.
+
+136
+00:10:24,567 --> 00:10:26,600
+Feedback comes in two kinds.
+
+137
+00:10:26,867 --> 00:10:32,233
+Explicit feedback is when people say it directly, like a thumbs up, or a rating.
+
+138
+00:10:32,500 --> 00:10:39,333
+Implicit feedback is what they do. Skipping a song, or rewriting an answer, quietly says I didn't like that.
+
+139
+00:10:39,600 --> 00:10:43,667
+But be careful reading it. Maybe they were just in a hurry.
+
+140
+00:10:43,933 --> 00:10:46,633
+A few tips for getting useful feedback.
+
+141
+00:10:46,900 --> 00:10:52,200
+People complain more than they praise. So silence doesn't always mean all is well.
+
+142
+00:10:52,467 --> 00:10:56,600
+Tell people what's in it for them, like rate songs to get better picks.
+
+143
+00:10:56,867 --> 00:11:03,867
+And be honest. A show less like this button may just hide things, and real improvements can take weeks.
+
+144
+00:11:04,133 --> 00:11:06,967
+Most people don't want to set things up first.
+
+145
+00:11:07,233 --> 00:11:15,333
+So make it work well out of the box, learn as people use it, and keep settings easy to find for those who want more control.
+
+146
+00:11:15,600 --> 00:11:18,467
+Even with help, people want to stay in charge.
+
+147
+00:11:18,733 --> 00:11:20,767
+Give them familiar controls.
+
+148
+00:11:21,033 --> 00:11:22,133
+Undo.
+
+149
+00:11:22,400 --> 00:11:24,733
+Try again, for a fresh answer.
+
+150
+00:11:25,000 --> 00:11:27,333
+Edit, to fix just one part.
+
+151
+00:11:27,600 --> 00:11:32,667
+And choose. Showing two or three options makes it easier to pick. But not twenty.
+
+152
+00:11:32,933 --> 00:11:35,500
+Too many choices freeze people.
+
+153
+00:11:35,767 --> 00:11:39,400
+Chapter six. Errors, and failing gracefully.
+
+154
+00:11:39,667 --> 00:11:45,967
+AI works on likelihoods, not certainties. So every AI product will make mistakes.
+
+155
+00:11:46,233 --> 00:11:52,233
+Failing gracefully means planning for those mistakes, so people can still reach their goal.
+
+156
+00:11:52,500 --> 00:11:56,300
+With RUN, every suggestion lands in one of four boxes.
+
+157
+00:11:56,567 --> 00:12:02,000
+It suggests a trail you love. A right pick. Experts call it a true positive.
+
+158
+00:12:02,267 --> 00:12:06,467
+It hides a trail you would have loved. A miss, or false negative.
+
+159
+00:12:06,733 --> 00:12:11,000
+It suggests a trail you hate. A wrong pick, or false positive.
+
+160
+00:12:11,267 --> 00:12:15,500
+And it skips one you'd hate. A right skip, or true negative.
+
+161
+00:12:15,767 --> 00:12:20,667
+You usually can't avoid both kinds of mistake, so you choose which matters more.
+
+162
+00:12:20,933 --> 00:12:24,300
+Being careful means only showing things you're sure about.
+
+163
+00:12:24,567 --> 00:12:26,500
+Good for health and safety.
+
+164
+00:12:26,767 --> 00:12:31,167
+Being generous means showing more options, and letting people sort them.
+
+165
+00:12:31,433 --> 00:12:35,133
+Fine for music, where a bad pick costs nothing.
+
+166
+00:12:35,400 --> 00:12:41,800
+Here's why it matters. A guest with a shellfish allergy asks Plannerific if the menu has shellfish.
+
+167
+00:12:42,067 --> 00:12:44,867
+If it wrongly says yes, they miss a nice meal.
+
+168
+00:12:45,133 --> 00:12:48,467
+If it wrongly says no, they could end up in hospital.
+
+169
+00:12:48,733 --> 00:12:51,800
+Same AI, very different harm.
+
+170
+00:12:52,067 --> 00:12:54,333
+Errors come from a few places.
+
+171
+00:12:54,600 --> 00:12:57,367
+Bad data, with gaps or wrong labels.
+
+172
+00:12:57,633 --> 00:13:02,300
+Unclear requests. People expect the AI to read their minds.
+
+173
+00:13:02,567 --> 00:13:06,867
+Weak answers, that are incomplete, or even confidently made up.
+
+174
+00:13:07,133 --> 00:13:12,367
+And several systems working together, where it's unclear which one is in charge.
+
+175
+00:13:12,633 --> 00:13:15,700
+When things go wrong, never leave people stuck.
+
+176
+00:13:15,967 --> 00:13:19,900
+Show a clear message that admits the AI may be wrong.
+
+177
+00:13:20,167 --> 00:13:22,733
+Offer a manual way to finish the task.
+
+178
+00:13:23,000 --> 00:13:25,533
+Make it easy to report the problem.
+
+179
+00:13:25,800 --> 00:13:30,000
+And for serious cases, offer a real person to help.
+
+180
+00:13:30,267 --> 00:13:35,333
+As more people use your product, in new places and new ways, new risks appear.
+
+181
+00:13:35,600 --> 00:13:40,167
+So treat safety as ongoing work, not a box you tick once.
+
+182
+00:13:40,433 --> 00:13:43,767
+Let's wrap up with the guide's five principles.
+
+183
+00:13:44,033 --> 00:13:45,333
+Here they are.
+
+184
+00:13:45,600 --> 00:13:48,167
+Give people the right amount of control.
+
+185
+00:13:48,433 --> 00:13:52,100
+Build and test with data from how people really use it.
+
+186
+00:13:52,367 --> 00:13:55,400
+Treat safety as something that keeps evolving.
+
+187
+00:13:55,667 --> 00:13:57,500
+Keep learning from feedback.
+
+188
+00:13:57,767 --> 00:14:02,900
+And make work and play better, without taking away the parts people enjoy.
+
+189
+00:14:03,167 --> 00:14:07,667
+Find the real need. Feed it good data. Set honest expectations.
+
+190
+00:14:07,933 --> 00:14:12,300
+Earn the right amount of trust. Listen, and keep people in control.
+
+191
+00:14:12,567 --> 00:14:14,900
+And when it fails, fail gracefully.
+
+192
+00:14:15,167 --> 00:14:19,133
+Remember: AI is a tool. People come first.
+
+193
+00:14:19,400 --> 00:14:21,467
+Thanks for watching!
