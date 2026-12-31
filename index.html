@@ -831,7 +831,10 @@
 
       <aside style="background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:20px;">
         <h4 style="font-size:17px;">Recent enquiries</h4>
-        <p style="margin:6px 0 14px; font-size:13px; color:var(--text-soft);">Guests reach you on WhatsApp.</p>
+        <p style="margin:6px 0 14px; font-size:13px; color:var(--text-soft);">Guests reach you on WhatsApp. Update each one as soon as you reply.</p>
+        <sc-if value="{{ enquiryError }}">
+        <p role="alert" style="margin:0 0 12px; font-size:13px; color:var(--alert);">{{ enquiryError }}</p>
+        </sc-if>
         <sc-if value="{{ enquiriesEmpty }}">
         <p style="margin:0; font-size:13px; color:var(--text-soft);">No enquiries yet.</p>
         </sc-if>
@@ -844,6 +847,10 @@
               </div>
               <div style="font-size:12px; color:var(--accent); margin-top:3px; font-weight:600;">{{ e.property }} · {{ e.detail }}</div>
               <div style="font-size:13px; margin-top:6px; line-height:1.5; color:var(--text-soft);">{{ e.message }}</div>
+              <label for="{{ e.statusId }}" style="display:block; font-size:12px; margin:10px 0 5px; color:var(--text-soft);">What happened?</label>
+              <select id="{{ e.statusId }}" value="{{ e.status }}" onChange="{{ e.setStatus }}" disabled="{{ e.saving }}" style="width:100%; padding:8px 12px; font-size:14px; background:var(--surface);">
+                <sc-for list="{{ enquiryStatuses }}" as="o" hint-placeholder-count="6"><option value="{{ o.value }}">{{ o.label }}</option></sc-for>
+              </select>
             </div>
           </sc-for>
         </div>
@@ -909,6 +916,62 @@ const getSessionId = () => {
     return "no-storage";
   }
 };
+// Which door a visitor came through. A link's ?from=desk (or utm_source) wins, then the site
+// that sent them. The last known door is kept for 30 days, so a family who scans the hospital
+// card and comes back later still counts as the hospital desk. ?from=team marks this browser
+// as ours for good, and reports leave it out.
+const SOURCE_KEY = "svc_source";
+const SOURCE_DAYS = 30;
+const VISIT_KEY = "svc_visit_id";
+const cleanSource = v => String(v || "").toLowerCase().replace(/[^a-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
+const detectSource = () => {
+  const q = new URLSearchParams(window.location.search);
+  const tagged = cleanSource(q.get("from")) || cleanSource(q.get("utm_source"));
+  if (tagged) return tagged;
+  if (q.get("gclid") || q.get("gbraid") || q.get("wbraid")) return "google-ads";
+  let host = "";
+  try { host = new URL(document.referrer).hostname.toLowerCase(); } catch (e) {}
+  if (!host || host === window.location.hostname) return "";
+  const is = (...names) => names.some(n => host === n || host.endsWith("." + n));
+  if (is("chatgpt.com", "openai.com", "claude.ai", "perplexity.ai", "gemini.google.com", "copilot.microsoft.com")) return "ai-assistant";
+  if (/(^|\.)google\.[a-z.]+$/.test(host) || is("bing.com", "duckduckgo.com", "search.yahoo.com")) return "search-free";
+  if (is("whatsapp.com", "wa.me")) return "whatsapp";
+  if (is("instagram.com")) return "instagram";
+  if (is("facebook.com")) return "facebook";
+  return "other-site";
+};
+const newId = () => crypto.randomUUID ? crypto.randomUUID() : (Date.now() + "-" + Math.random().toString(36).slice(2));
+const getVisit = (() => {
+  let visit = null;
+  return () => {
+    if (visit) return visit;
+    const found = detectSource();
+    let source = found || "direct";
+    try {
+      const saved = JSON.parse(localStorage.getItem(SOURCE_KEY) || "null");
+      const fresh = saved && Date.now() - saved.at < SOURCE_DAYS * 86400000;
+      if (saved && saved.source === "team") source = "team";
+      else if (found) localStorage.setItem(SOURCE_KEY, JSON.stringify({ source: found, at: Date.now() }));
+      else if (fresh) source = cleanSource(saved.source) || "direct";
+    } catch (e) {}
+    let id = "", isNew = true;
+    try {
+      id = sessionStorage.getItem(VISIT_KEY) || "";
+      isNew = !id;
+      if (isNew) { id = newId(); sessionStorage.setItem(VISIT_KEY, id); }
+    } catch (e) { id = id || newId(); }
+    visit = { id, isNew, source };
+    return visit;
+  };
+})();
+const ENQUIRY_STATUSES = [
+  { value: "new", label: "Not replied yet" },
+  { value: "replied", label: "I've replied" },
+  { value: "confirmed", label: "Dates confirmed" },
+  { value: "booked", label: "Booked" },
+  { value: "closed", label: "Cancelled or didn't go ahead" },
+  { value: "no_message", label: "No message arrived" }
+];
 // Guests aren't signed in, so review eligibility is tied to "this browser sent this
 // enquiry" rather than a user account — the enquiry id then gets re-verified server-side
 // (checkout date + 5-day window) by submit_review() before any write is allowed.
@@ -995,6 +1058,8 @@ class Component extends DCLogic {
     nearbyError: "",
 
     enquiries: [],
+    enquirySavingId: null,
+    enquiryError: "",
 
     reviews: [],
     myEnquiry: null,
@@ -1011,13 +1076,14 @@ class Component extends DCLogic {
   track = (eventName, metadata) => {
     if (!this.sb) return;
     const s = this.state;
+    const visit = getVisit();
     this.sb.from("analytics_events").insert({
       event_name: eventName,
       view: s.view,
       property_id: s.selId || null,
       session_id: getSessionId(),
       user_id: (s.session && s.session.user.id) || null,
-      metadata: metadata || null
+      metadata: { ...(metadata || {}), source: visit.source, visit_id: visit.id }
     }).then(({ error }) => { if (error) console.error("[track]", error); });
   };
 
@@ -1297,6 +1363,9 @@ class Component extends DCLogic {
     const rawSel = s.properties.find(p => p.id === s.selId);
     if (!rawSel) return;
     this.track("whatsapp_message_host", { property_id: rawSel.id });
+    // A second tap for the same home and dates is the same enquiry, not a new one.
+    const prev = getMyEnquiry(rawSel.id);
+    if (prev && prev.sentAt && Date.now() - prev.sentAt < 86400000 && prev.checkIn === (s.checkIn || null) && prev.checkOut === (s.checkOut || null)) return;
     const guests = Number(s.adults || 0) + Number(s.kids || 0);
     // Guests can only INSERT into enquiries (not read it back — that would let anyone read
     // every guest's name/phone/dates), so we mint the id client-side instead of selecting it back.
@@ -1309,12 +1378,26 @@ class Component extends DCLogic {
       check_out: s.checkOut || null,
       adults: Number(s.adults) || 1,
       kids: Number(s.kids) || 0,
+      source: getVisit().source,
       message: "Sent a WhatsApp enquiry for " + fmtDate(s.checkIn) + " – " + fmtDate(s.checkOut) + " · " + guests + " guests."
     }).then(({ error }) => {
       if (error) { console.error(error); return; }
-      const mine = { enquiryId, checkOut: s.checkOut || null };
+      const mine = { enquiryId, checkIn: s.checkIn || null, checkOut: s.checkOut || null, sentAt: Date.now() };
       saveMyEnquiry(rawSel.id, mine);
       if (s.selId === rawSel.id) this.setState({ myEnquiry: mine, myReviewExists: false });
+    });
+  };
+
+  setEnquiryStatus = (id, status) => {
+    if (!this.sb) return;
+    this.setState({ enquirySavingId: id, enquiryError: "" });
+    this.sb.from("enquiries").update({ status }).eq("id", id).select("id, status").then(({ data, error }) => {
+      if (error || !data || !data.length) {
+        if (error) console.error(error);
+        this.setState({ enquirySavingId: null, enquiryError: "Couldn't save that change. Please try again." });
+        return;
+      }
+      this.setState(x => ({ enquirySavingId: null, enquiries: x.enquiries.map(e => e.id === id ? { ...e, status: data[0].status } : e) }));
     });
   };
 
@@ -1503,6 +1586,7 @@ class Component extends DCLogic {
   componentDidMount() {
     this.loadSupabase().then(lib => {
       this.sb = lib.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+      if (getVisit().isNew) this.track("page_visit");
       this.sb.auth.getSession().then(({ data }) => {
         this.setState({ session: data.session });
         if (data.session) this.loadHostData();
@@ -2003,8 +2087,14 @@ class Component extends DCLogic {
         when: timeAgo(e.created_at),
         property: e.property ? e.property.name : "",
         detail: fmtDate(e.check_in) + " – " + fmtDate(e.check_out) + " · " + e.adults + " adults" + (e.kids > 0 ? ", " + e.kids + " child" : ""),
-        message: e.message
+        message: e.message,
+        statusId: "enq-status-" + e.id,
+        status: e.status || "new",
+        saving: s.enquirySavingId === e.id,
+        setStatus: ev => this.setEnquiryStatus(e.id, ev.target.value)
       })),
+      enquiryStatuses: ENQUIRY_STATUSES,
+      enquiryError: s.enquiryError,
       enquiriesEmpty: s.enquiries.length === 0
     };
   }
