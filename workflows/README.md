@@ -15,13 +15,13 @@ Sample workflows from part 3 of The Veedu case study, a pre-launch homestay netw
 
 1. Open a workflow file above and download it.
 2. In n8n, create a workflow, open the menu at the top right and choose **Import from file**.
-3. Press **Execute workflow**. The purple pins hold sample data, so it runs without any accounts.
+3. Press **Execute** at the bottom. Sample data is pinned to the steps, so it runs without any accounts. Red warnings on some steps only mean that no account is connected yet.
 
 ## Before real use
 
 - Connect your own accounts, and choose a Claude model in the Claude step.
 - Replace `HOST_CHAT_ID`, `FOUNDER_CHAT_ID`, `YOUR_SHEET_ID`, `YOUR-N8N`, `YOUR-SITE` and the sample IDs.
-- Remove the purple pins, or the workflow will keep using sample data.
+- Unpin the sample data, or the workflow will keep using sample data.
 - Give n8n a database login that can only read what it needs and change an enquiry's status.
 - Test it on made-up enquiries first.
 
