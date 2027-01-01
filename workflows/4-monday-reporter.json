@@ -1,0 +1,355 @@
+{
+  "id": "veedumonday",
+  "name": "4. Monday reporter",
+  "nodes": [
+    {
+      "id": "cff23ded-d15a-5df8-b66d-677c486851a8",
+      "name": "Monday, 8 am",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        0,
+        300
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * 1"
+            }
+          ]
+        }
+      },
+      "webhookId": "13d10acd-8ced-5c1f-afe1-5c87d98cd919"
+    },
+    {
+      "id": "facc80cd-aa73-5b45-8e4a-cc13d47e7f59",
+      "name": "Read the numbers",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.9,
+      "position": [
+        220,
+        300
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "select week::text, source, visits::int, opened_a_home::int, tapped_whatsapp::int, enquiries::int, replied::int, dates_confirmed::int, booked::int, nights_booked::int, median_reply_minutes::int\nfrom reporting.weekly_funnel order by week, source",
+        "options": {}
+      }
+    },
+    {
+      "id": "aee76d1d-ad86-50be-9da3-c716421089e0",
+      "name": "Add up each door",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// n8n adds up. Claude only explains.\nconst KEYS = ['visits','opened_a_home','tapped_whatsapp','enquiries','replied','dates_confirmed','booked','nights_booked'];\nconst rows = $input.all().map(i => i.json).filter(r => r.week);\nconst day = $now.startOf('week');\nconst last = $execution.mode === 'manual' && rows.length ? rows.map(r => r.week).sort().at(-1) : day.minus({ weeks: 1 }).toISODate();\nconst prev = DateTime.fromISO(last).minus({ weeks: 1 }).toISODate();\nconst sum = rs => Object.fromEntries(KEYS.map(k => [k, rs.reduce((t, r) => t + Number(r[k] || 0), 0)]));\nconst doors = [...new Set(rows.map(r => r.source))].map(source => ({ source,\n  last_week: sum(rows.filter(r => r.source === source && r.week === last)),\n  week_before: sum(rows.filter(r => r.source === source && r.week === prev)),\n  reply_minutes_last_week: rows.find(r => r.source === source && r.week === last)?.median_reply_minutes ?? null }));\nconst total = sum(rows.filter(r => r.week === last));\nreturn [{ json: { week: last, nights_so_far: sum(rows).nights_booked, nights_target: 70,\n  last_week_all_doors: total, week_before_all_doors: sum(rows.filter(r => r.week === prev)),\n  too_small_to_trust: KEYS.filter(k => k !== 'nights_booked' && total[k] < 30), doors } }];"
+      }
+    },
+    {
+      "id": "75e95769-bffc-517f-b786-c66abc73e0f0",
+      "name": "Write one page",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        660,
+        300
+      ],
+      "parameters": {
+        "promptType": "define",
+        "text": "=Numbers:\n{{ JSON.stringify($json, null, 2) }}",
+        "options": {
+          "systemMessage": "You write a weekly report for the founder of a three-home pilot.\n\nYou receive last week's numbers and the week before, for each door.\nWrite, in under 150 words:\n1. Nights booked so far, against the target.\n2. What changed since the week before.\n3. The step with the biggest percentage drop.\n4. One thing to try this week.\n\nRules:\n- Use only the numbers given. Show the count beside every percentage.\n- If a count is listed in too_small_to_trust, write \"too small to trust\" beside it.\n- Never say that one thing caused another.\n- If nothing useful changed, say so and suggest nothing.",
+          "maxIterations": 6
+        },
+        "hasOutputParser": false
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "889af2a4-c587-5ad9-944c-83ad54b0d0ef",
+      "name": "Claude",
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.6,
+      "position": [
+        640,
+        520
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        },
+        "options": {
+          "thinkingMode": "adaptive",
+          "effort": "medium"
+        }
+      }
+    },
+    {
+      "id": "6728b644-d3fa-5d88-beb5-950b4e340740",
+      "name": "Ask the founder",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1000,
+        300
+      ],
+      "parameters": {
+        "operation": "sendAndWait",
+        "chatId": "FOUNDER_CHAT_ID",
+        "message": "={{ $json.output }}\n\nWhat will you do, and why?",
+        "responseType": "freeText",
+        "options": {
+          "messageButtonLabel": "Write my decision",
+          "limitWaitTime": {
+            "values": {
+              "limitType": "afterTimeInterval",
+              "resumeAmount": 6,
+              "resumeUnit": "days"
+            }
+          },
+          "appendAttribution": false
+        }
+      },
+      "webhookId": "d0b61b9b-1410-5f8f-bba3-0bec3808c901"
+    },
+    {
+      "id": "30be5592-55d0-5e67-919d-aa67c040404d",
+      "name": "Save the decision",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1220,
+        300
+      ],
+      "parameters": {
+        "resource": "sheet",
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Decisions"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "week": "={{ $('Add up each door').first().json.week }}",
+            "report": "={{ $('Write one page').first().json.output }}",
+            "decision": "={{ $json.data?.text || 'No answer' }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "week",
+              "displayName": "week",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "report",
+              "displayName": "report",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "decision",
+              "displayName": "decision",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        },
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Claude": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Write one page",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Monday, 8 am": {
+      "main": [
+        [
+          {
+            "node": "Read the numbers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read the numbers": {
+      "main": [
+        [
+          {
+            "node": "Add up each door",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Add up each door": {
+      "main": [
+        [
+          {
+            "node": "Write one page",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write one page": {
+      "main": [
+        [
+          {
+            "node": "Ask the founder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask the founder": {
+      "main": [
+        [
+          {
+            "node": "Save the decision",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {
+    "Monday, 8 am": [
+      {
+        "json": {}
+      }
+    ],
+    "Read the numbers": [
+      {
+        "json": {
+          "week": "2027-02-01",
+          "source": "desk",
+          "visits": 22,
+          "opened_a_home": 11,
+          "tapped_whatsapp": 3,
+          "enquiries": 3,
+          "replied": 3,
+          "dates_confirmed": 1,
+          "booked": 1,
+          "nights_booked": 14,
+          "median_reply_minutes": 35
+        }
+      },
+      {
+        "json": {
+          "week": "2027-02-01",
+          "source": "search",
+          "visits": 18,
+          "opened_a_home": 6,
+          "tapped_whatsapp": 1,
+          "enquiries": 1,
+          "replied": 1,
+          "dates_confirmed": 0,
+          "booked": 0,
+          "nights_booked": 0,
+          "median_reply_minutes": 50
+        }
+      },
+      {
+        "json": {
+          "week": "2027-02-08",
+          "source": "desk",
+          "visits": 31,
+          "opened_a_home": 14,
+          "tapped_whatsapp": 4,
+          "enquiries": 4,
+          "replied": 4,
+          "dates_confirmed": 2,
+          "booked": 1,
+          "nights_booked": 10,
+          "median_reply_minutes": 28
+        }
+      },
+      {
+        "json": {
+          "week": "2027-02-08",
+          "source": "search",
+          "visits": 26,
+          "opened_a_home": 8,
+          "tapped_whatsapp": 1,
+          "enquiries": 1,
+          "replied": 1,
+          "dates_confirmed": 0,
+          "booked": 0,
+          "nights_booked": 0,
+          "median_reply_minutes": 40
+        }
+      }
+    ],
+    "Write one page": [
+      {
+        "json": {
+          "output": "Nights booked so far: 24 of 70.\n\nWhat changed: visits went from 40 to 57. Enquiries went from 4 to 5 (too small to trust). The hospital desk brought 4 of the 5.\n\nBiggest drop: 22 opened a home and 5 tapped WhatsApp, which is 23% (too small to trust).\n\nOne thing to try: show the price for a full stay on each home's page, and compare the taps next week."
+        }
+      }
+    ],
+    "Ask the founder": [
+      {
+        "json": {
+          "data": {
+            "text": "Yes, show the price for a full stay. Families open a home but few message us, and price may be their question."
+          }
+        }
+      }
+    ],
+    "Save the decision": [
+      {
+        "json": {
+          "week": "2027-02-08",
+          "decision": "Show the price for a full stay."
+        }
+      }
+    ]
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata"
+  }
+}
